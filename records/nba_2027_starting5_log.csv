@@ -144,3 +144,8 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-11-27,SF,Ace Bailey,UTAH,DEN,PRA,PRA 27.6,27.6,,,boost
 2026-11-27,PF,Pascal Siakam,IND,PHI,Points,PTS 27.9,27.9,,,boost
 2026-11-27,C,Brook Lopez,LAC,NO,Rebounds,REB 7.2,7.2,,,boost
+2026-11-28,PG,Mikel Brown Jr.,BKN,CHA,3PM,o1.5 3PM,3.1,1.5,2.180,best
+2026-11-28,SG,Sion James,CHA,BKN,3PM,o0.5 3PM,1.7,0.5,1.741,best
+2026-11-28,SF,Aaron Nesmith,IND,CHI,Assists,o1.5 AST,2.5,1.5,1.599,best
+2026-11-28,PF,Jabari Smith Jr.,HOU,PHI,Points,o13.5 PTS,19.1,13.5,1.813,best
+2026-11-28,C,Naz Reid,CHA,BKN,3PM,o1.5 3PM,3.0,1.5,1.625,best
