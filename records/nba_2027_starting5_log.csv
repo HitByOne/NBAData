@@ -154,3 +154,8 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-11-29,SF,Ausar Thompson,DET,ORL,Points,o7.5 PTS,11.6,7.5,1.800,best
 2026-11-29,PF,OG Anunoby,NY,ATL,Assists,o0.5 AST,2.2,0.5,1.430,best
 2026-11-29,C,Karl-Anthony Towns,NY,ATL,PRA,o35.5 PRA,43.2,35.5,1.890,best
+2026-12-01,PG,Josh Giddey,CHI,NY,Assists,o7.5 AST,11.2,7.5,1.760,best
+2026-12-01,SG,VJ Edgecombe,PHI,MEM,PRA,o23.5 PRA,28.4,23.5,1.800,best
+2026-12-01,SF,Derrick Jones Jr.,LAC,PHX,Rebounds,o3.5 REB,5.7,3.5,1.800,best
+2026-12-01,PF,Miles Bridges,PHX,LAC,Rebounds,o6.5 REB,7.7,6.5,2.000,best
+2026-12-01,C,Jalen Smith,CHI,NY,3PM,o1.5 3PM,2.7,1.5,1.685,best
