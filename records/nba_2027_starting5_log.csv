@@ -159,3 +159,8 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-12-01,SF,Derrick Jones Jr.,LAC,PHX,Rebounds,o3.5 REB,5.7,3.5,1.800,best
 2026-12-01,PF,Miles Bridges,PHX,LAC,Rebounds,o6.5 REB,7.7,6.5,2.000,best
 2026-12-01,C,Jalen Smith,CHI,NY,3PM,o1.5 3PM,2.7,1.5,1.685,best
+2026-12-02,PG,Luka Doncic,LAL,NO,Points,o33.5 PTS,47.3,33.5,2.020,best
+2026-12-02,SG,Christian Braun,DEN,PHI,PRA,o18.5 PRA,22.8,18.5,1.820,best
+2026-12-02,SF,Michael Porter Jr.,BKN,OKC,3PM,o2.5 3PM,4.5,2.5,1.560,best
+2026-12-02,PF,Moussa Diabate,CHA,BOS,PRA,o18.5 PRA,24.8,18.5,1.910,best
+2026-12-02,C,Domantas Sabonis,SAC,PHX,PRA,o30.5 PRA,42.6,30.5,1.885,best
