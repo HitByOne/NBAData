@@ -164,3 +164,8 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-12-02,SF,Michael Porter Jr.,BKN,OKC,3PM,o2.5 3PM,4.5,2.5,1.560,best
 2026-12-02,PF,Moussa Diabate,CHA,BOS,PRA,o18.5 PRA,24.8,18.5,1.910,best
 2026-12-02,C,Domantas Sabonis,SAC,PHX,PRA,o30.5 PRA,42.6,30.5,1.885,best
+2026-12-03,PG,Josh Giddey,CHI,CLE,Assists,o9.5 AST,14.6,9.5,1.746,best
+2026-12-03,SG,Buddy Hield,CHI,CLE,3PM,o2.5 3PM,3.5,2.5,1.763,best
+2026-12-03,SF,Klay Thompson,MIA,WSH,Points,o13.5 PTS,19.5,13.5,1.780,best
+2026-12-03,PF,Giannis Antetokounmpo,MIA,WSH,PRA,o47.5 PRA,54.0,47.5,1.901,best
+2026-12-03,C,Jusuf Nurkic,UTAH,POR,Assists,o6.5 AST,11.0,6.5,1.880,best
