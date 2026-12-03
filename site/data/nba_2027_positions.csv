@@ -261,9 +261,9 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 4277922,Jericho Sims,MIL,C,C,Basketball-Reference 2026-27
 5105623,Kel'el Ware,MIL,C,C,Basketball-Reference 2026-27
 3133628,Myles Turner,MIL,C,C,Basketball-Reference 2026-27
-4997526,Ousmane Dieng,MIL,C,F,Basketball-Reference 2026-27
 5214989,Bogoljub Markovic,MIL,PF,F,Basketball-Reference 2026-27
 3134907,Kyle Kuzma,MIL,PF,F,Basketball-Reference 2026-27
+4997526,Ousmane Dieng,MIL,PF,F,Basketball-Reference 2026-27
 4397233,Pete Nance,MIL,PF,F,Basketball-Reference 2026-27
 5214640,Kasparas Jakucionis,MIL,PG,G,estimated from ESPN G
 4591725,Ryan Rollins,MIL,PG,G,Basketball-Reference 2026-27
@@ -352,12 +352,12 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 4712849,Anthony Black,ORL,PG,G,Basketball-Reference 2026-27
 4432165,Jalen Suggs,ORL,PG,G,Basketball-Reference 2026-27
 3133635,Jevon Carter,ORL,PG,G,Basketball-Reference 2026-27
-4397140,Kevin Porter Jr.,ORL,PG,G,Basketball-Reference 2025-26
 4566434,Franz Wagner,ORL,SF,F,Basketball-Reference 2026-27
 4278572,Jamal Cain,ORL,SF,F,Basketball-Reference 2026-27
 4702382,Tristan da Silva,ORL,SF,F,Basketball-Reference 2026-27
 4066320,Desmond Bane,ORL,SG,G,Basketball-Reference 2026-27
 5239561,Jase Richardson,ORL,SG,G,Basketball-Reference 2026-27
+4397140,Kevin Porter Jr.,ORL,SG,G,Basketball-Reference 2026-27
 5105637,Adem Bona,PHI,C,C,Basketball-Reference 2026-27
 4870562,Dominick Barlow,PHI,C,F,Basketball-Reference 2026-27
 3059318,Joel Embiid,PHI,C,C,Basketball-Reference 2026-27
@@ -423,7 +423,7 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 3155942,Domantas Sabonis,SAC,C,F,Basketball-Reference 2026-27
 4433174,Dylan Cardwell,SAC,C,C,Basketball-Reference 2026-27
 2488653,Mason Plumlee,SAC,C,C,Basketball-Reference 2026-27
-4898371,Maxime Raynaud,SAC,C,C,Basketball-Reference 2025-26
+4898371,Maxime Raynaud,SAC,C,C,Basketball-Reference 2026-27
 4431679,Precious Achiuwa,SAC,C,F,Basketball-Reference 2026-27
 5107897,Jonathan Mogbo,SAC,PF,F,Basketball-Reference 2026-27
 4594327,Keegan Murray,SAC,PF,F,Basketball-Reference 2026-27
@@ -437,7 +437,7 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 4066262,Malik Monk,SAC,SG,G,Basketball-Reference 2026-27
 3064440,Zach LaVine,SAC,SG,G,Basketball-Reference 2026-27
 3134908,Jakob Poeltl,TOR,C,C,Basketball-Reference 2026-27
-4432586,Nate Bittle,TOR,C,C,estimated from ESPN C
+4432586,Nate Bittle,TOR,C,C,Basketball-Reference 2026-27
 4431684,Trayce Jackson-Davis,TOR,C,F,Basketball-Reference 2026-27
 5149115,Allen Graves,TOR,PF,F,Basketball-Reference 2026-27
 5093267,Collin Murray-Boyles,TOR,PF,F,Basketball-Reference 2026-27
