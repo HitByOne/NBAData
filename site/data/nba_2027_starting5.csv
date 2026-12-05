@@ -174,3 +174,8 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-12-04,SF,Dyson Daniels,ATL,PHI,Assists,o4.5 AST,6.1,4.5,1.800,best
 2026-12-04,PF,LeBron James,PHI,ATL,Rebounds,o5.5 REB,8.4,5.5,1.870,best
 2026-12-04,C,Joel Embiid,PHI,ATL,Rebounds,o8.5 REB,10.3,8.5,,best
+2026-12-05,PG,Ty Jerome,MEM,POR,Rebounds,o2.5 REB,3.6,2.5,1.654,best
+2026-12-05,SG,Jaylen Wells,MEM,POR,Points,o9.5 PTS,11.7,9.5,1.917,best
+2026-12-05,SF,Jayson Tatum,BOS,DET,Assists,o6.5 AST,8.1,6.5,1.960,best
+2026-12-05,PF,Paul George,BOS,DET,PRA,o26.5 PRA,35.2,26.5,1.930,best
+2026-12-05,C,Neemias Queta,BOS,DET,Rebounds,o6.5 REB,8.4,6.5,1.714,best
