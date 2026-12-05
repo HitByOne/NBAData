@@ -169,3 +169,8 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-12-03,SF,Klay Thompson,MIA,WSH,Points,o13.5 PTS,19.5,13.5,1.780,best
 2026-12-03,PF,Giannis Antetokounmpo,MIA,WSH,PRA,o47.5 PRA,54.0,47.5,1.901,best
 2026-12-03,C,Jusuf Nurkic,UTAH,POR,Assists,o6.5 AST,11.0,6.5,1.880,best
+2026-12-04,PG,Tyrese Maxey,PHI,ATL,Assists,o5.5 AST,6.9,5.5,1.650,best
+2026-12-04,SG,Devin Vassell,SA,DAL,Points,o11.5 PTS,14.5,11.5,1.960,best
+2026-12-04,SF,Dyson Daniels,ATL,PHI,Assists,o4.5 AST,6.1,4.5,1.800,best
+2026-12-04,PF,LeBron James,PHI,ATL,Rebounds,o5.5 REB,8.4,5.5,1.870,best
+2026-12-04,C,Joel Embiid,PHI,ATL,Rebounds,o8.5 REB,10.3,8.5,,best
