@@ -179,3 +179,8 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-12-05,SF,Jayson Tatum,BOS,DET,Assists,o6.5 AST,8.1,6.5,1.960,best
 2026-12-05,PF,Paul George,BOS,DET,PRA,o26.5 PRA,35.2,26.5,1.930,best
 2026-12-05,C,Neemias Queta,BOS,DET,Rebounds,o6.5 REB,8.4,6.5,1.714,best
+2026-12-06,PG,Jalen Suggs,ORL,CLE,Assists,AST 6.3,6.3,,,boost
+2026-12-06,SG,Darryn Peterson,UTAH,MIL,Rebounds,REB 6.2,6.2,,,boost
+2026-12-06,SF,Josh Hart,NY,WSH,PRA,PRA 25.8,25.8,,,boost
+2026-12-06,PF,Anthony Davis,WSH,NY,Rebounds,REB 12.2,12.2,,,boost
+2026-12-06,C,Alperen Sengun,HOU,PHX,PRA,PRA 50.3,50.3,,,boost
