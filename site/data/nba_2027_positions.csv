@@ -19,6 +19,7 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 4870564,Joshua Jefferson,BKN,PF,F,Basketball-Reference 2026-27
 3064514,Julius Randle,BKN,PF,F,Basketball-Reference 2026-27
 4712896,Noah Clowney,BKN,PF,F,Basketball-Reference 2026-27
+5105626,Tyler Bilodeau,BKN,PF,F,Basketball-Reference 2026-27
 5101761,Mikel Brown Jr.,BKN,PG,G,Basketball-Reference 2026-27
 5174655,Chaney Johnson,BKN,SF,F,Basketball-Reference 2026-27
 4702670,Grant Nelson,BKN,SF,F,Basketball-Reference 2026-27
@@ -237,11 +238,11 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 5231919,Karim Lopez,MEM,PF,F,estimated from ESPN F
 4595400,Olivier-Maxence Prosper,MEM,PF,F,Basketball-Reference 2026-27
 4684806,Taylor Hendricks,MEM,PF,F,Basketball-Reference 2026-27
+4433083,Cam Spencer,MEM,PG,G,Basketball-Reference 2026-27
 4781746,Javon Small,MEM,PG,G,Basketball-Reference 2026-27
 4431785,Scotty Pippen Jr.,MEM,PG,G,Basketball-Reference 2026-27
 4065733,Ty Jerome,MEM,PG,G,Basketball-Reference 2026-27
 4594326,Kris Murray,MEM,SF,F,Basketball-Reference 2026-27
-4433083,Cam Spencer,MEM,SG,G,Basketball-Reference 2026-27
 4903027,Cedric Coward,MEM,SG,F,Basketball-Reference 2026-27
 4683934,Jahmai Mashack,MEM,SG,G,Basketball-Reference 2026-27
 5112087,Jaylen Wells,MEM,SG,F,Basketball-Reference 2026-27
@@ -249,13 +250,13 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 4278076,Nick Richards,MIA,C,C,Basketball-Reference 2026-27
 3064482,Bobby Portis,MIA,PF,F,Basketball-Reference 2026-27
 3032977,Giannis Antetokounmpo,MIA,PF,F,Basketball-Reference 2026-27
-4997528,Nikola Jovic,MIA,PF,F,estimated from ESPN F
 4278053,Davion Mitchell,MIA,PG,G,Basketball-Reference 2026-27
 4837356,Tre Donaldson,MIA,PG,G,Basketball-Reference 2026-27
 3059319,Andrew Wiggins,MIA,SF,F,Basketball-Reference 2026-27
 4431786,Keshad Johnson,MIA,SF,F,Basketball-Reference 2026-27
 6475,Klay Thompson,MIA,SF,G,Basketball-Reference 2026-27
 4431772,Myron Gardner,MIA,SF,F,Basketball-Reference 2026-27
+4997528,Nikola Jovic,MIA,SF,F,estimated from ESPN F
 3899664,Simone Fontecchio,MIA,SF,F,Basketball-Reference 2026-27
 4066993,Dru Smith,MIA,SG,G,Basketball-Reference 2026-27
 4601025,Pelle Larsson,MIA,SG,G,Basketball-Reference 2026-27
@@ -309,6 +310,7 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 4397688,Trey Murphy III,NO,SF,F,Basketball-Reference 2026-27
 5170947,AJ Johnson,NO,SG,G,Basketball-Reference 2026-27
 4576086,Bryce McGowens,NO,SG,G,Basketball-Reference 2026-27
+4437244,Jalen Green,NO,SG,G,Basketball-Reference 2026-27
 4703115,Jaron Pierre Jr.,NO,SG,G,Basketball-Reference 2026-27
 4277956,Jordan Poole,NO,SG,G,Basketball-Reference 2026-27
 6585,Andre Drummond,NY,C,C,Basketball-Reference 2026-27
@@ -390,7 +392,6 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 3155526,Dillon Brooks,PHX,SF,F,Basketball-Reference 2026-27
 4888725,Ryan Dunn,PHX,SF,F,Basketball-Reference 2026-27
 3136193,Devin Booker,PHX,SG,G,Basketball-Reference 2026-27
-4437244,Jalen Green,PHX,SG,G,Basketball-Reference 2026-27
 3913174,Luke Kennard,PHX,SG,G,Basketball-Reference 2026-27
 4592435,Branden Carlson,POR,C,C,Basketball-Reference 2026-27
 5105565,Donovan Clingan,POR,C,C,Basketball-Reference 2026-27
