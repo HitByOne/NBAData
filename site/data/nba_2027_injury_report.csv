@@ -40,9 +40,9 @@ LAL,Austin Reaves,G,Day-To-Day,Heel,2026-12-10,2026-12-08
 LAL,Luka Doncic,G,Day-To-Day,Calf,2026-12-10,2026-12-08
 MEM,Cameron Boozer,F,Out,Right Ankle Sprain,2026-12-21,2026-11-23
 MEM,GG Jackson,F,Out,Left Foot Surgery,2027-01-18,2026-11-17
-MEM,Jerami Grant,F,Out,Left Calf Strain,2026-12-11,2026-12-09
+MEM,Jerami Grant,F,Out,Left Calf Strain,2026-12-12,2026-12-09
 MEM,Richie Saunders,G,Out,Right Knee Surgery,2027-01-18,2026-11-07
-MEM,Ty Jerome,G,Out,Right Hamstring Strain,2026-12-11,2026-12-08
+MEM,Ty Jerome,G,Day-To-Day,Right Hamstring Strain,2026-12-12,2026-12-09
 MIA,Giannis Antetokounmpo,F,Day-To-Day,Left Toe Soreness,2026-12-10,2026-12-08
 MIA,Klay Thompson,G,Day-To-Day,Left Ankle,2026-12-10,2026-12-08
 MIL,Myles Turner,C,Out,Right Knee Sprain,2027-01-12,2026-11-30
@@ -54,7 +54,7 @@ MIN,LaMelo Ball,G,Out,Left Ankle Sprain,2026-12-10,2026-12-05
 NO,Bennedict Mathurin,G,Day-To-Day,Left Foot,2026-12-10,2026-12-08
 NO,Julian Reese,F,Day-To-Day,Right Knee,2026-12-11,2026-11-25
 NO,Karlo Matkovic,F,Day-To-Day,Left Achilles Soreness,2026-12-10,2026-12-08
-NY,Dalton Knecht,F,Day-To-Day,Left Knee,2026-12-08,2026-12-07
+NY,Dalton Knecht,F,Day-To-Day,Left Knee,2026-12-11,2026-12-07
 NY,Jordan Clarkson,G,Out,Right Foot Plantar Fasciitis,2026-12-10,2026-12-05
 NY,OG Anunoby,F,Day-To-Day,Right Hamstring Soreness,2026-12-10,2026-12-08
 OKC,Cason Wallace,G,Out,Left Shoulder Surgery,2027-03-02,2026-10-31
@@ -78,7 +78,8 @@ POR,Vit Krejci,G,Out,Left Ankle,2027-01-12,2026-11-11
 POR,Yang Hansen,C,Out,Left Ankle Sprain,2026-12-10,2026-12-05
 SA,Dylan Harper,G,Day-To-Day,Right Ankle,2026-12-11,2026-12-09
 SA,Jayden Quaintance,F,Out,Right Knee Surgery,2026-12-13,2026-12-03
-SA,Luke Kornet,C,Out,Personal,2026-12-11,2026-12-08
+SA,Keldon Johnson,F,Day-To-Day,Right Hamstring,2026-12-11,2026-12-09
+SA,Luke Kornet,C,Day-To-Day,Personal,2026-12-11,2026-12-09
 SA,Tobias Harris,F,Out,Left Calf Strain,2026-12-11,2026-12-07
 SAC,Ben Simmons,G,Out,Right Achilles Surgery,2027-10-01,2026-10-21
 SAC,Zach LaVine,G,Out,Right Knee Soreness,2026-12-16,2026-12-02
