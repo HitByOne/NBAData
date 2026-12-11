@@ -3,7 +3,7 @@ ATL,Asa Newell,F,Out,Left Toe,2027-03-17,2026-11-17
 ATL,CJ McCollum,G,Out,Left Calf Strain,2026-12-19,2026-11-17
 ATL,Henri Veesaar,C,Out,Right Knee,2027-07-01,2026-09-21
 ATL,Luguentz Dort,G,Out,Left Shoulder Sprain,2026-12-17,2026-12-07
-ATL,Mouhamed Gueye,F,Out,Left Foot Fracture,2026-12-19,2026-11-13
+ATL,Mouhamed Gueye,F,Out,Left Foot Fracture,2027-01-07,2026-12-11
 BKN,Grant Nelson,F,Day-To-Day,Right Ankle Sprain,2026-12-13,2026-12-11
 BKN,Moritz Wagner,C,Out,Left Knee Soreness,2026-12-18,2026-12-09
 BKN,Nolan Traore,G,Out,Right Hamstring Strain,2027-01-27,2026-11-23
@@ -18,10 +18,11 @@ DAL,Sergio de Larrea,F,Out,Right Knee Strain,2026-12-14,2026-11-26
 DAL,Tarik Biberovic,F,Out,Right Heel Inflammation,2026-12-19,2026-12-01
 DEN,Spencer Jones,F,Out,Left Thumb Sprain,2026-12-17,2026-12-02
 DET,Cade Cunningham,G,Out,Right Knee,2026-12-27,2026-12-10
-DET,Jalen Duren,C,Out,Left Ankle Sprain,2026-12-16,2026-12-09
+DET,Jalen Duren,C,Out,Left Ankle Sprain,2026-12-13,2026-12-11
 DET,Javonte Green,G,Day-To-Day,Left Groin Strain,2026-12-13,2026-12-11
 DET,Paul Reed,F,Day-To-Day,Right Ankle Sprain,2026-12-13,2026-12-11
 DET,Taurean Prince,F,Out,Right Knee Surgery,2026-12-27,2026-11-24
+GS,Charles Bassey,C,Day-To-Day,Quadriceps,2026-12-12,2026-12-11
 GS,De'Anthony Melton,G,Day-To-Day,Back Spasms,2026-12-12,2026-12-11
 GS,Draymond Green,F,Day-To-Day,Neck Not Specified,2026-12-12,2026-12-11
 GS,Jimmy Butler III,F,Out,Right Knee Surgery,2027-01-15,2026-12-11
@@ -39,6 +40,7 @@ MEM,Jerami Grant,F,Out,Left Calf Strain,2026-12-12,2026-12-09
 MEM,Richie Saunders,G,Out,Right Knee Surgery,2027-01-18,2026-11-07
 MEM,Ty Jerome,G,Out,Right Hamstring Strain,2027-01-03,2026-12-10
 MIL,Gary Trent Jr.,G,Day-To-Day,Groin,2026-12-12,2026-12-11
+MIL,Kyle Kuzma,F,Out,Groin,2026-12-14,2026-12-11
 MIL,Myles Turner,C,Out,Right Knee Sprain,2027-01-12,2026-11-30
 MIN,Anthony Edwards,G,Out,Right Knee Surgery,2026-12-21,2026-10-29
 MIN,Donte DiVincenzo,G,Out,Right Achilles Surgery,2027-01-03,2026-12-07
@@ -48,7 +50,6 @@ MIN,LaMelo Ball,G,Out,Left Ankle Sprain,2026-12-12,2026-12-10
 NO,Bennedict Mathurin,G,Out,Left Foot,2026-12-13,2026-12-10
 NO,Julian Reese,F,Day-To-Day,Right Knee,2026-12-11,2026-11-25
 NO,Karlo Matkovic,F,Out,Left Achilles Soreness,2026-12-13,2026-12-10
-NY,Dalton Knecht,F,Day-To-Day,Left Knee,2026-12-11,2026-12-07
 NY,Jordan Clarkson,G,Out,Right Foot Plantar Fasciitis,2026-12-12,2026-12-09
 NY,OG Anunoby,F,Day-To-Day,Hamstring,2026-12-12,2026-12-11
 OKC,Cason Wallace,G,Out,Left Shoulder Surgery,2027-03-02,2026-10-31
@@ -69,12 +70,12 @@ POR,Damian Lillard,G,Out,Right Calf Soreness,2026-12-12,2026-12-09
 POR,Jrue Holiday,G,Day-To-Day,Left Shoulder Soreness,2026-12-12,2026-12-11
 POR,Shaedon Sharpe,G,Out,Right Knee Surgery,2027-03-02,2026-08-24
 POR,Vit Krejci,G,Out,Left Ankle,2027-01-12,2026-11-11
-SA,Dylan Harper,G,Day-To-Day,Right Ankle,2026-12-11,2026-12-10
+SA,Dylan Harper,G,Day-To-Day,Right Ankle,2026-12-11,2026-12-11
 SA,Jayden Quaintance,F,Out,Right Knee Surgery,2026-12-13,2026-12-03
 SA,Keldon Johnson,F,Out,Right Hamstring Strain,2027-01-01,2026-12-10
 SA,Luke Kornet,C,Out,Personal,2026-12-13,2026-12-10
 SA,Tobias Harris,F,Out,Left Calf Strain,2026-12-13,2026-12-10
-SA,Victor Wembanyama,F,Day-To-Day,Left Knee,2026-12-11,2026-12-10
+SA,Victor Wembanyama,F,Day-To-Day,Left Knee,2026-12-11,2026-12-11
 SAC,Ben Simmons,G,Out,Right Achilles Surgery,2027-10-01,2026-10-21
 SAC,Zach LaVine,G,Out,Right Knee Soreness,2026-12-16,2026-12-02
 TOR,Kawhi Leonard,F,Out,Left Knee Inflammation,2026-12-22,2026-12-11
