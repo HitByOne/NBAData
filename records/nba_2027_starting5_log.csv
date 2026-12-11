@@ -194,3 +194,8 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-12-10,SF,Amen Thompson,HOU,LAC,Points,PTS 20.5,20.5,,,boost
 2026-12-10,PF,LeBron James,PHI,DET,PRA,PRA 38.4,38.4,,,boost
 2026-12-10,C,Isaiah Hartenstein,OKC,PHX,PRA,PRA 29.2,29.2,,,boost
+2026-12-11,PG,Derrick White,BOS,SA,Rebounds,REB 3.7,3.7,,,boost
+2026-12-11,SG,Devin Vassell,SA,BOS,3PM,3PM 2.4,2.4,,,boost
+2026-12-11,SF,Jayson Tatum,BOS,SA,Rebounds,REB 8.2,8.2,,,boost
+2026-12-11,PF,Paul George,BOS,SA,3PM,3PM 2.9,2.9,,,boost
+2026-12-11,C,Victor Wembanyama,SA,BOS,3PM,3PM 3.8,3.8,,,boost
