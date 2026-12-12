@@ -294,6 +294,7 @@ Daniel Gafford,DAL,C,Blocks,690,700,10
 Rudy Gobert,MIN,C,Double Doubles,515,525,10
 Gary Trent Jr.,MIL,SG,Games Played,490,500,10
 Miles McBride,NY,SG,Rebounds,490,500,10
+Kyshawn George,WSH,SG,Assists,490,500,10
 Jarred Vanderbilt,LAL,PF,Steals,390,400,10
 Miles Bridges,PHX,PF,Steals,390,400,10
 Max Christie,DAL,SG,3PM,390,400,10
@@ -329,7 +330,6 @@ Lauri Markkanen,UTAH,PF,3PM,1289,1300,11
 Norman Powell,CHI,SG,Games Played,689,700,11
 Norman Powell,CHI,SG,Steals,589,600,11
 Mo Bamba,UTAH,C,Blocks,489,500,11
-Kyshawn George,WSH,SG,Assists,489,500,11
 Gabe Vincent,SAC,PG,Rebounds,489,500,11
 Isaiah Joe,DET,SG,Assists,489,500,11
 Saddiq Bey,NO,SF,Games Played,389,400,11
@@ -2844,8 +2844,8 @@ Kyle Anderson,TOR,SF,Assists,2122,2500,378
 Nolan Traore,BKN,SG,Rebounds,122,500,378
 Olivier-Maxence Prosper,MEM,PF,Assists,122,500,378
 Desmond Bane,ORL,SG,Points,7621,8000,379
-Anthony Davis,WSH,PF,Assists,2121,2500,379
 Buddy Hield,CHI,SG,Rebounds,3120,3500,380
+Anthony Davis,WSH,PF,Assists,2120,2500,380
 Tony Bradley,UTAH,C,Assists,120,500,380
 Micah Potter,POR,C,Assists,120,500,380
 Walker Kessler,LAL,C,Rebounds,2119,2500,381
