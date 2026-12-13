@@ -2,27 +2,29 @@ Team,Player,Position,Status,Injury,Return,Updated
 ATL,Asa Newell,F,Out,Left Toe,2027-03-17,2026-11-17
 ATL,CJ McCollum,G,Out,Left Calf Strain,2026-12-19,2026-11-17
 ATL,Henri Veesaar,C,Out,Right Knee,2027-07-01,2026-09-21
-ATL,Jalen Johnson,F,Out,Left Ankle Not Specified,2026-12-14,2026-12-13
+ATL,Jalen Johnson,F,Day-To-Day,Left Ankle Not Specified,2026-12-14,2026-12-13
 ATL,Luguentz Dort,G,Out,Left Shoulder Sprain,2026-12-17,2026-12-07
 ATL,Mouhamed Gueye,F,Out,Left Foot Fracture,2027-01-07,2026-12-11
 BKN,Grant Nelson,F,Out,Right Ankle Sprain,2026-12-14,2026-12-12
 BKN,Moritz Wagner,C,Out,Left Knee Soreness,2026-12-18,2026-12-09
 BKN,Nolan Traore,G,Out,Right Hamstring Strain,2027-01-27,2026-11-23
-BOS,Neemias Queta,C,Day-To-Day,Rest,2026-12-13,2026-12-12
-BOS,Paul George,F,Day-To-Day,Rest,2026-12-13,2026-12-12
+BOS,Neemias Queta,C,Out,Rest,2026-12-14,2026-12-13
+BOS,Paul George,F,Out,Rest,2026-12-14,2026-12-13
+BOS,Payton Pritchard,G,Out,Personal,2026-12-14,2026-12-13
 CHA,Kon Knueppel,G,Out,Left Hamstring Strain,2026-12-18,2026-12-10
 CHI,Caleb Wilson,F,Out,Right Hand,2026-12-21,2026-12-10
-CHI,Leonard Miller,F,Day-To-Day,Illness,2026-12-13,2026-12-12
+CHI,Leonard Miller,F,Out,Illness,2026-12-14,2026-12-13
 CHI,Norman Powell,G,Out,Right Hamstring,2026-12-14,2026-12-12
 CLE,Nae'Qwan Tomlin,F,Out,Back,2026-12-15,2026-11-30
 CLE,Norchad Omier,C,Out,Foot Surgery,2027-01-13,2026-12-01
 DAL,Dereck Lively II,C,Out,Right Foot Surgery,2026-12-22,2026-12-07
+DAL,Jett Howard,G,Day-To-Day,Right Knee,2026-12-14,2026-12-13
 DAL,Kyrie Irving,G,Day-To-Day,Left Thumb Not Specified,2026-12-14,2026-12-12
 DAL,Sergio de Larrea,F,Out,Right Knee Strain,2026-12-14,2026-11-26
 DAL,Tarik Biberovic,F,Out,Right Heel Inflammation,2026-12-19,2026-12-01
 DEN,Spencer Jones,F,Out,Left Thumb Sprain,2026-12-17,2026-12-02
 DET,Cade Cunningham,G,Out,Right Knee,2026-12-27,2026-12-10
-DET,Jalen Duren,C,Out,Left Ankle Sprain,2026-12-13,2026-12-12
+DET,Jalen Duren,C,Out,Left Ankle Sprain,2026-12-14,2026-12-12
 DET,Javonte Green,G,Out,Left Groin Strain,2026-12-14,2026-12-12
 DET,Paul Reed,F,Out,Right Ankle Sprain,2026-12-14,2026-12-12
 DET,Taurean Prince,F,Out,Right Knee Surgery,2026-12-27,2026-11-24
@@ -31,6 +33,7 @@ GS,Jimmy Butler III,F,Out,Right Knee Surgery,2027-01-15,2026-12-11
 GS,Kristaps Porzingis,C,Out,Illness,2027-01-02,2026-11-06
 GS,Moses Moody,G,Out,Left Knee Surgery,2027-01-15,2026-12-11
 IND,Ben Sheppard,G,Out,Left Knee,2027-01-02,2026-10-28
+IND,Johnny Furphy,G,Out,Knee,2026-12-16,2026-12-13
 IND,Quenton Jackson,G,Out,Foot Fracture,2027-03-02,2026-12-04
 IND,Tyrese Haliburton,G,Day-To-Day,Right Calf Soreness,2026-12-13,2026-12-12
 LAC,Bradley Beal,G,Out,Right Knee Inflammation,2026-12-31,2026-10-15
@@ -57,10 +60,11 @@ NY,Jordan Clarkson,G,Out,Right Foot Plantar Fasciitis,2026-12-14,2026-12-11
 NY,Miles McBride,G,Out,Groin,2026-12-14,2026-12-11
 OKC,Cason Wallace,G,Out,Left Shoulder Surgery,2027-03-02,2026-10-31
 OKC,Chet Holmgren,C,Out,Right Knee,2027-01-02,2026-10-31
+OKC,Isaiah Hartenstein,C,Out,Back Spasms,2026-12-16,2026-12-13
 OKC,Jalen Williams,G,Out,Left Leg Fracture,2027-03-02,2026-11-23
 OKC,Thomas Sorber,C,Out,Knee,2027-01-31,2026-11-18
 ORL,Alex Morales,G,Out,Left Thumb Sprain,2026-12-14,2026-12-12
-ORL,Franz Wagner,F,Out,Left Ankle Sprain,2026-12-14,2026-12-13
+ORL,Franz Wagner,F,Day-To-Day,Left Ankle Sprain,2026-12-14,2026-12-13
 ORL,Izaiyah Nelson,F,Out,Left Ankle Surgery,2027-01-01,2026-12-11
 ORL,Jonathan Isaac,F,Out,Left Knee Not Specified,2026-12-14,2026-12-05
 ORL,Noah Penda,F,Out,Right Hamstring Strain,2026-12-14,2026-12-05
@@ -82,7 +86,7 @@ SA,Tobias Harris,F,Out,Left Calf Strain,2026-12-13,2026-12-12
 SA,Victor Wembanyama,F,Day-To-Day,Left Hip Bruise,2026-12-13,2026-12-12
 SAC,Ben Simmons,G,Out,Right Achilles Surgery,2027-10-01,2026-10-21
 SAC,Keegan Murray,F,Day-To-Day,Left Ankle,2026-12-13,2026-12-13
-TOR,Collin Murray-Boyles,F,Day-To-Day,Lower Leg Bruise,2026-12-13,2026-12-12
+TOR,Collin Murray-Boyles,F,Out,Left Lower Leg Bruise,2026-12-14,2026-12-13
 TOR,Kawhi Leonard,F,Out,Left Knee Inflammation,2026-12-22,2026-12-12
 TOR,Trayce Jackson-Davis,F,Out,Left Ankle Sprain,2026-12-22,2026-12-07
 UTAH,Jaren Jackson Jr.,F,Out,Right Knee Not Specified,2026-12-23,2026-12-08
