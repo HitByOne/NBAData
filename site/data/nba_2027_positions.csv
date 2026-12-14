@@ -24,7 +24,6 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 5174655,Chaney Johnson,BKN,SF,F,Basketball-Reference 2026-27
 4702670,Grant Nelson,BKN,SF,F,Basketball-Reference 2026-27
 4687718,Josh Minott,BKN,SF,F,Basketball-Reference 2026-27
-4278104,Michael Porter Jr.,BKN,SF,F,Basketball-Reference 2026-27
 4397688,Trey Murphy III,BKN,SF,F,Basketball-Reference 2026-27
 5242502,Ben Saraf,BKN,SG,G,Basketball-Reference 2026-27
 5037873,Drake Powell,BKN,SG,G,Basketball-Reference 2026-27
@@ -36,7 +35,7 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 4277951,Luka Garza,BOS,C,C,Basketball-Reference 2026-27
 4351852,Mitchell Robinson,BOS,C,C,Basketball-Reference 2026-27
 4397424,Neemias Queta,BOS,C,C,Basketball-Reference 2026-27
-4702745,Amari Williams,BOS,PF,F,Basketball-Reference 2025-26
+4702745,Amari Williams,BOS,PF,F,Basketball-Reference 2026-27
 5142621,Chris Cenac Jr.,BOS,PF,F,Basketball-Reference 2026-27
 4683689,Jordan Walsh,BOS,PF,G,Basketball-Reference 2026-27
 4251,Paul George,BOS,PF,F,Basketball-Reference 2026-27
@@ -309,6 +308,7 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 5144091,Jeremiah Fears,NO,PG,G,Basketball-Reference 2026-27
 4683634,Bennedict Mathurin,NO,SF,G,Basketball-Reference 2026-27
 4277813,Herbert Jones,NO,SF,F,Basketball-Reference 2026-27
+4278104,Michael Porter Jr.,NO,SF,F,Basketball-Reference 2026-27
 4397136,Saddiq Bey,NO,SF,G,Basketball-Reference 2026-27
 5170947,AJ Johnson,NO,SG,G,Basketball-Reference 2026-27
 4576086,Bryce McGowens,NO,SG,G,Basketball-Reference 2026-27
@@ -419,6 +419,7 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 6578,Harrison Barnes,SA,PF,F,Basketball-Reference 2026-27
 4395723,Keldon Johnson,SA,PF,F,Basketball-Reference 2026-27
 5105337,Maliq Brown,SA,PF,F,Basketball-Reference 2026-27
+6440,Tobias Harris,SA,PF,F,Basketball-Reference 2026-27
 4066259,De'Aaron Fox,SA,PG,G,Basketball-Reference 2026-27
 5107968,Ja'Kobi Gillespie,SA,PG,G,Basketball-Reference 2026-27
 3134916,Jordan McLaughlin,SA,PG,G,Basketball-Reference 2026-27
