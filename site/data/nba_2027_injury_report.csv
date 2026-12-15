@@ -30,7 +30,7 @@ GS,Jimmy Butler III,F,Out,Right Knee Surgery,2027-01-15,2026-12-11
 GS,Kristaps Porzingis,C,Out,Illness,2027-01-02,2026-11-06
 GS,Moses Moody,G,Out,Left Knee Surgery,2027-01-15,2026-12-11
 HOU,Alperen Sengun,C,Day-To-Day,Illness,2026-12-16,2026-12-15
-HOU,Fred VanVleet,G,Day-To-Day,Right Knee,2026-12-16,2026-12-15
+HOU,Fred VanVleet,G,Day-To-Day,Right Rest,2026-12-16,2026-12-15
 IND,Ben Sheppard,G,Out,Left Knee,2027-01-02,2026-10-28
 IND,Quenton Jackson,G,Out,Foot Fracture,2027-03-02,2026-12-04
 IND,Tyrese Haliburton,G,Day-To-Day,Right Calf Soreness,2026-12-16,2026-12-14
@@ -41,6 +41,7 @@ LAL,Luka Doncic,G,Day-To-Day,Right Calf Bruise,2026-12-16,2026-12-15
 MEM,Cameron Boozer,F,Out,Right Ankle Sprain,2026-12-21,2026-11-23
 MEM,GG Jackson,F,Out,Left Foot Surgery,2027-01-18,2026-11-17
 MEM,Karim Lopez,F,Day-To-Day,Right Hamstring Strain,2026-12-16,2026-12-15
+MEM,Lawson Lovering,C,Day-To-Day,Right Toe Sprain,2026-12-15,2026-12-15
 MEM,Richie Saunders,G,Out,Right Knee Surgery,2027-01-18,2026-11-07
 MEM,Ty Jerome,G,Out,Right Hamstring Strain,2027-01-03,2026-12-10
 MIL,Jaime Jaquez Jr.,F,Day-To-Day,Left Ankle Inflammation,2026-12-16,2026-12-15
@@ -78,6 +79,7 @@ POR,Jrue Holiday,G,Out,Left Shoulder Strain,2026-12-17,2026-12-15
 POR,Shaedon Sharpe,G,Out,Right Knee Surgery,2027-03-02,2026-08-24
 POR,Toumani Camara,F,Day-To-Day,Illness,2026-12-15,2026-12-15
 POR,Vit Krejci,G,Out,Left Ankle,2027-01-12,2026-11-11
+POR,Yang Hansen,C,Out,Left Ankle Sprain,2026-12-17,2026-12-15
 SA,De'Aaron Fox,G,Out,Right Hamstring Strain,2027-01-06,2026-12-14
 SA,Dylan Harper,G,Day-To-Day,Right Ankle Soreness,2026-12-15,2026-12-14
 SA,Jayden Quaintance,F,Out,Right Knee Surgery,2027-01-01,2026-12-14
@@ -86,7 +88,8 @@ SA,Luke Kornet,C,Out,Personal,2026-12-16,2026-12-14
 SAC,Ben Simmons,G,Out,Right Achilles Surgery,2027-10-01,2026-10-21
 SAC,Keegan Murray,F,Day-To-Day,Left Ankle,2026-12-16,2026-12-14
 TOR,Collin Murray-Boyles,F,Day-To-Day,Left Lower Leg Bruise,2026-12-16,2026-12-15
-TOR,RJ Barrett,F,Day-To-Day,Hamstring,2026-12-16,2026-12-15
+TOR,Kawhi Leonard,F,Out,Left Knee Inflammation,2026-12-22,2026-12-15
+TOR,RJ Barrett,F,Day-To-Day,Rest,2026-12-16,2026-12-15
 TOR,Trayce Jackson-Davis,F,Out,Left Ankle Sprain,2026-12-22,2026-12-07
 UTAH,Darryn Peterson,G,Day-To-Day,Right Thigh Not Specified,2026-12-16,2026-12-15
 UTAH,Josh Green,G,Out,Right Ankle Sprain,2026-12-16,2026-12-05
