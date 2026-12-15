@@ -214,3 +214,8 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-12-14,SF,Jayson Tatum,BOS,WSH,PRA,PRA 48.8,48.8,,,boost
 2026-12-14,PF,Jabari Smith Jr.,HOU,NY,Rebounds,REB 8.7,8.7,,,boost
 2026-12-14,C,Walker Kessler,LAL,NO,PRA,PRA 31.4,31.4,,,boost
+2026-12-15,PG,Jamal Murray,DEN,POR,Points,PTS 32.1,32.1,,,boost
+2026-12-15,SG,Devin Vassell,SA,CLE,3PM,3PM 2.8,2.8,,,boost
+2026-12-15,SF,Deni Avdija,POR,DEN,PRA,PRA 41.0,41.0,,,boost
+2026-12-15,PF,Toumani Camara,POR,DEN,Points,PTS 14.0,14.0,,,boost
+2026-12-15,C,Victor Wembanyama,SA,CLE,3PM,3PM 3.7,3.7,,,boost
