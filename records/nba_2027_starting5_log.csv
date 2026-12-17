@@ -224,3 +224,8 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-12-16,SF,Jayson Tatum,BOS,WSH,PRA,PRA 48.8,48.8,,,boost
 2026-12-16,PF,Miles Bridges,PHX,DET,Rebounds,REB 9.1,9.1,,,boost
 2026-12-16,C,Victor Wembanyama,SA,TOR,3PM,3PM 3.6,3.6,,,boost
+2026-12-17,PG,Jamal Murray,DEN,ATL,Assists,AST 6.0,6.0,,,boost
+2026-12-17,SG,Nickeil Alexander-Walker,ATL,DEN,Assists,AST 3.7,3.7,,,boost
+2026-12-17,SF,DeMar DeRozan,DEN,ATL,Points,PTS 12.5,12.5,,,boost
+2026-12-17,PF,LeBron James,PHI,DAL,Points,PTS 19.5,19.5,,,boost
+2026-12-17,C,Nikola Jokic,DEN,ATL,Assists,AST 12.1,12.1,,,boost
