@@ -229,3 +229,8 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-12-17,SF,DeMar DeRozan,DEN,ATL,Points,PTS 12.5,12.5,,,boost
 2026-12-17,PF,LeBron James,PHI,DAL,Points,PTS 19.5,19.5,,,boost
 2026-12-17,C,Nikola Jokic,DEN,ATL,Assists,AST 12.1,12.1,,,boost
+2026-12-18,PG,Darius Acuff Jr.,SAC,NO,PRA,PRA 45.0,45.0,,,boost
+2026-12-18,SG,Isaiah Joe,DET,CLE,3PM,3PM 4.1,4.1,,,boost
+2026-12-18,SF,Klay Thompson,MIA,LAC,3PM,3PM 5.0,5.0,,,boost
+2026-12-18,PF,Lauri Markkanen,UTAH,BOS,Rebounds,REB 9.1,9.1,,,boost
+2026-12-18,C,Kel'el Ware,MIL,PHX,PRA,PRA 27.0,27.0,,,boost
