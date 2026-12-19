@@ -32,7 +32,6 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 4277956,Jordan Poole,BKN,SG,G,Basketball-Reference 2026-27
 4702177,Keon Ellis,BKN,SG,G,Basketball-Reference 2026-27
 5279130,Nolan Traore,BKN,SG,G,estimated from ESPN G
-3907823,Terance Mann,BKN,SG,G,Basketball-Reference 2026-27
 4277951,Luka Garza,BOS,C,C,Basketball-Reference 2026-27
 4351852,Mitchell Robinson,BOS,C,C,Basketball-Reference 2026-27
 4397424,Neemias Queta,BOS,C,C,Basketball-Reference 2026-27
@@ -316,6 +315,7 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 4576086,Bryce McGowens,NO,SG,G,Basketball-Reference 2026-27
 4437244,Jalen Green,NO,SG,G,Basketball-Reference 2026-27
 4703115,Jaron Pierre Jr.,NO,SG,G,Basketball-Reference 2026-27
+3907823,Terance Mann,NO,SG,G,Basketball-Reference 2026-27
 6585,Andre Drummond,NY,C,C,Basketball-Reference 2026-27
 4432808,James Wiseman,NY,C,C,Basketball-Reference 2026-27
 3136195,Karl-Anthony Towns,NY,C,C,Basketball-Reference 2026-27
