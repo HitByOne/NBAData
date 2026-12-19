@@ -234,3 +234,8 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-12-18,SF,Klay Thompson,MIA,LAC,3PM,3PM 5.0,5.0,,,boost
 2026-12-18,PF,Lauri Markkanen,UTAH,BOS,Rebounds,REB 9.1,9.1,,,boost
 2026-12-18,C,Kel'el Ware,MIL,PHX,PRA,PRA 27.0,27.0,,,boost
+2026-12-19,PG,Jamal Murray,DEN,LAL,Assists,AST 6.7,6.7,,,boost
+2026-12-19,SG,Austin Reaves,LAL,DEN,3PM,3PM 3.6,3.6,,,boost
+2026-12-19,SF,Tristan da Silva,ORL,ATL,3PM,3PM 4.6,4.6,,,boost
+2026-12-19,PF,Luguentz Dort,ATL,ORL,3PM,3PM 1.7,1.7,,,boost
+2026-12-19,C,Daniel Gafford,DAL,CHI,Points,PTS 14.4,14.4,,,boost
