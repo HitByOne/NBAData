@@ -3,17 +3,17 @@ Kyrie Irving,DAL,PG,Assists,749,750,1
 Rudy Gobert,MIN,C,Assists,499,500,1
 Herbert Jones,NO,SF,Steals,499,500,1
 Shai Gilgeous-Alexander,OKC,PG,Blocks,399,400,1
-Caleb Martin,DAL,SG,Rebounds,249,250,1
-Anthony Black,ORL,PG,Steals,249,250,1
 Tari Eason,HOU,PF,Games Played,249,250,1
+Anthony Black,ORL,PG,Steals,249,250,1
 Isaac Okoro,CHI,SG,Rebounds,249,250,1
+Caleb Martin,DAL,SG,Rebounds,249,250,1
 Nikola Jokic,DEN,C,Triple Doubles,204,205,1
 Aaron Nesmith,IND,SF,Steals,199,200,1
 Ausar Thompson,DET,SF,Blocks,199,200,1
-Deni Avdija,POR,SF,Steals,149,150,1
-Robert Williams III,POR,C,Blocks,149,150,1
 Adem Bona,PHI,C,Games Played,149,150,1
 Grant Williams,CHA,PF,3PM,149,150,1
+Deni Avdija,POR,SF,Steals,149,150,1
+Robert Williams III,POR,C,Blocks,149,150,1
 Josh Giddey,CHI,PG,Games Played,149,150,1
 Will Riley,WSH,SF,Games Played,99,100,1
 Ayo Dosunmu,MIN,SG,3PM,99,100,1
@@ -25,21 +25,21 @@ Daeqwon Plowden,SAC,SG,Games Played,49,50,1
 Ryan Conwell,MIA,SG,3PM,49,50,1
 Jose Alvarado,NY,PG,3PM,49,50,1
 Payton Pritchard,BOS,PG,Blocks,49,50,1
-Desmond Bane,ORL,SG,Blocks,49,50,1
 Kevin Huerter,DET,SG,Steals,49,50,1
 Taylor Hendricks,MEM,PF,Steals,49,50,1
 Jahmai Mashack,MEM,SG,Games Played,49,50,1
 Ousmane Dieng,MIL,PF,Games Played,49,50,1
 Zion Williamson,NO,PF,Double Doubles,49,50,1
+Desmond Bane,ORL,SG,Blocks,49,50,1
 Giannis Antetokounmpo,MIA,PF,Double Doubles,19,20,1
 Zach Edey,MEM,C,Double Doubles,19,20,1
 Cade Cunningham,DET,PG,Triple Doubles,14,15,1
 Scottie Barnes,TOR,PF,Triple Doubles,9,10,1
-Toumani Camara,POR,PF,Double Doubles,9,10,1
 Bam Adebayo,MIA,C,Triple Doubles,9,10,1
 OG Anunoby,NY,PF,Double Doubles,9,10,1
 Scotty Pippen Jr.,MEM,PG,Double Doubles,9,10,1
 Julian Champagnie,SA,SF,Double Doubles,9,10,1
+Toumani Camara,POR,PF,Double Doubles,9,10,1
 Jusuf Nurkic,UTAH,C,Triple Doubles,4,5,1
 Amen Thompson,HOU,SF,Triple Doubles,4,5,1
 Victor Wembanyama,SA,C,Triple Doubles,4,5,1
@@ -62,16 +62,16 @@ Al Horford,GS,C,3PM,98,100,2
 Will Richard,GS,SG,Steals,98,100,2
 Paolo Banchero,ORL,PF,Double Doubles,68,70,2
 Jakob Poeltl,TOR,C,Double Doubles,68,70,2
-Donovan Clingan,POR,C,Double Doubles,58,60,2
 Lauri Markkanen,UTAH,PF,Double Doubles,58,60,2
+Donovan Clingan,POR,C,Double Doubles,58,60,2
 Miles McBride,NY,SG,Blocks,48,50,2
 Steven Adams,HOU,C,Steals,48,50,2
-Moussa Cisse,DAL,C,Blocks,48,50,2
 Jose Alvarado,NY,PG,Games Played,48,50,2
 Julius Randle,BKN,PF,3PM,48,50,2
-Tristan da Silva,ORL,SF,Blocks,48,50,2
 Alijah Martin,TOR,SG,Games Played,48,50,2
 Jonathan Kuminga,MIN,SF,3PM,48,50,2
+Tristan da Silva,ORL,SF,Blocks,48,50,2
+Moussa Cisse,DAL,C,Blocks,48,50,2
 Keldon Johnson,SA,PF,Double Doubles,38,40,2
 Draymond Green,GS,PF,Triple Doubles,33,35,2
 Austin Reaves,LAL,SG,Double Doubles,28,30,2
@@ -81,15 +81,15 @@ Jusuf Nurkic,UTAH,C,Double Doubles,18,20,2
 Maxime Raynaud,SAC,C,Double Doubles,18,20,2
 Jalen Smith,CHI,C,Double Doubles,18,20,2
 Jaylon Tyson,CLE,SF,Double Doubles,8,10,2
-Naji Marshall,DAL,SF,Double Doubles,8,10,2
 VJ Edgecombe,PHI,SG,Double Doubles,8,10,2
-Christian Braun,DEN,SG,Double Doubles,8,10,2
-Naz Reid,CHA,C,Double Doubles,8,10,2
-Brandon Miller,CHA,SF,Double Doubles,8,10,2
-Jalen Suggs,ORL,PG,Double Doubles,8,10,2
 Cam Spencer,MEM,PG,Double Doubles,8,10,2
 Kyle Kuzma,MIL,PF,Double Doubles,8,10,2
 Saddiq Bey,NO,SF,Double Doubles,8,10,2
+Naz Reid,CHA,C,Double Doubles,8,10,2
+Brandon Miller,CHA,SF,Double Doubles,8,10,2
+Jalen Suggs,ORL,PG,Double Doubles,8,10,2
+Naji Marshall,DAL,SF,Double Doubles,8,10,2
+Christian Braun,DEN,SG,Double Doubles,8,10,2
 Damian Lillard,POR,PG,Triple Doubles,3,5,2
 Jaylin Williams,OKC,C,Triple Doubles,3,5,2
 Giannis Antetokounmpo,MIA,PF,Triple Doubles,3,5,2
@@ -107,17 +107,17 @@ Evan Mobley,CLE,PF,Double Doubles,137,140,3
 Terrence Shannon Jr.,MIN,SG,Games Played,97,100,3
 Jericho Sims,MIL,C,Games Played,97,100,3
 Duncan Robinson,DET,SF,Games Played,97,100,3
-Caleb Martin,DAL,SG,3PM,47,50,3
 Yanic Konan Niederhauser,LAC,C,Games Played,47,50,3
 Ron Harper Jr.,BOS,SF,Games Played,47,50,3
 Yaxel Lendeborg,GS,SF,3PM,47,50,3
 Miles Bridges,PHX,PF,3PM,47,50,3
 Rasheer Fleming,PHX,PF,3PM,47,50,3
+Caleb Martin,DAL,SG,3PM,47,50,3
 Aaron Gordon,DEN,PF,Double Doubles,37,40,3
 Moussa Diabate,CHA,PF,Double Doubles,37,40,3
 Kyle Filipowski,UTAH,C,Double Doubles,27,30,3
-Daniel Gafford,DAL,C,Double Doubles,27,30,3
 Tyrese Maxey,PHI,PG,Double Doubles,27,30,3
+Daniel Gafford,DAL,C,Double Doubles,27,30,3
 Jalen Johnson,ATL,PF,Triple Doubles,17,20,3
 Anthony Davis,WSH,PF,Double Doubles,17,20,3
 Davion Mitchell,MIA,PG,Double Doubles,17,20,3
@@ -132,13 +132,13 @@ Ryan Rollins,MIL,PG,Double Doubles,7,10,3
 Malik Monk,SAC,SG,Double Doubles,7,10,3
 Tre Jones,CHI,PG,Double Doubles,7,10,3
 T.J. McConnell,IND,PG,Triple Doubles,2,5,3
-Dyson Daniels,ATL,SF,Triple Doubles,2,5,3
 Shai Gilgeous-Alexander,OKC,PG,Triple Doubles,2,5,3
 Karl-Anthony Towns,NY,C,Triple Doubles,2,5,3
 Ausar Thompson,DET,SF,Triple Doubles,2,5,3
 RJ Barrett,TOR,SF,Triple Doubles,2,5,3
 Zion Williamson,NO,PF,Triple Doubles,2,5,3
 Derik Queen,NO,C,Triple Doubles,2,5,3
+Dyson Daniels,ATL,SF,Triple Doubles,2,5,3
 Myles Turner,MIL,C,Points,996,1000,4
 Anthony Edwards,MIN,SG,Games Played,446,450,4
 Alperen Sengun,HOU,C,Steals,396,400,4
@@ -146,18 +146,18 @@ James Harden,CLE,PG,Rebounds,246,250,4
 Dru Smith,MIA,SG,Steals,146,150,4
 Ja'Kobe Walter,TOR,SG,Steals,146,150,4
 T.J. McConnell,IND,PG,Blocks,96,100,4
-Sidy Cissoko,POR,SF,3PM,96,100,4
 Precious Achiuwa,SAC,C,Games Played,96,100,4
+Sidy Cissoko,POR,SF,3PM,96,100,4
 Devin Booker,PHX,SG,Double Doubles,76,80,4
 Josh Giddey,CHI,PG,Double Doubles,66,70,4
 Domantas Sabonis,SAC,C,Triple Doubles,51,55,4
 Ben Saraf,BKN,SG,Games Played,46,50,4
-Jarred Vanderbilt,LAL,PF,Blocks,46,50,4
-Max Christie,DAL,SG,Blocks,46,50,4
 Jordan Walsh,BOS,PF,Blocks,46,50,4
 James Harden,CLE,PG,Steals,46,50,4
 Isaiah Joe,DET,SG,3PM,46,50,4
 Zion Williamson,NO,PF,3PM,46,50,4
+Max Christie,DAL,SG,Blocks,46,50,4
+Jarred Vanderbilt,LAL,PF,Blocks,46,50,4
 P.J. Washington,DAL,PF,Double Doubles,26,30,4
 Keegan Murray,SAC,PF,Double Doubles,26,30,4
 Andrew Nembhard,IND,SG,Double Doubles,26,30,4
@@ -168,11 +168,11 @@ Luka Doncic,LAL,PG,Triple Doubles,11,15,4
 Myles Turner,MIL,C,Double Doubles,6,10,4
 Steven Adams,HOU,C,Double Doubles,6,10,4
 Jericho Sims,MIL,C,Double Doubles,6,10,4
-Robert Williams III,POR,C,Double Doubles,6,10,4
 AJ Dybantsa,WSH,SF,Double Doubles,6,10,4
 James Harden,CLE,PG,Double Doubles,6,10,4
 Charles Bassey,GS,C,Double Doubles,6,10,4
 Jeremiah Fears,NO,PG,Double Doubles,6,10,4
+Robert Williams III,POR,C,Double Doubles,6,10,4
 Patrick Williams,CHI,PF,Double Doubles,6,10,4
 Cameron Boozer,MEM,PF,Triple Doubles,1,5,4
 De'Aaron Fox,SA,PG,Triple Doubles,1,5,4
@@ -180,40 +180,40 @@ Tyrese Haliburton,IND,PG,Triple Doubles,1,5,4
 Tyrese Proctor,CLE,PG,Triple Doubles,1,5,4
 Jericho Sims,MIL,C,Triple Doubles,1,5,4
 Pascal Siakam,IND,PF,Triple Doubles,1,5,4
-Cooper Flagg,DAL,SF,Triple Doubles,1,5,4
 LeBron James,PHI,PF,Triple Doubles,1,5,4
 Tyrese Maxey,PHI,PG,Triple Doubles,1,5,4
-Jamal Murray,DEN,PG,Triple Doubles,1,5,4
 Isaiah Hartenstein,OKC,C,Triple Doubles,1,5,4
 Bilal Coulibaly,WSH,SF,Triple Doubles,1,5,4
 Derrick White,BOS,PG,Triple Doubles,1,5,4
 Payton Pritchard,BOS,PG,Triple Doubles,1,5,4
 Day'Ron Sharpe,BKN,C,Triple Doubles,1,5,4
-Jalen Suggs,ORL,PG,Triple Doubles,1,5,4
 Immanuel Quickley,TOR,PG,Triple Doubles,1,5,4
 Scotty Pippen Jr.,MEM,PG,Triple Doubles,1,5,4
 Jahmai Mashack,MEM,SG,Triple Doubles,1,5,4
 Ayo Dosunmu,MIN,SG,Triple Doubles,1,5,4
 Jeremiah Fears,NO,PG,Triple Doubles,1,5,4
+Jalen Suggs,ORL,PG,Triple Doubles,1,5,4
+Cooper Flagg,DAL,SF,Triple Doubles,1,5,4
+Jamal Murray,DEN,PG,Triple Doubles,1,5,4
 Draymond Green,GS,PF,Blocks,945,950,5
 Damian Lillard,POR,PG,Steals,745,750,5
 Anthony Edwards,MIN,SG,Steals,595,600,5
 Joel Embiid,PHI,C,3PM,595,600,5
 Jarace Walker,IND,PF,3PM,245,250,5
-Moussa Diabate,CHA,PF,Assists,245,250,5
 Dru Smith,MIA,SG,Assists,245,250,5
 Brandin Podziemski,GS,SG,Games Played,245,250,5
+Moussa Diabate,CHA,PF,Assists,245,250,5
 Zion Williamson,NO,PF,Blocks,195,200,5
 Rudy Gobert,MIN,C,Double Doubles,165,170,5
 Jamison Battle,TOR,SF,Games Played,145,150,5
 Jalen Duren,DET,C,Double Doubles,145,150,5
 Victor Wembanyama,SA,C,Double Doubles,135,140,5
 Spencer Jones,DEN,SF,Games Played,95,100,5
-Wendell Carter Jr.,ORL,C,Double Doubles,95,100,5
-Cooper Flagg,DAL,SF,Games Played,95,100,5
-Dyson Daniels,ATL,SF,Blocks,95,100,5
 Luka Garza,BOS,C,Games Played,95,100,5
 Jaylen Clark,MIN,SG,Steals,95,100,5
+Dyson Daniels,ATL,SF,Blocks,95,100,5
+Wendell Carter Jr.,ORL,C,Double Doubles,95,100,5
+Cooper Flagg,DAL,SF,Games Played,95,100,5
 Isaiah Hartenstein,OKC,C,Double Doubles,45,50,5
 Darius Garland,LAC,PG,Games Played,45,50,5
 Tre Johnson,WSH,SG,Steals,45,50,5
@@ -221,8 +221,8 @@ Scotty Pippen Jr.,MEM,PG,Blocks,45,50,5
 Jeremiah Fears,NO,PG,Blocks,45,50,5
 Anthony Edwards,MIN,SG,Double Doubles,35,40,5
 Day'Ron Sharpe,BKN,C,Double Doubles,25,30,5
-Goga Bitadze,ORL,C,Double Doubles,25,30,5
 Tari Eason,HOU,PF,Double Doubles,25,30,5
+Goga Bitadze,ORL,C,Double Doubles,25,30,5
 Franz Wagner,ORL,SF,Double Doubles,15,20,5
 Joel Embiid,PHI,C,Triple Doubles,10,15,5
 Stephen Curry,GS,PG,Triple Doubles,10,15,5
@@ -232,8 +232,6 @@ Karlo Matkovic,NO,PF,Double Doubles,5,10,5
 Paul Reed,DET,C,Double Doubles,5,10,5
 Collin Gillespie,PHX,PG,Double Doubles,5,10,5
 Baylor Scheierman,BOS,SF,Double Doubles,5,10,5
-Zach Collins,CHI,C,Double Doubles,5,10,5
-Deni Avdija,POR,SF,Triple Doubles,5,10,5
 LeBron James,PHI,PF,Double Doubles,5,10,5
 Adem Bona,PHI,C,Double Doubles,5,10,5
 Kenrich Williams,OKC,PF,Double Doubles,5,10,5
@@ -245,8 +243,10 @@ Ousmane Dieng,MIL,PF,Double Doubles,5,10,5
 Ryan Dunn,PHX,SF,Double Doubles,5,10,5
 Ayo Dosunmu,MIN,SG,Double Doubles,5,10,5
 Darius Acuff Jr.,SAC,PG,Double Doubles,5,10,5
-Matas Buzelis,CHI,SF,Double Doubles,5,10,5
 Stephon Castle,SA,SG,Triple Doubles,5,10,5
+Deni Avdija,POR,SF,Triple Doubles,5,10,5
+Matas Buzelis,CHI,SF,Double Doubles,5,10,5
+Zach Collins,CHI,C,Double Doubles,5,10,5
 Keegan Murray,SAC,PF,3PM,594,600,6
 Fred VanVleet,HOU,PG,3PM,444,450,6
 Nikola Vucevic,ORL,C,Double Doubles,354,360,6
@@ -258,29 +258,29 @@ Jayson Tatum,BOS,SF,Double Doubles,164,170,6
 GG Jackson,MEM,PF,Games Played,144,150,6
 Justin Edwards,PHI,SF,3PM,144,150,6
 Alex Caruso,OKC,SG,3PM,144,150,6
-Naji Marshall,DAL,SF,3PM,144,150,6
 Kyshawn George,WSH,SG,Steals,144,150,6
 Kyshawn George,WSH,SG,Games Played,144,150,6
+Naji Marshall,DAL,SF,3PM,144,150,6
 Scottie Barnes,TOR,PF,Double Doubles,114,120,6
-Grant Williams,CHA,PF,Games Played,94,100,6
-Ryan Kalkbrenner,CHA,C,Games Played,94,100,6
 Klay Thompson,MIA,SF,3PM,94,100,6
 Will Richard,GS,SG,3PM,94,100,6
 AJ Green,MIL,SG,Steals,94,100,6
 Saddiq Bey,NO,SF,Steals,94,100,6
-Matas Buzelis,CHI,SF,Steals,94,100,6
 Luke Kornet,SA,C,Games Played,94,100,6
+Ryan Kalkbrenner,CHA,C,Games Played,94,100,6
+Grant Williams,CHA,PF,Games Played,94,100,6
+Matas Buzelis,CHI,SF,Steals,94,100,6
 Onyeka Okongwu,ATL,C,Double Doubles,74,80,6
 Darryn Peterson,UTAH,SG,3PM,44,50,6
-Deni Avdija,POR,SF,Double Doubles,44,50,6
 Shai Gilgeous-Alexander,OKC,PG,Double Doubles,44,50,6
 Tyler Kolek,NY,PG,Steals,44,50,6
 John Collins,DET,PF,3PM,44,50,6
 Javon Small,MEM,PG,Steals,44,50,6
 Jordan McLaughlin,SA,PG,Steals,44,50,6
-Cooper Flagg,DAL,SF,Double Doubles,24,30,6
+Deni Avdija,POR,SF,Double Doubles,44,50,6
 Donovan Mitchell,CLE,SG,Double Doubles,24,30,6
 Fred VanVleet,HOU,PG,Double Doubles,24,30,6
+Cooper Flagg,DAL,SF,Double Doubles,24,30,6
 Kawhi Leonard,TOR,SF,Double Doubles,14,20,6
 Payton Pritchard,BOS,PG,Double Doubles,14,20,6
 Keyonte George,UTAH,PG,Double Doubles,14,20,6
@@ -288,12 +288,9 @@ Brandin Podziemski,GS,SG,Double Doubles,14,20,6
 RJ Barrett,TOR,SF,Double Doubles,14,20,6
 Jaden McDaniels,MIN,PF,Double Doubles,14,20,6
 Precious Achiuwa,SAC,C,Double Doubles,14,20,6
-Jarred Vanderbilt,LAL,PF,Double Doubles,4,10,6
 Dylan Cardwell,SAC,C,Double Doubles,4,10,6
-Ryan Kalkbrenner,CHA,C,Double Doubles,4,10,6
 Kyshawn George,WSH,SG,Double Doubles,4,10,6
 Bilal Coulibaly,WSH,SF,Double Doubles,4,10,6
-Anthony Black,ORL,PG,Double Doubles,4,10,6
 Daniss Jenkins,DET,PG,Double Doubles,4,10,6
 Collin Murray-Boyles,TOR,PF,Double Doubles,4,10,6
 Miles Bridges,PHX,PF,Double Doubles,4,10,6
@@ -301,6 +298,9 @@ Khaman Maluach,PHX,C,Double Doubles,4,10,6
 Oso Ighodaro,PHX,C,Double Doubles,4,10,6
 Devin Vassell,SA,SG,Double Doubles,4,10,6
 Luke Kornet,SA,C,Double Doubles,4,10,6
+Ryan Kalkbrenner,CHA,C,Double Doubles,4,10,6
+Anthony Black,ORL,PG,Double Doubles,4,10,6
+Jarred Vanderbilt,LAL,PF,Double Doubles,4,10,6
 Damian Lillard,POR,PG,3PM,2443,2450,7
 Jabari Smith Jr.,HOU,PF,3PM,593,600,7
 Anthony Gill,WSH,PF,Games Played,293,300,7
@@ -331,12 +331,10 @@ Justin Champagnie,WSH,SF,Double Doubles,13,20,7
 Trae Young,WSH,PG,Double Doubles,13,20,7
 GG Jackson,MEM,PF,Double Doubles,3,10,7
 Zeke Nnaji,DEN,PF,Double Doubles,3,10,7
-Leonard Miller,CHI,SF,Double Doubles,3,10,7
 Tyler Herro,MIL,SG,Double Doubles,3,10,7
 Obi Toppin,IND,PF,Double Doubles,3,10,7
 Jarace Walker,IND,PF,Double Doubles,3,10,7
 Jaylen Brown,PHI,SF,Double Doubles,3,10,7
-Tidjane Salaun,CHA,PF,Double Doubles,3,10,7
 Brook Lopez,LAC,C,Double Doubles,3,10,7
 Ace Bailey,UTAH,SF,Double Doubles,3,10,7
 Brice Sensabaugh,UTAH,SF,Double Doubles,3,10,7
@@ -346,6 +344,8 @@ Gui Santos,GS,PF,Double Doubles,3,10,7
 Gary Payton II,GS,SG,Double Doubles,3,10,7
 Taylor Hendricks,MEM,PF,Double Doubles,3,10,7
 Zach LaVine,SAC,SG,Double Doubles,3,10,7
+Tidjane Salaun,CHA,PF,Double Doubles,3,10,7
+Leonard Miller,CHI,SF,Double Doubles,3,10,7
 Jaden McDaniels,MIN,PF,3PM,592,600,8
 Alperen Sengun,HOU,C,Blocks,342,350,8
 Damian Lillard,POR,PG,Blocks,242,250,8
@@ -359,22 +359,22 @@ Jarrett Allen,CLE,C,Double Doubles,192,200,8
 Amen Thompson,HOU,SF,Blocks,192,200,8
 Justin Champagnie,WSH,SF,3PM,142,150,8
 Alex Sarr,WSH,C,Games Played,142,150,8
-Donovan Clingan,POR,C,Steals,92,100,8
 Will Riley,WSH,SF,3PM,92,100,8
 Noah Clowney,BKN,PF,Steals,92,100,8
+Donovan Clingan,POR,C,Steals,92,100,8
 Josh Hart,NY,SF,Double Doubles,72,80,8
 Luka Doncic,LAL,PG,Double Doubles,52,60,8
-Leonard Miller,CHI,SF,Games Played,42,50,8
 Bryce McGowens,NO,SG,Steals,42,50,8
 Andrew Nembhard,IND,SG,Blocks,42,50,8
 Kelly Oubre Jr.,IND,SF,3PM,42,50,8
 Kobe Brown,IND,PF,3PM,42,50,8
-Scoot Henderson,POR,PG,Blocks,42,50,8
 Isaiah Jackson,LAC,C,Games Played,42,50,8
 Jalen Brunson,NY,PG,Double Doubles,42,50,8
 Bub Carrington,WSH,PG,Blocks,42,50,8
 Danny Wolf,BKN,SG,Blocks,42,50,8
+Scoot Henderson,POR,PG,Blocks,42,50,8
 Norman Powell,CHI,SG,3PM,42,50,8
+Leonard Miller,CHI,SF,Games Played,42,50,8
 Ivica Zubac,IND,C,Double Doubles,12,20,8
 Asa Newell,ATL,PF,Double Doubles,2,10,8
 Tony Bradley,UTAH,C,Double Doubles,2,10,8
@@ -382,17 +382,11 @@ Javonte Green,DET,SG,Double Doubles,2,10,8
 Jaime Jaquez Jr.,MIL,SF,Double Doubles,2,10,8
 Jabari Walker,PHI,PF,Double Doubles,2,10,8
 Joan Beringer,MIN,C,Double Doubles,2,10,8
-Rui Hachimura,LAC,PF,Double Doubles,2,10,8
 Mario Hezonja,CLE,PF,Double Doubles,2,10,8
 Tyrese Proctor,CLE,PG,Double Doubles,2,10,8
 Andrew Wiggins,MIA,SF,Double Doubles,2,10,8
 Aaron Nesmith,IND,SF,Double Doubles,2,10,8
-Ja Morant,POR,PG,Double Doubles,2,10,8
-Moussa Cisse,DAL,C,Double Doubles,2,10,8
 Dominick Barlow,PHI,C,Double Doubles,2,10,8
-Nickeil Alexander-Walker,ATL,SG,Double Doubles,2,10,8
-Jock Landale,ATL,C,Double Doubles,2,10,8
-Grant Williams,CHA,PF,Double Doubles,2,10,8
 Ajay Mitchell,OKC,SG,Double Doubles,2,10,8
 Nikola Topic,OKC,SG,Double Doubles,2,10,8
 Mikal Bridges,NY,SF,Double Doubles,2,10,8
@@ -405,20 +399,25 @@ Luka Garza,BOS,C,Double Doubles,2,10,8
 Jaxson Hayes,UTAH,C,Double Doubles,2,10,8
 Julius Randle,BKN,PF,Double Doubles,2,10,8
 Noah Clowney,BKN,PF,Double Doubles,2,10,8
-Tristan da Silva,ORL,SF,Double Doubles,2,10,8
 Thomas Bryant,CLE,C,Double Doubles,2,10,8
 Ronald Holland II,DET,PF,Double Doubles,2,10,8
 Reed Sheppard,HOU,PG,Double Doubles,2,10,8
 Jahmai Mashack,MEM,SG,Double Doubles,2,10,8
 Brayden Burries,MIL,SG,Double Doubles,2,10,8
 Jordan Goodwin,PHX,PG,Double Doubles,2,10,8
+Grant Williams,CHA,PF,Double Doubles,2,10,8
+Ja Morant,POR,PG,Double Doubles,2,10,8
+Nickeil Alexander-Walker,ATL,SG,Double Doubles,2,10,8
+Jock Landale,ATL,C,Double Doubles,2,10,8
+Tristan da Silva,ORL,SF,Double Doubles,2,10,8
+Moussa Cisse,DAL,C,Double Doubles,2,10,8
 Jake LaRavia,LAL,PF,Double Doubles,2,10,8
 Franz Wagner,ORL,SF,Rebounds,1741,1750,9
 Pascal Siakam,IND,PF,Assists,741,750,9
 Donovan Mitchell,CLE,SG,Steals,441,450,9
-Scoot Henderson,POR,PG,3PM,291,300,9
 Donovan Mitchell,CLE,SG,Games Played,291,300,9
 Gary Payton II,GS,SG,Games Played,291,300,9
+Scoot Henderson,POR,PG,3PM,291,300,9
 Neemias Queta,BOS,C,Blocks,191,200,9
 Luka Doncic,LAL,PG,Steals,191,200,9
 Draymond Green,GS,PF,Double Doubles,161,170,9
@@ -426,18 +425,18 @@ Zeke Nnaji,DEN,PF,Blocks,141,150,9
 Jarace Walker,IND,PF,Steals,141,150,9
 Jalen Smith,CHI,C,Games Played,141,150,9
 Harrison Barnes,SA,PF,Steals,91,100,9
-Caleb Martin,DAL,SG,Games Played,91,100,9
-Corey Kispert,ATL,SF,3PM,91,100,9
 Ace Bailey,UTAH,SF,Steals,91,100,9
 Kevin Durant,HOU,SF,Blocks,91,100,9
 Dylan Harper,SA,SG,Games Played,91,100,9
+Corey Kispert,ATL,SF,3PM,91,100,9
+Caleb Martin,DAL,SG,Games Played,91,100,9
 Liam McNeeley,CHA,SF,Games Played,41,50,9
 Jalen Slawson,IND,SF,Steals,41,50,9
-Ryan Kalkbrenner,CHA,C,Steals,41,50,9
 Darius Garland,LAC,PG,Steals,41,50,9
 Ron Harper Jr.,BOS,SF,3PM,41,50,9
 Jevon Carter,ORL,PG,Steals,41,50,9
 Gui Santos,GS,PF,Blocks,41,50,9
+Ryan Kalkbrenner,CHA,C,Steals,41,50,9
 Dyson Daniels,ATL,SF,Double Doubles,31,40,9
 T.J. McConnell,IND,PG,Double Doubles,21,30,9
 Isaiah Collier,UTAH,PG,Double Doubles,21,30,9
@@ -461,7 +460,6 @@ Jamison Battle,TOR,SF,Double Doubles,1,10,9
 Justin Edwards,PHI,SF,Double Doubles,1,10,9
 De'Anthony Melton,GS,SG,Double Doubles,1,10,9
 Darryn Peterson,UTAH,SG,Double Doubles,1,10,9
-Derrick Jones Jr.,LAC,SF,Double Doubles,1,10,9
 Graham Ike,GS,C,Double Doubles,1,10,9
 Jamal Cain,ORL,SF,Double Doubles,1,10,9
 Egor Demin,BKN,SG,Double Doubles,1,10,9
@@ -472,10 +470,6 @@ Cormac Ryan,MIL,SG,Double Doubles,1,10,9
 Braden Smith,IND,PG,Double Doubles,1,10,9
 Jalen Slawson,IND,SF,Double Doubles,1,10,9
 Jay Huff,IND,C,Double Doubles,1,10,9
-Morez Johnson Jr.,DAL,C,Double Doubles,1,10,9
-Kingston Flemings,ATL,PG,Double Doubles,1,10,9
-Corey Kispert,ATL,SF,Double Doubles,1,10,9
-Cameron Johnson,DEN,PF,Double Doubles,1,10,9
 Isaiah Jackson,LAC,C,Double Doubles,1,10,9
 Pelle Larsson,MIA,SG,Double Doubles,1,10,9
 Bobby Portis,MIA,PF,Double Doubles,1,10,9
@@ -483,7 +477,6 @@ Myron Gardner,MIA,SF,Double Doubles,1,10,9
 Jose Alvarado,NY,PG,Double Doubles,1,10,9
 Paul George,BOS,PF,Double Doubles,1,10,9
 Jaren Jackson Jr.,UTAH,C,Double Doubles,1,10,9
-Desmond Bane,ORL,SG,Double Doubles,1,10,9
 Sam Merrill,CLE,SG,Double Doubles,1,10,9
 Isaiah Joe,DET,SG,Double Doubles,1,10,9
 Tolu Smith,DET,PF,Double Doubles,1,10,9
@@ -501,6 +494,11 @@ Herbert Jones,NO,SF,Double Doubles,1,10,9
 De'Andre Hunter,SAC,SF,Double Doubles,1,10,9
 Dylan Harper,SA,SG,Double Doubles,1,10,9
 Tobias Harris,SA,PF,Double Doubles,1,10,9
+Kingston Flemings,ATL,PG,Double Doubles,1,10,9
+Corey Kispert,ATL,SF,Double Doubles,1,10,9
+Desmond Bane,ORL,SG,Double Doubles,1,10,9
+Morez Johnson Jr.,DAL,C,Double Doubles,1,10,9
+Cameron Johnson,DEN,PF,Double Doubles,1,10,9
 Keldon Johnson,SA,PF,3PM,690,700,10
 Jamal Murray,DEN,PG,Steals,640,650,10
 Nikola Vucevic,ORL,C,Steals,540,550,10
@@ -512,9 +510,9 @@ Keegan Murray,SAC,PF,Steals,240,250,10
 Will Riley,WSH,SF,Rebounds,240,250,10
 Aaron Gordon,DEN,PF,Blocks,190,200,10
 Jalen Duren,DET,C,Steals,190,200,10
-Brandon Miller,CHA,SF,Games Played,190,200,10
 Day'Ron Sharpe,BKN,C,Steals,190,200,10
 Bones Hyland,MIN,PG,3PM,190,200,10
+Brandon Miller,CHA,SF,Games Played,190,200,10
 Stephen Curry,GS,PG,Double Doubles,170,180,10
 Davion Mitchell,MIA,PG,Steals,140,150,10
 Karl-Anthony Towns,NY,C,Double Doubles,140,150,10
@@ -540,39 +538,39 @@ Maxime Raynaud,SAC,C,Blocks,40,50,10
 Stephon Castle,SA,SG,Double Doubles,30,40,10
 Yves Missi,NO,C,Double Doubles,20,30,10
 Jalen Williams,OKC,SF,Double Doubles,10,20,10
-Jrue Holiday,POR,PG,Double Doubles,10,20,10
-Scoot Henderson,POR,PG,Double Doubles,10,20,10
 Jaylin Williams,OKC,C,Double Doubles,10,20,10
 Kevin Durant,HOU,SF,Double Doubles,10,20,10
 Jae'Sean Tate,HOU,SF,Double Doubles,10,20,10
+Jrue Holiday,POR,PG,Double Doubles,10,20,10
+Scoot Henderson,POR,PG,Double Doubles,10,20,10
 Brice Sensabaugh,UTAH,SF,Points,2489,2500,11
 Kenrich Williams,OKC,PF,Games Played,389,400,11
 Jrue Holiday,POR,PG,3PM,189,200,11
 De'Anthony Melton,GS,SG,3PM,139,150,11
-Deni Avdija,POR,SF,Blocks,89,100,11
 Sam Hauser,BOS,PF,Blocks,89,100,11
-Coby White,CHA,PG,Games Played,39,50,11
+Deni Avdija,POR,SF,Blocks,89,100,11
 Malevy Leons,GS,SF,Games Played,39,50,11
-Christian Anderson,CHA,PG,3PM,39,50,11
-Ziaire Williams,LAL,SF,3PM,39,50,11
 Maxime Raynaud,SAC,C,Steals,39,50,11
+Coby White,CHA,PG,Games Played,39,50,11
+Christian Anderson,CHA,PG,3PM,39,50,11
 Isaac Okoro,CHI,SG,Blocks,39,50,11
+Ziaire Williams,LAL,SF,3PM,39,50,11
 Nikola Jokic,DEN,C,Rebounds,9238,9250,12
 Shai Gilgeous-Alexander,OKC,PG,Steals,688,700,12
 Andrew Nembhard,IND,SG,Games Played,288,300,12
-Christian Braun,DEN,SG,Steals,238,250,12
 Rudy Gobert,MIN,C,Steals,238,250,12
 Carter Bryant,SA,PF,Rebounds,238,250,12
-Naji Marshall,DAL,SF,Steals,188,200,12
+Christian Braun,DEN,SG,Steals,238,250,12
 Reed Sheppard,HOU,PG,Steals,188,200,12
+Naji Marshall,DAL,SF,Steals,188,200,12
 Collin Gillespie,PHX,PG,Games Played,138,150,12
 Jay Huff,IND,C,3PM,138,150,12
-Cooper Flagg,DAL,SF,Steals,138,150,12
 Isaiah Collier,UTAH,PG,Steals,138,150,12
 Daniss Jenkins,DET,PG,3PM,138,150,12
-Cooper Flagg,DAL,SF,Blocks,88,100,12
+Cooper Flagg,DAL,SF,Steals,138,150,12
 Javon Small,MEM,PG,3PM,88,100,12
 Precious Achiuwa,SAC,C,Steals,88,100,12
+Cooper Flagg,DAL,SF,Blocks,88,100,12
 Ben Saraf,BKN,SG,Steals,38,50,12
 Kentavious Caldwell-Pope,PHI,SF,3PM,38,50,12
 Aday Mara,OKC,C,Blocks,38,50,12
@@ -592,8 +590,8 @@ Jalen Williams,OKC,SF,Steals,337,350,13
 Cade Cunningham,DET,PG,Games Played,287,300,13
 Jalen Johnson,ATL,PF,3PM,287,300,13
 Austin Reaves,LAL,SG,Steals,287,300,13
-Goga Bitadze,ORL,C,Games Played,237,250,13
 Amen Thompson,HOU,SF,Games Played,237,250,13
+Goga Bitadze,ORL,C,Games Played,237,250,13
 Josh Giddey,CHI,PG,3PM,237,250,13
 Davion Mitchell,MIA,PG,3PM,187,200,13
 Alex Sarr,WSH,C,3PM,187,200,13
@@ -602,21 +600,21 @@ Julian Champagnie,SA,SF,Blocks,137,150,13
 Jabari Walker,PHI,PF,Games Played,87,100,13
 Josh Minott,BKN,SF,3PM,37,50,13
 Jamison Battle,TOR,SF,Steals,37,50,13
-Leonard Miller,CHI,SF,3PM,37,50,13
 Dylan Cardwell,SAC,C,Steals,37,50,13
 Jalen Slawson,IND,SF,Games Played,37,50,13
 Kobe Brown,IND,PF,Games Played,37,50,13
 LeBron James,PHI,PF,3PM,37,50,13
-Luguentz Dort,ATL,PF,3PM,37,50,13
 Isaiah Collier,UTAH,PG,Blocks,37,50,13
 Danny Wolf,BKN,SG,Steals,37,50,13
 Al Horford,GS,C,Steals,37,50,13
 Adou Thiero,LAL,SF,Games Played,37,50,13
+Luguentz Dort,ATL,PF,3PM,37,50,13
+Leonard Miller,CHI,SF,3PM,37,50,13
 Sam Hauser,BOS,PF,3PM,786,800,14
 Jaylon Tyson,CLE,SF,Rebounds,486,500,14
 Aaron Nesmith,IND,SF,3PM,486,500,14
-Jalen Suggs,ORL,PG,Games Played,286,300,14
 Gary Payton II,GS,SG,Steals,286,300,14
+Jalen Suggs,ORL,PG,Games Played,286,300,14
 Daniel Gafford,DAL,C,Assists,236,250,14
 Ben Sheppard,IND,SG,Games Played,186,200,14
 Chet Holmgren,OKC,PF,Games Played,186,200,14
@@ -627,19 +625,16 @@ Ryan Rollins,MIL,PG,Steals,186,200,14
 Justin Champagnie,WSH,SF,Steals,136,150,14
 Jake LaRavia,LAL,PF,Steals,136,150,14
 Ty Jerome,MEM,PG,3PM,86,100,14
-Coby White,CHA,PG,3PM,86,100,14
-Julian Strawther,DEN,SG,Steals,86,100,14
 Tre Johnson,WSH,SG,Games Played,86,100,14
 Gary Payton II,GS,SG,Blocks,86,100,14
+Coby White,CHA,PG,3PM,86,100,14
+Julian Strawther,DEN,SG,Steals,86,100,14
 Drake Powell,BKN,SG,Steals,36,50,14
 Tony Bradley,UTAH,C,Blocks,36,50,14
 Ty Jerome,MEM,PG,Steals,36,50,14
 De'Anthony Melton,GS,SG,Blocks,36,50,14
 Jaylon Tyson,CLE,SF,Blocks,36,50,14
 Jase Richardson,ORL,SG,3PM,36,50,14
-Sidy Cissoko,POR,SF,Blocks,36,50,14
-Jock Landale,ATL,C,3PM,36,50,14
-Jock Landale,ATL,C,Games Played,36,50,14
 Isaiah Jackson,LAC,C,Steals,36,50,14
 Max Strus,LAC,SF,3PM,36,50,14
 Yanic Konan Niederhauser,LAC,C,Blocks,36,50,14
@@ -648,6 +643,9 @@ Myron Gardner,MIA,SF,3PM,36,50,14
 Chaz Lanier,DET,SG,3PM,36,50,14
 Derik Queen,NO,C,3PM,36,50,14
 Luke Kornet,SA,C,Steals,36,50,14
+Sidy Cissoko,POR,SF,Blocks,36,50,14
+Jock Landale,ATL,C,3PM,36,50,14
+Jock Landale,ATL,C,Games Played,36,50,14
 Bam Adebayo,MIA,C,Rebounds,5985,6000,15
 Jaylen Wells,MEM,SG,Points,1985,2000,15
 Nikola Jokic,DEN,C,Games Played,835,850,15
@@ -658,18 +656,18 @@ Stephen Curry,GS,PG,Blocks,285,300,15
 Bilal Coulibaly,WSH,SF,Steals,235,250,15
 Anthony Black,ORL,PG,3PM,235,250,15
 Kyrie Irving,DAL,PG,Steals,185,200,15
-Scoot Henderson,POR,PG,Games Played,185,200,15
 Jae'Sean Tate,HOU,SF,3PM,185,200,15
 Stephon Castle,SA,SG,Steals,185,200,15
+Scoot Henderson,POR,PG,Games Played,185,200,15
 Baylor Scheierman,BOS,SF,Games Played,135,150,15
-Toumani Camara,POR,PF,Blocks,135,150,15
 Scotty Pippen Jr.,MEM,PG,3PM,135,150,15
+Toumani Camara,POR,PF,Blocks,135,150,15
 Jordan Clarkson,NY,SG,Games Played,85,100,15
 Quenton Jackson,IND,PG,Steals,85,100,15
 Mohamed Diawara,NY,SF,Games Played,85,100,15
-Max Christie,DAL,SG,Steals,85,100,15
-Josh Giddey,CHI,PG,Blocks,85,100,15
 Dylan Harper,SA,SG,3PM,85,100,15
+Josh Giddey,CHI,PG,Blocks,85,100,15
+Max Christie,DAL,SG,Steals,85,100,15
 Anthony Davis,WSH,PF,Blocks,35,50,15
 LJ Cryer,GS,PG,Games Played,35,50,15
 Chaney Johnson,BKN,SF,Games Played,35,50,15
@@ -681,8 +679,8 @@ Keyonte George,UTAH,PG,Blocks,35,50,15
 Kel'el Ware,MIL,C,Blocks,35,50,15
 Stephen Curry,GS,PG,Games Played,1084,1100,16
 Scottie Barnes,TOR,PF,3PM,384,400,16
-Nickeil Alexander-Walker,ATL,SG,3PM,334,350,16
 Derrick White,BOS,PG,Steals,334,350,16
+Nickeil Alexander-Walker,ATL,SG,3PM,334,350,16
 Duncan Robinson,DET,SF,3PM,284,300,16
 Aaron Gordon,DEN,PF,Steals,234,250,16
 Landry Shamet,NY,SG,3PM,234,250,16
@@ -709,11 +707,11 @@ Tyrese Haliburton,IND,PG,Steals,333,350,17
 Josh Hart,NY,SF,Steals,333,350,17
 Bub Carrington,WSH,PG,3PM,333,350,17
 Simone Fontecchio,MIA,SF,Rebounds,233,250,17
-Anthony Black,ORL,PG,Games Played,233,250,17
 Ja'Kobe Walter,TOR,SG,3PM,233,250,17
+Anthony Black,ORL,PG,Games Played,233,250,17
 Alex Caruso,OKC,SG,Steals,183,200,17
-Brandon Miller,CHA,SF,Steals,183,200,17
 Ronald Holland II,DET,PF,Games Played,183,200,17
+Brandon Miller,CHA,SF,Steals,183,200,17
 Jordan Goodwin,PHX,PG,Games Played,133,150,17
 Baylor Scheierman,BOS,SF,Steals,83,100,17
 Dillon Brooks,PHX,SF,Games Played,83,100,17
@@ -725,13 +723,13 @@ Terrence Shannon Jr.,MIN,SG,Steals,33,50,17
 De'Aaron Fox,SA,PG,Blocks,33,50,17
 Darryn Peterson,UTAH,SG,Steals,33,50,17
 Tyrese Proctor,CLE,PG,Steals,33,50,17
-Zach Collins,CHI,C,3PM,33,50,17
 Davion Mitchell,MIA,PG,Blocks,33,50,17
 Jalen Slawson,IND,SF,Blocks,33,50,17
 Trae Young,WSH,PG,Games Played,33,50,17
 Luka Garza,BOS,C,Steals,33,50,17
 Peyton Watson,CLE,SF,Blocks,33,50,17
 Tolu Smith,DET,PF,Games Played,33,50,17
+Zach Collins,CHI,C,3PM,33,50,17
 Cade Cunningham,DET,PG,Points,6482,6500,18
 Anthony Edwards,MIN,SG,3PM,1332,1350,18
 Naji Marshall,DAL,SF,Rebounds,732,750,18
@@ -739,21 +737,20 @@ Julian Champagnie,SA,SF,3PM,582,600,18
 Onyeka Okongwu,ATL,C,Blocks,432,450,18
 Andrew Nembhard,IND,SG,Steals,282,300,18
 OG Anunoby,NY,PF,Steals,282,300,18
-Tristan da Silva,ORL,SF,3PM,282,300,18
 Julian Champagnie,SA,SF,Games Played,282,300,18
+Tristan da Silva,ORL,SF,3PM,282,300,18
 Tyrese Haliburton,IND,PG,Games Played,232,250,18
 Egor Demin,BKN,SG,Assists,232,250,18
 Alex Sarr,WSH,C,Blocks,232,250,18
 Dillon Brooks,PHX,SF,3PM,182,200,18
-Max Christie,DAL,SG,Games Played,132,150,18
+Jeremiah Fears,NO,PG,3PM,132,150,18
 Moussa Diabate,CHA,PF,Blocks,132,150,18
 Goga Bitadze,ORL,C,Steals,132,150,18
-Jeremiah Fears,NO,PG,3PM,132,150,18
+Max Christie,DAL,SG,Games Played,132,150,18
 Kon Knueppel,CHA,SF,Games Played,82,100,18
 Nolan Traore,BKN,SG,3PM,82,100,18
 Jordan Walsh,BOS,PF,Steals,82,100,18
 Trayce Jackson-Davis,TOR,C,Games Played,32,50,18
-Walter Clayton Jr.,DAL,PG,3PM,32,50,18
 Hugo Gonzalez,BOS,SG,Blocks,32,50,18
 Sam Merrill,CLE,SG,Blocks,32,50,18
 Thomas Bryant,CLE,C,Blocks,32,50,18
@@ -763,24 +760,24 @@ Jerami Grant,MEM,PF,3PM,32,50,18
 Jamaree Bouyea,PHX,PG,Steals,32,50,18
 LaMelo Ball,MIN,PG,Steals,32,50,18
 Jordan McLaughlin,SA,PG,3PM,32,50,18
+Walter Clayton Jr.,DAL,PG,3PM,32,50,18
 Jordan Goodwin,PHX,PG,Points,981,1000,19
 Jaylin Williams,OKC,C,Assists,481,500,19
 Kevin Durant,HOU,SF,Assists,481,500,19
 Ryan Rollins,MIL,PG,3PM,281,300,19
-Wendell Carter Jr.,ORL,C,Blocks,231,250,19
 Kevin Durant,HOU,SF,3PM,231,250,19
 Domantas Sabonis,SAC,C,Steals,231,250,19
-Kris Dunn,LAC,SG,Games Played,181,200,19
-Julian Strawther,DEN,SG,Games Played,181,200,19
+Wendell Carter Jr.,ORL,C,Blocks,231,250,19
 Jamal Shead,TOR,PG,3PM,181,200,19
+Julian Strawther,DEN,SG,Games Played,181,200,19
 Paul Reed,DET,C,Games Played,131,150,19
 Aaron Nesmith,IND,SF,Blocks,131,150,19
-Nickeil Alexander-Walker,ATL,SG,Steals,131,150,19
 Jeremiah Fears,NO,PG,Steals,131,150,19
-Jrue Holiday,POR,PG,Steals,81,100,19
+Nickeil Alexander-Walker,ATL,SG,Steals,131,150,19
 Dominick Barlow,PHI,C,Games Played,81,100,19
 Isaiah Collier,UTAH,PG,3PM,81,100,19
 Ryan Dunn,PHX,SF,Blocks,81,100,19
+Jrue Holiday,POR,PG,Steals,81,100,19
 Asa Newell,ATL,PF,3PM,31,50,19
 Bronny James,LAL,SG,3PM,31,50,19
 DaRon Holmes II,DEN,PF,Games Played,31,50,19
@@ -792,8 +789,8 @@ Georges Niang,GS,PF,3PM,31,50,19
 Taylor Hendricks,MEM,PF,Blocks,31,50,19
 Brayden Burries,MIL,SG,Steals,31,50,19
 Ousmane Dieng,MIL,PF,Steals,31,50,19
-Sandro Mamukelashvili,LAL,C,3PM,31,50,19
 Carter Bryant,SA,PF,Blocks,31,50,19
+Sandro Mamukelashvili,LAL,C,3PM,31,50,19
 Payton Pritchard,BOS,PG,3PM,930,950,20
 Devin Vassell,SA,SG,3PM,830,850,20
 Miles McBride,NY,SG,3PM,430,450,20
@@ -808,12 +805,12 @@ Vit Krejci,POR,SG,3PM,30,50,20
 Javonte Green,DET,SG,Blocks,30,50,20
 Tyus Jones,DEN,PG,Games Played,30,50,20
 Jase Richardson,ORL,SG,Steals,30,50,20
-Luguentz Dort,ATL,PF,Steals,30,50,20
 Ajay Mitchell,OKC,SG,Blocks,30,50,20
 Giannis Antetokounmpo,MIA,PF,Blocks,30,50,20
 Charles Bassey,GS,C,Games Played,30,50,20
 Ja'Kobe Walter,TOR,SG,Blocks,30,50,20
 Emanuel Sharp,SAC,SG,3PM,30,50,20
+Luguentz Dort,ATL,PF,Steals,30,50,20
 Nikola Jokic,DEN,C,Steals,1079,1100,21
 Sam Merrill,CLE,SG,Rebounds,479,500,21
 Jabari Smith Jr.,HOU,PF,Assists,479,500,21
@@ -823,10 +820,10 @@ Jalen Duren,DET,C,Games Played,279,300,21
 Evan Mobley,CLE,PF,Steals,279,300,21
 Quenton Jackson,IND,PG,Rebounds,229,250,21
 Fred VanVleet,HOU,PG,Steals,229,250,21
-Moussa Diabate,CHA,PF,Steals,129,150,21
 Isaiah Hartenstein,OKC,C,Games Played,129,150,21
 Kyshawn George,WSH,SG,Blocks,129,150,21
 Brice Sensabaugh,UTAH,SF,Steals,129,150,21
+Moussa Diabate,CHA,PF,Steals,129,150,21
 Anthony Black,ORL,PG,Blocks,129,150,21
 Tony Bradley,UTAH,C,Games Played,79,100,21
 De'Anthony Melton,GS,SG,Games Played,79,100,21
@@ -837,13 +834,13 @@ Cameron Boozer,MEM,PF,3PM,29,50,21
 Nolan Traore,BKN,SG,Blocks,29,50,21
 Paul Reed,DET,C,3PM,29,50,21
 Daeqwon Plowden,SAC,SG,Steals,29,50,21
-Julian Strawther,DEN,SG,Blocks,29,50,21
-Tidjane Salaun,CHA,PF,Blocks,29,50,21
 Peyton Watson,CLE,SF,3PM,29,50,21
 Brayden Burries,MIL,SG,Games Played,29,50,21
 Kel'el Ware,MIL,C,Games Played,29,50,21
 Trey Lyles,MIN,PF,Games Played,29,50,21
 Leaky Black,SAC,SF,Steals,29,50,21
+Tidjane Salaun,CHA,PF,Blocks,29,50,21
+Julian Strawther,DEN,SG,Blocks,29,50,21
 Brandin Podziemski,GS,SG,Points,2978,3000,22
 Victor Wembanyama,SA,C,Blocks,728,750,22
 Paolo Banchero,ORL,PF,3PM,378,400,22
@@ -891,8 +888,8 @@ RJ Barrett,TOR,SF,3PM,277,300,23
 Jaylen Wells,MEM,SG,Games Played,177,200,23
 Stephon Castle,SA,SG,Games Played,177,200,23
 Kyle Filipowski,UTAH,C,Steals,127,150,23
-Ryan Kalkbrenner,CHA,C,Blocks,127,150,23
 Zach Edey,MEM,C,Blocks,127,150,23
+Ryan Kalkbrenner,CHA,C,Blocks,127,150,23
 Tyler Herro,MIL,SG,3PM,77,100,23
 Obi Toppin,IND,PF,Blocks,77,100,23
 LaMelo Ball,MIN,PG,3PM,77,100,23
@@ -901,7 +898,6 @@ Darryn Peterson,UTAH,SG,Games Played,27,50,23
 Noa Essengue,CHI,PF,Games Played,27,50,23
 Jericho Sims,MIL,C,Blocks,27,50,23
 Ivica Zubac,IND,C,Games Played,27,50,23
-Zaccharie Risacher,DAL,SF,Steals,27,50,23
 Bennett Stirtz,OKC,PG,Games Played,27,50,23
 Bobby Portis,MIA,PF,Games Played,27,50,23
 Julius Randle,BKN,PF,Games Played,27,50,23
@@ -911,10 +907,11 @@ Georges Niang,GS,PF,Games Played,27,50,23
 Allen Graves,TOR,PF,Games Played,27,50,23
 Miles Bridges,PHX,PF,Games Played,27,50,23
 Jordan Goodwin,PHX,PG,Blocks,27,50,23
-Walker Kessler,LAL,C,Steals,27,50,23
 Matisse Thybulle,LAL,SF,Games Played,27,50,23
-Sandro Mamukelashvili,LAL,C,Games Played,27,50,23
 Carter Bryant,SA,PF,Steals,27,50,23
+Zaccharie Risacher,DAL,SF,Steals,27,50,23
+Walker Kessler,LAL,C,Steals,27,50,23
+Sandro Mamukelashvili,LAL,C,Games Played,27,50,23
 Victor Wembanyama,SA,C,Assists,726,750,24
 Jayson Tatum,BOS,SF,Games Played,626,650,24
 Scottie Barnes,TOR,PF,Steals,476,500,24
@@ -942,10 +939,7 @@ Cameron Johnson,DEN,PF,Games Played,76,100,24
 Vit Krejci,POR,SG,Games Played,26,50,24
 Tyler Herro,MIL,SG,Games Played,26,50,24
 Jalen Slawson,IND,SF,3PM,26,50,24
-Zaccharie Risacher,DAL,SF,3PM,26,50,24
-Zaccharie Risacher,DAL,SF,Games Played,26,50,24
 Aaron Wiggins,ATL,SG,Games Played,26,50,24
-Naz Reid,CHA,C,Games Played,26,50,24
 Keaton Wagler,LAC,SG,Games Played,26,50,24
 Klay Thompson,MIA,SF,Games Played,26,50,24
 Pelle Larsson,MIA,SG,Blocks,26,50,24
@@ -955,13 +949,16 @@ Duncan Robinson,DET,SF,Blocks,26,50,24
 Kevin Huerter,DET,SG,Blocks,26,50,24
 Yaxel Lendeborg,GS,SF,Steals,26,50,24
 Kel'el Ware,MIL,C,3PM,26,50,24
-Walker Kessler,LAL,C,Games Played,26,50,24
-Collin Sexton,LAL,SG,Games Played,26,50,24
 Darius Acuff Jr.,SAC,PG,Games Played,26,50,24
 De'Andre Hunter,SAC,SF,Games Played,26,50,24
 Emanuel Sharp,SAC,SG,Games Played,26,50,24
 Maxime Raynaud,SAC,C,3PM,26,50,24
 Dylan Harper,SA,SG,Blocks,26,50,24
+Naz Reid,CHA,C,Games Played,26,50,24
+Zaccharie Risacher,DAL,SF,3PM,26,50,24
+Zaccharie Risacher,DAL,SF,Games Played,26,50,24
+Walker Kessler,LAL,C,Games Played,26,50,24
+Collin Sexton,LAL,SG,Games Played,26,50,24
 Maxime Raynaud,SAC,C,Points,975,1000,25
 Kevin Huerter,DET,SG,Points,475,500,25
 Al Horford,GS,C,Points,475,500,25
@@ -973,26 +970,21 @@ Jaylon Tyson,CLE,SF,Assists,225,250,25
 Kel'el Ware,MIL,C,Rebounds,225,250,25
 Ayo Dosunmu,MIN,SG,Rebounds,225,250,25
 Patrick Williams,CHI,PF,Blocks,225,250,25
-Jarred Vanderbilt,LAL,PF,Games Played,175,200,25
 Tyrese Maxey,PHI,PG,Blocks,175,200,25
 Tristan da Silva,ORL,SF,Games Played,175,200,25
+Jarred Vanderbilt,LAL,PF,Games Played,175,200,25
 Darius Garland,LAC,PG,3PM,125,150,25
 Jaylen Wells,MEM,SG,Steals,125,150,25
 GG Jackson,MEM,PF,Steals,75,100,25
 Anthony Gill,WSH,PF,Steals,75,100,25
-Jrue Holiday,POR,PG,Games Played,75,100,25
 Craig Porter Jr.,CLE,PG,Blocks,75,100,25
 Cedric Coward,MEM,SG,Steals,75,100,25
 Darius Acuff Jr.,SAC,PG,3PM,75,100,25
+Jrue Holiday,POR,PG,Games Played,75,100,25
 Kawhi Leonard,TOR,SF,Blocks,25,50,25
 Nate Ament,MIL,SF,Games Played,25,50,25
 Kelly Oubre Jr.,IND,SF,Games Played,25,50,25
-Morez Johnson Jr.,DAL,C,Games Played,25,50,25
-Walter Clayton Jr.,DAL,PG,Games Played,25,50,25
 Trevon Brazile,DEN,PF,Games Played,25,50,25
-Cameron Johnson,DEN,PF,Blocks,25,50,25
-Marvin Bagley III,DEN,PF,Games Played,25,50,25
-Christian Anderson,CHA,PG,Games Played,25,50,25
 Giannis Antetokounmpo,MIA,PF,Games Played,25,50,25
 Ryan Conwell,MIA,SG,Games Played,25,50,25
 Jaxson Hayes,UTAH,C,Games Played,25,50,25
@@ -1003,10 +995,15 @@ Kris Murray,MEM,SF,Games Played,25,50,25
 Miles Bridges,PHX,PF,Steals,25,50,25
 Jamaree Bouyea,PHX,PG,3PM,25,50,25
 Rasheer Fleming,PHX,PF,Steals,25,50,25
-Quentin Grimes,LAL,SG,Games Played,25,50,25
 Jonathan Kuminga,MIN,SF,Steals,25,50,25
 Bones Hyland,MIN,PG,Blocks,25,50,25
+Christian Anderson,CHA,PG,Games Played,25,50,25
 Buddy Hield,CHI,SG,Games Played,25,50,25
+Morez Johnson Jr.,DAL,C,Games Played,25,50,25
+Walter Clayton Jr.,DAL,PG,Games Played,25,50,25
+Cameron Johnson,DEN,PF,Blocks,25,50,25
+Marvin Bagley III,DEN,PF,Games Played,25,50,25
+Quentin Grimes,LAL,SG,Games Played,25,50,25
 Rudy Gobert,MIN,C,Rebounds,3724,3750,26
 Anthony Black,ORL,PG,Rebounds,724,750,26
 Shai Gilgeous-Alexander,OKC,PG,Games Played,474,500,26
@@ -1019,9 +1016,9 @@ Myles Turner,MIL,C,3PM,174,200,26
 Karlo Matkovic,NO,PF,Games Played,124,150,26
 Paul Reed,DET,C,Steals,124,150,26
 Malik Monk,SAC,SG,Blocks,124,150,26
-Sidy Cissoko,POR,SF,Steals,74,100,26
 Ace Bailey,UTAH,SF,Blocks,74,100,26
 Al Horford,GS,C,Blocks,74,100,26
+Sidy Cissoko,POR,SF,Steals,74,100,26
 Royce O'Neale,CHA,SF,3PM,24,50,26
 Jaime Jaquez Jr.,MIL,SF,Games Played,24,50,26
 Anthony Davis,WSH,PF,Games Played,24,50,26
@@ -1031,7 +1028,6 @@ Bogdan Bogdanovic,HOU,SG,3PM,24,50,26
 Bogdan Bogdanovic,HOU,SG,Games Played,24,50,26
 Jericho Sims,MIL,C,Steals,24,50,26
 Kelly Oubre Jr.,IND,SF,Steals,24,50,26
-Luguentz Dort,ATL,PF,Games Played,24,50,26
 Aaron Wiggins,ATL,SG,Steals,24,50,26
 Giannis Antetokounmpo,MIA,PF,Steals,24,50,26
 AJ Dybantsa,WSH,SF,Games Played,24,50,26
@@ -1040,6 +1036,7 @@ James Harden,CLE,PG,Blocks,24,50,26
 Peyton Watson,CLE,SF,Games Played,24,50,26
 Allen Graves,TOR,PF,3PM,24,50,26
 Isaiah Stewart,MEM,C,Blocks,24,50,26
+Luguentz Dort,ATL,PF,Games Played,24,50,26
 Ziaire Williams,LAL,SF,Games Played,24,50,26
 Collin Sexton,LAL,SG,3PM,24,50,26
 Keyonte George,UTAH,PG,Assists,1223,1250,27
@@ -1070,11 +1067,8 @@ Collin Gillespie,PHX,PG,Blocks,23,50,27
 Darryn Peterson,UTAH,SG,Blocks,23,50,27
 Mario Hezonja,CLE,PF,3PM,23,50,27
 Chaney Johnson,BKN,SF,Steals,23,50,27
-Leonard Miller,CHI,SF,Blocks,23,50,27
-Zach Collins,CHI,C,Blocks,23,50,27
 LeBron James,PHI,PF,Steals,23,50,27
 Dominick Barlow,PHI,C,3PM,23,50,27
-DeMar DeRozan,DEN,SF,Games Played,23,50,27
 Cam Christie,LAC,SG,Steals,23,50,27
 Myron Gardner,MIA,SF,Steals,23,50,27
 Deandre Ayton,WSH,C,Games Played,23,50,27
@@ -1086,6 +1080,9 @@ Isaiah Joe,DET,SG,Steals,23,50,27
 John Collins,DET,PF,Blocks,23,50,27
 Isaiah Stewart,MEM,C,Games Played,23,50,27
 Rasheer Fleming,PHX,PF,Blocks,23,50,27
+Leonard Miller,CHI,SF,Blocks,23,50,27
+Zach Collins,CHI,C,Blocks,23,50,27
+DeMar DeRozan,DEN,SF,Games Played,23,50,27
 Ziaire Williams,LAL,SF,Steals,23,50,27
 Nikola Vucevic,ORL,C,Rebounds,6472,6500,28
 Josh Hart,NY,SF,Rebounds,2222,2250,28
@@ -1106,16 +1103,11 @@ Kyrie Irving,DAL,PG,Blocks,72,100,28
 Daeqwon Plowden,SAC,SG,3PM,72,100,28
 Jevon Carter,ORL,PG,3PM,72,100,28
 Ben Sheppard,IND,SG,Blocks,22,50,28
-Rui Hachimura,LAC,PF,Games Played,22,50,28
 Egor Demin,BKN,SG,Blocks,22,50,28
 Tyler Herro,MIL,SG,Steals,22,50,28
 Kelly Oubre Jr.,IND,SF,Blocks,22,50,28
-Jayson Kent,POR,SF,3PM,22,50,28
 LeBron James,PHI,PF,Games Played,22,50,28
 Kentavious Caldwell-Pope,PHI,SF,Steals,22,50,28
-Kingston Flemings,ATL,PG,Games Played,22,50,28
-Naz Reid,CHA,C,Steals,22,50,28
-Grayson Allen,CHA,SG,Games Played,22,50,28
 Aday Mara,OKC,C,Games Played,22,50,28
 Bennett Stirtz,OKC,PG,Steals,22,50,28
 AJ Dybantsa,WSH,SF,Steals,22,50,28
@@ -1130,6 +1122,10 @@ Kel'el Ware,MIL,C,Steals,22,50,28
 AJ Green,MIL,SG,Blocks,22,50,28
 LaMelo Ball,MIN,PG,Games Played,22,50,28
 Leaky Black,SAC,SF,Games Played,22,50,28
+Naz Reid,CHA,C,Steals,22,50,28
+Grayson Allen,CHA,SG,Games Played,22,50,28
+Jayson Kent,POR,SF,3PM,22,50,28
+Kingston Flemings,ATL,PG,Games Played,22,50,28
 Tre Jones,CHI,PG,Blocks,22,50,28
 Jayson Tatum,BOS,SF,3PM,1671,1700,29
 Svi Mykhailiuk,UTAH,SF,Points,971,1000,29
@@ -1137,16 +1133,16 @@ Clint Capela,HOU,C,Games Played,421,450,29
 Keldon Johnson,SA,PF,Steals,321,350,29
 Jaylen Wells,MEM,SG,3PM,321,350,29
 Rudy Gobert,MIN,C,Games Played,321,350,29
-Desmond Bane,ORL,SG,3PM,271,300,29
 Clint Capela,HOU,C,Steals,271,300,29
+Desmond Bane,ORL,SG,3PM,271,300,29
 CJ McCollum,ATL,PG,Assists,221,250,29
 Sion James,CHA,SG,Assists,221,250,29
 Ausar Thompson,DET,SF,Games Played,221,250,29
 Matas Buzelis,CHI,SF,Blocks,221,250,29
-Donovan Clingan,POR,C,Games Played,171,200,29
 Gui Santos,GS,PF,Games Played,171,200,29
 Ryan Dunn,PHX,SF,Games Played,171,200,29
 Jordan Goodwin,PHX,PG,3PM,171,200,29
+Donovan Clingan,POR,C,Games Played,171,200,29
 Chet Holmgren,OKC,PF,Steals,121,150,29
 De'Anthony Melton,GS,SG,Steals,121,150,29
 Pelle Larsson,MIA,SG,3PM,121,150,29
@@ -1160,8 +1156,6 @@ Andre Drummond,NY,C,Games Played,21,50,29
 Nate Ament,MIL,SF,3PM,21,50,29
 Joan Beringer,MIN,C,Steals,21,50,29
 Mo Bamba,UTAH,C,Games Played,21,50,29
-Jayson Kent,POR,SF,Games Played,21,50,29
-Zaccharie Risacher,DAL,SF,Blocks,21,50,29
 Baba Miller,LAC,SF,Games Played,21,50,29
 Ryan Conwell,MIA,SG,Steals,21,50,29
 Mitchell Robinson,BOS,C,Games Played,21,50,29
@@ -1171,6 +1165,8 @@ Matisse Thybulle,LAL,SF,Blocks,21,50,29
 Darius Acuff Jr.,SAC,PG,Steals,21,50,29
 Zach LaVine,SAC,SG,Blocks,21,50,29
 Emanuel Sharp,SAC,SG,Steals,21,50,29
+Jayson Kent,POR,SF,Games Played,21,50,29
+Zaccharie Risacher,DAL,SF,Blocks,21,50,29
 Draymond Green,GS,PF,Games Played,970,1000,30
 Lauri Markkanen,UTAH,PF,3PM,670,700,30
 Keyonte George,UTAH,PG,3PM,520,550,30
@@ -1182,23 +1178,18 @@ Paolo Banchero,ORL,PF,Steals,220,250,30
 CJ McCollum,ATL,PG,3PM,120,150,30
 Javonte Green,DET,SG,3PM,120,150,30
 Franz Wagner,ORL,SF,Blocks,120,150,30
-Donovan Clingan,POR,C,3PM,120,150,30
-Tidjane Salaun,CHA,PF,3PM,120,150,30
 Scotty Pippen Jr.,MEM,PG,Games Played,120,150,30
+Tidjane Salaun,CHA,PF,3PM,120,150,30
+Donovan Clingan,POR,C,3PM,120,150,30
 Nolan Traore,BKN,SG,Games Played,70,100,30
 Jarace Walker,IND,PF,Blocks,70,100,30
 Aaron Wiggins,ATL,SG,3PM,70,100,30
-Cameron Johnson,DEN,PF,Steals,70,100,30
 Pete Nance,MIL,PF,3PM,70,100,30
+Cameron Johnson,DEN,PF,Steals,70,100,30
 Josh Green,UTAH,SG,Games Played,20,50,30
 Keshad Johnson,MIA,SF,Steals,20,50,30
 Labaron Philon Jr.,PHI,PG,Games Played,20,50,30
-Zach Collins,CHI,C,Steals,20,50,30
-Caleb Martin,DAL,SG,Blocks,20,50,30
-Moussa Cisse,DAL,C,Steals,20,50,30
 Jaylen Brown,PHI,SF,Steals,20,50,30
-Zuby Ejiofor,ATL,PF,Games Played,20,50,30
-Jock Landale,ATL,C,Blocks,20,50,30
 Sion James,CHA,SG,Blocks,20,50,30
 Max Strus,LAC,SF,Games Played,20,50,30
 Keon Ellis,BKN,SG,Steals,20,50,30
@@ -1210,32 +1201,30 @@ Jahmai Mashack,MEM,SG,Blocks,20,50,30
 Kasparas Jakucionis,MIL,PG,Games Played,20,50,30
 Pete Nance,MIL,PF,Blocks,20,50,30
 DeAndre Jordan,NO,C,Games Played,20,50,30
+Jock Landale,ATL,C,Blocks,20,50,30
+Zuby Ejiofor,ATL,PF,Games Played,20,50,30
+Zach Collins,CHI,C,Steals,20,50,30
 Jordan Hawkins,CHI,SG,3PM,20,50,30
+Caleb Martin,DAL,SG,Blocks,20,50,30
+Moussa Cisse,DAL,C,Steals,20,50,30
 Stephen Curry,GS,PG,3PM,4319,4350,31
 CJ McCollum,ATL,PG,Points,969,1000,31
 Jericho Sims,MIL,C,Rebounds,469,500,31
 Jalen Johnson,ATL,PF,Steals,269,300,31
-Jarred Vanderbilt,LAL,PF,Assists,219,250,31
 Ronald Holland II,DET,PF,Assists,219,250,31
+Jarred Vanderbilt,LAL,PF,Assists,219,250,31
 P.J. Washington,DAL,PF,Steals,169,200,31
-Derrick Jones Jr.,LAC,SF,3PM,169,200,31
-Kris Dunn,LAC,SG,3PM,169,200,31
 Kyle Filipowski,UTAH,C,Games Played,169,200,31
 Adem Bona,PHI,C,Blocks,169,200,31
-Tidjane Salaun,CHA,PF,Games Played,119,150,31
 Isaiah Hartenstein,OKC,C,Steals,119,150,31
 Oso Ighodaro,PHX,C,Steals,119,150,31
+Tidjane Salaun,CHA,PF,Games Played,119,150,31
 Tyler Kolek,NY,PG,3PM,69,100,31
 Al Horford,GS,C,Games Played,69,100,31
 Kon Knueppel,CHA,SF,Blocks,19,50,31
 Ben Saraf,BKN,SG,3PM,19,50,31
 Mohamed Diawara,NY,SF,Steals,19,50,31
-Coby White,CHA,PG,Steals,19,50,31
-Rui Hachimura,LAC,PF,Steals,19,50,31
 David Jones Garcia,SA,SF,Games Played,19,50,31
-Ja Morant,POR,PG,3PM,19,50,31
-Naji Marshall,DAL,SF,Blocks,19,50,31
-Grayson Allen,CHA,SG,Steals,19,50,31
 Gradey Dick,LAC,SG,Games Played,19,50,31
 Klay Thompson,MIA,SF,Blocks,19,50,31
 Pacome Dadiet,NY,SF,3PM,19,50,31
@@ -1246,11 +1235,15 @@ Alijah Martin,TOR,SG,Steals,19,50,31
 Jerami Grant,MEM,PF,Games Played,19,50,31
 Pete Nance,MIL,PF,Steals,19,50,31
 Jamaree Bouyea,PHX,PG,Blocks,19,50,31
-Quentin Grimes,LAL,SG,Steals,19,50,31
-Sandro Mamukelashvili,LAL,C,Steals,19,50,31
 Zyon Pullin,MIN,SG,Games Played,19,50,31
+Grayson Allen,CHA,SG,Steals,19,50,31
+Coby White,CHA,PG,Steals,19,50,31
+Ja Morant,POR,PG,3PM,19,50,31
 Norman Powell,CHI,SG,Steals,19,50,31
 Buddy Hield,CHI,SG,Steals,19,50,31
+Naji Marshall,DAL,SF,Blocks,19,50,31
+Quentin Grimes,LAL,SG,Steals,19,50,31
+Sandro Mamukelashvili,LAL,C,Steals,19,50,31
 Josh Giddey,CHI,PG,Assists,1218,1250,32
 Precious Achiuwa,SAC,C,Points,968,1000,32
 Patrick Williams,CHI,PF,Games Played,368,400,32
@@ -1275,7 +1268,6 @@ Branden Carlson,POR,C,Games Played,18,50,32
 Malevy Leons,GS,SF,Steals,18,50,32
 Larry Nance Jr.,IND,PF,3PM,18,50,32
 Chaney Johnson,BKN,SF,3PM,18,50,32
-Leonard Miller,CHI,SF,Steals,18,50,32
 Trevon Brazile,DEN,PF,3PM,18,50,32
 Cam Christie,LAC,SG,3PM,18,50,32
 Bobby Portis,MIA,PF,Steals,18,50,32
@@ -1285,6 +1277,7 @@ Kasparas Jakucionis,MIL,PG,3PM,18,50,32
 Ayo Dosunmu,MIN,SG,Blocks,18,50,32
 Leaky Black,SAC,SF,3PM,18,50,32
 Tarris Reed Jr.,SA,C,Games Played,18,50,32
+Leonard Miller,CHI,SF,Steals,18,50,32
 Amen Thompson,HOU,SF,Points,3467,3500,33
 Collin Gillespie,PHX,PG,Points,1467,1500,33
 Bam Adebayo,MIA,C,Games Played,667,700,33
@@ -1298,14 +1291,14 @@ Miles McBride,NY,SG,Steals,217,250,33
 Landry Shamet,NY,SG,Rebounds,217,250,33
 Keegan Murray,SAC,PF,Blocks,217,250,33
 Naz Reid,CHA,C,Rebounds,217,250,33
-Daniel Gafford,DAL,C,Games Played,167,200,33
 Moussa Diabate,CHA,PF,Games Played,167,200,33
+Daniel Gafford,DAL,C,Games Played,167,200,33
 Jared McCain,OKC,SG,3PM,117,150,33
 Ryan Dunn,PHX,SF,Steals,117,150,33
-Robert Williams III,POR,C,Steals,67,100,33
-Grayson Allen,CHA,SG,3PM,67,100,33
 Kobe Sanders,LAC,SG,Steals,67,100,33
 Rasheer Fleming,PHX,PF,Games Played,67,100,33
+Grayson Allen,CHA,SG,3PM,67,100,33
+Robert Williams III,POR,C,Steals,67,100,33
 Asa Newell,ATL,PF,Steals,17,50,33
 Tony Bradley,UTAH,C,Steals,17,50,33
 Quinten Post,MEM,C,Games Played,17,50,33
@@ -1313,8 +1306,6 @@ Micah Potter,POR,C,Games Played,17,50,33
 Alex Morales,ORL,PG,Games Played,17,50,33
 Noa Essengue,CHI,PF,3PM,17,50,33
 Braden Smith,IND,PG,Games Played,17,50,33
-Morez Johnson Jr.,DAL,C,Steals,17,50,33
-Santi Aldama,DAL,PF,Games Played,17,50,33
 Jaylen Brown,PHI,SF,Games Played,17,50,33
 Dean Wade,PHI,PF,Steals,17,50,33
 Nikola Topic,OKC,SG,Games Played,17,50,33
@@ -1326,6 +1317,8 @@ Cam Spencer,MEM,PG,Blocks,17,50,33
 Jonathan Kuminga,MIN,SF,Blocks,17,50,33
 Norman Powell,CHI,SG,Games Played,17,50,33
 Nic Claxton,CHI,C,Games Played,17,50,33
+Morez Johnson Jr.,DAL,C,Steals,17,50,33
+Santi Aldama,DAL,PF,Games Played,17,50,33
 Joel Embiid,PHI,C,Points,13966,14000,34
 Donovan Clingan,POR,C,Rebounds,1716,1750,34
 Jamal Murray,DEN,PG,3PM,1466,1500,34
@@ -1337,12 +1330,12 @@ Zion Williamson,NO,PF,Steals,316,350,34
 Jaylin Williams,OKC,C,3PM,266,300,34
 Tari Eason,HOU,PF,3PM,266,300,34
 P.J. Washington,DAL,PF,Blocks,166,200,34
-Jarred Vanderbilt,LAL,PF,Steals,166,200,34
-Naji Marshall,DAL,SF,Games Played,166,200,34
 Bilal Coulibaly,WSH,SF,Blocks,166,200,34
 Keyonte George,UTAH,PG,Steals,166,200,34
 Immanuel Quickley,TOR,PG,Steals,166,200,34
 Scotty Pippen Jr.,MEM,PG,Steals,166,200,34
+Naji Marshall,DAL,SF,Games Played,166,200,34
+Jarred Vanderbilt,LAL,PF,Steals,166,200,34
 Kawhi Leonard,TOR,SF,3PM,116,150,34
 Zeke Nnaji,DEN,PF,3PM,116,150,34
 Gary Trent Jr.,MIL,SG,Steals,116,150,34
@@ -1359,9 +1352,7 @@ Mike Conley,BOS,PG,3PM,16,50,34
 Graham Ike,GS,C,Games Played,16,50,34
 Chaney Johnson,BKN,SF,Blocks,16,50,34
 Noa Essengue,CHI,PF,Steals,16,50,34
-Santi Aldama,DAL,PF,3PM,16,50,34
 Dean Wade,PHI,PF,Games Played,16,50,34
-Kingston Flemings,ATL,PG,Steals,16,50,34
 Trevon Brazile,DEN,PF,Blocks,16,50,34
 Nique Clifford,OKC,SG,Games Played,16,50,34
 Ron Harper Jr.,BOS,SF,Steals,16,50,34
@@ -1371,8 +1362,10 @@ Marcus Smart,HOU,PG,Steals,16,50,34
 Ousmane Dieng,MIL,PF,Blocks,16,50,34
 Khaman Maluach,PHX,C,Steals,16,50,34
 Trendon Watford,NO,PF,Games Played,16,50,34
+Kingston Flemings,ATL,PG,Steals,16,50,34
 Nic Claxton,CHI,C,Blocks,16,50,34
 Jordan Hawkins,CHI,SG,Games Played,16,50,34
+Santi Aldama,DAL,PF,3PM,16,50,34
 Joel Embiid,PHI,C,Rebounds,5465,5500,35
 Christian Braun,DEN,SG,Rebounds,1215,1250,35
 Austin Reaves,LAL,SG,3PM,665,700,35
@@ -1405,20 +1398,20 @@ Landry Shamet,NY,SG,Blocks,15,50,35
 Bruce Thornton,HOU,PG,Games Played,15,50,35
 Ivica Zubac,IND,C,Blocks,15,50,35
 Kobe Brown,IND,PF,Steals,15,50,35
-Marcus Sasser,DAL,PG,Games Played,15,50,35
 Dean Wade,PHI,PF,3PM,15,50,35
-Jock Landale,ATL,C,Steals,15,50,35
-DeMar DeRozan,DEN,SF,Steals,15,50,35
-Dennis Schroder,CHA,PG,Games Played,15,50,35
 Brooks Barnhizer,OKC,SG,Steals,15,50,35
 Myron Gardner,MIA,SF,Blocks,15,50,35
 Mitchell Robinson,BOS,C,Steals,15,50,35
 Grant Nelson,BKN,SF,Games Played,15,50,35
 Tolu Smith,DET,PF,Blocks,15,50,35
 Brandon Williams,GS,PG,3PM,15,50,35
-Collin Sexton,LAL,SG,Steals,15,50,35
 Saddiq Bey,NO,SF,Blocks,15,50,35
 De'Andre Hunter,SAC,SF,Steals,15,50,35
+Dennis Schroder,CHA,PG,Games Played,15,50,35
+Jock Landale,ATL,C,Steals,15,50,35
+Marcus Sasser,DAL,PG,Games Played,15,50,35
+DeMar DeRozan,DEN,SF,Steals,15,50,35
+Collin Sexton,LAL,SG,Steals,15,50,35
 Zach Edey,MEM,C,Points,964,1000,36
 Devin Booker,PHX,SG,Games Played,764,800,36
 Nikola Vucevic,ORL,C,Games Played,614,650,36
@@ -1446,7 +1439,6 @@ Josh Minott,BKN,SF,Blocks,14,50,36
 Jamison Battle,TOR,SF,Blocks,14,50,36
 Jabari Walker,PHI,PF,Blocks,14,50,36
 Larry Nance Jr.,IND,PF,Steals,14,50,36
-Walter Clayton Jr.,DAL,PG,Steals,14,50,36
 Baba Miller,LAC,SF,Blocks,14,50,36
 Max Strus,LAC,SF,Steals,14,50,36
 Gradey Dick,LAC,SG,3PM,14,50,36
@@ -1458,6 +1450,7 @@ Jerami Grant,MEM,PF,Blocks,14,50,36
 Olivier-Maxence Prosper,MEM,PF,Blocks,14,50,36
 Kasparas Jakucionis,MIL,PG,Steals,14,50,36
 Adou Thiero,LAL,SF,Steals,14,50,36
+Walter Clayton Jr.,DAL,PG,Steals,14,50,36
 Sandro Mamukelashvili,LAL,C,Blocks,14,50,36
 Draymond Green,GS,PF,Steals,1263,1300,37
 Keldon Johnson,SA,PF,Assists,963,1000,37
@@ -1475,11 +1468,8 @@ Tre Mann,WSH,PG,Games Played,13,50,37
 Malevy Leons,GS,SF,Blocks,13,50,37
 Cormac Ryan,MIL,SG,Games Played,13,50,37
 Braden Smith,IND,PG,Steals,13,50,37
-Ja Morant,POR,PG,Steals,13,50,37
 Chris Youngblood,POR,SG,Games Played,13,50,37
 LeBron James,PHI,PF,Blocks,13,50,37
-Kingston Flemings,ATL,PG,3PM,13,50,37
-Naz Reid,CHA,C,Blocks,13,50,37
 Kobe Sanders,LAC,SG,Blocks,13,50,37
 Simone Fontecchio,MIA,SF,Blocks,13,50,37
 James Wiseman,NY,C,Blocks,13,50,37
@@ -1492,6 +1482,9 @@ Jaylen Clark,MIN,SG,Blocks,13,50,37
 Michael Porter Jr.,NO,SF,3PM,13,50,37
 DeAndre Jordan,NO,C,Blocks,13,50,37
 Leaky Black,SAC,SF,Blocks,13,50,37
+Naz Reid,CHA,C,Blocks,13,50,37
+Ja Morant,POR,PG,Steals,13,50,37
+Kingston Flemings,ATL,PG,3PM,13,50,37
 Stephen Curry,GS,PG,Steals,1612,1650,38
 Clint Capela,HOU,C,Blocks,562,600,38
 Ben Sheppard,IND,SG,Rebounds,462,500,38
@@ -1499,20 +1492,20 @@ T.J. McConnell,IND,PG,Games Played,462,500,38
 Sam Hauser,BOS,PF,Games Played,362,400,38
 Jalen Brunson,NY,PG,Games Played,312,350,38
 Baylor Scheierman,BOS,SF,3PM,162,200,38
-Scoot Henderson,POR,PG,Steals,162,200,38
 Noah Clowney,BKN,PF,Games Played,162,200,38
-Daniel Gafford,DAL,C,Steals,112,150,38
+Scoot Henderson,POR,PG,Steals,162,200,38
 Jaylin Williams,OKC,C,Blocks,112,150,38
 Svi Mykhailiuk,UTAH,SF,Games Played,112,150,38
 Desmond Bane,ORL,SG,Steals,112,150,38
+Daniel Gafford,DAL,C,Steals,112,150,38
 Kawhi Leonard,TOR,SF,Games Played,62,100,38
 Anthony Gill,WSH,PF,3PM,62,100,38
 Joan Beringer,MIN,C,Blocks,62,100,38
-Grant Williams,CHA,PF,Steals,62,100,38
 Will Riley,WSH,SF,Steals,62,100,38
 Taylor Hendricks,MEM,PF,3PM,62,100,38
 Javon Small,MEM,PG,Games Played,62,100,38
 Matisse Thybulle,LAL,SF,Steals,62,100,38
+Grant Williams,CHA,PF,Steals,62,100,38
 Tristan Enaruna,CLE,SF,Games Played,12,50,38
 Cameron Boozer,MEM,PF,Blocks,12,50,38
 Oscar Tshiebwe,HOU,C,Games Played,12,50,38
@@ -1523,13 +1516,9 @@ Mike Conley,BOS,PG,Games Played,12,50,38
 Elijah Harkless,DET,SG,Games Played,12,50,38
 Josh Dix,OKC,SG,Games Played,12,50,38
 Cormac Ryan,MIL,SG,Steals,12,50,38
-Ja Morant,POR,PG,Games Played,12,50,38
 Chris Youngblood,POR,SG,3PM,12,50,38
 Anfernee Simons,PHI,SG,Steals,12,50,38
-Zuby Ejiofor,ATL,PF,3PM,12,50,38
 Ryan Nembhard,DEN,PG,Games Played,12,50,38
-Dennis Schroder,CHA,PG,3PM,12,50,38
-Christian Anderson,CHA,PG,Steals,12,50,38
 Brandon Ingram,LAC,SF,3PM,12,50,38
 Giannis Antetokounmpo,MIA,PF,3PM,12,50,38
 Tim Hardaway Jr.,MIA,SG,3PM,12,50,38
@@ -1539,24 +1528,28 @@ Jaren Jackson Jr.,UTAH,C,Steals,12,50,38
 Keon Ellis,BKN,SG,Blocks,12,50,38
 Moritz Wagner,BKN,C,Steals,12,50,38
 Jarrett Allen,CLE,C,3PM,12,50,38
+Dennis Schroder,CHA,PG,3PM,12,50,38
+Christian Anderson,CHA,PG,Steals,12,50,38
+Ja Morant,POR,PG,Games Played,12,50,38
+Zuby Ejiofor,ATL,PF,3PM,12,50,38
 Joel Embiid,PHI,C,Games Played,511,550,39
 Jarrett Allen,CLE,C,Blocks,461,500,39
 GG Jackson,MEM,PF,3PM,211,250,39
-Julian Strawther,DEN,SG,Assists,211,250,39
 Mikal Bridges,NY,SF,Steals,211,250,39
 Bilal Coulibaly,WSH,SF,3PM,211,250,39
 Sam Merrill,CLE,SG,Games Played,211,250,39
+Julian Strawther,DEN,SG,Assists,211,250,39
 Cedric Coward,MEM,SG,3PM,161,200,39
 De'Aaron Fox,SA,PG,Games Played,111,150,39
 Andrew Wiggins,MIA,SF,Games Played,111,150,39
-Dyson Daniels,ATL,SF,3PM,111,150,39
 Kobe Sanders,LAC,SG,3PM,111,150,39
 Dru Smith,MIA,SG,Games Played,111,150,39
 Karl-Anthony Towns,NY,C,Blocks,111,150,39
-Tristan da Silva,ORL,SF,Steals,111,150,39
-Austin Reaves,LAL,SG,Blocks,111,150,39
 Jeremiah Fears,NO,PG,Games Played,111,150,39
 Derik Queen,NO,C,Steals,111,150,39
+Dyson Daniels,ATL,SF,3PM,111,150,39
+Tristan da Silva,ORL,SF,Steals,111,150,39
+Austin Reaves,LAL,SG,Blocks,111,150,39
 Nolan Traore,BKN,SG,Steals,61,100,39
 Anthony Gill,WSH,PF,Blocks,61,100,39
 Dylan Cardwell,SAC,C,Games Played,61,100,39
@@ -1564,7 +1557,6 @@ Ayo Dosunmu,MIN,SG,Steals,61,100,39
 Chris Manon,LAL,SG,Games Played,11,50,39
 Yang Hansen,POR,C,Blocks,11,50,39
 Jordan Clarkson,NY,SG,Blocks,11,50,39
-Jrue Holiday,POR,PG,Blocks,11,50,39
 Jaylin Sellers,CHI,PG,3PM,11,50,39
 Micah Peavy,OKC,SG,Steals,11,50,39
 Jaden Bradley,TOR,PG,Games Played,11,50,39
@@ -1574,9 +1566,7 @@ Mike Conley,BOS,PG,Steals,11,50,39
 Norchad Omier,CLE,PF,Games Played,11,50,39
 Bryce McGowens,NO,SG,Blocks,11,50,39
 Caris LeVert,MIL,SG,Games Played,11,50,39
-Corey Kispert,ATL,SF,Steals,11,50,39
 Trevon Brazile,DEN,PF,Steals,11,50,39
-Marvin Bagley III,DEN,PF,Blocks,11,50,39
 Svi Mykhailiuk,UTAH,SF,Blocks,11,50,39
 Jevon Carter,ORL,PG,Blocks,11,50,39
 Brandon Williams,GS,PG,Steals,11,50,39
@@ -1585,6 +1575,9 @@ Kris Murray,MEM,SF,3PM,11,50,39
 Javon Small,MEM,PG,Blocks,11,50,39
 Dillon Brooks,PHX,SF,Blocks,11,50,39
 Trey Lyles,MIN,PF,Blocks,11,50,39
+Jrue Holiday,POR,PG,Blocks,11,50,39
+Corey Kispert,ATL,SF,Steals,11,50,39
+Marvin Bagley III,DEN,PF,Blocks,11,50,39
 Day'Ron Sharpe,BKN,C,Rebounds,1710,1750,40
 Jalen Brunson,NY,PG,3PM,760,800,40
 Aaron Gordon,DEN,PF,3PM,360,400,40
@@ -1620,8 +1613,6 @@ Mario Hezonja,CLE,PF,Steals,10,50,40
 Colin Castleton,ORL,C,Games Played,10,50,40
 Alex Karaban,SAC,SF,Games Played,10,50,40
 Kobe Brown,IND,PF,Blocks,10,50,40
-Robert Williams III,POR,C,3PM,10,50,40
-Marcus Sasser,DAL,PG,3PM,10,50,40
 Darius Garland,LAC,PG,Blocks,10,50,40
 Brandon Ingram,LAC,SF,Games Played,10,50,40
 Gradey Dick,LAC,SG,Steals,10,50,40
@@ -1637,6 +1628,8 @@ Marcus Smart,HOU,PG,Blocks,10,50,40
 Adou Thiero,LAL,SF,Blocks,10,50,40
 Jalen Green,NO,SG,3PM,10,50,40
 Trendon Watford,NO,PF,Steals,10,50,40
+Robert Williams III,POR,C,3PM,10,50,40
+Marcus Sasser,DAL,PG,3PM,10,50,40
 Stephen Curry,GS,PG,Points,26959,27000,41
 Nikola Jokic,DEN,C,3PM,959,1000,41
 RJ Barrett,TOR,SF,Assists,709,750,41
@@ -1646,31 +1639,31 @@ Aaron Nesmith,IND,SF,Games Played,259,300,41
 Obi Toppin,IND,PF,Games Played,209,250,41
 Egor Demin,BKN,SG,3PM,159,200,41
 Reed Sheppard,HOU,PG,Games Played,159,200,41
-Cooper Flagg,DAL,SF,3PM,109,150,41
-Christian Braun,DEN,SG,Blocks,109,150,41
 Lauri Markkanen,UTAH,PF,Blocks,109,150,41
 Jae'Sean Tate,HOU,SF,Blocks,109,150,41
+Cooper Flagg,DAL,SF,3PM,109,150,41
+Christian Braun,DEN,SG,Blocks,109,150,41
 Spencer Jones,DEN,SF,Steals,59,100,41
 Mohamed Diawara,NY,SF,3PM,59,100,41
 Alex Caruso,OKC,SG,Blocks,59,100,41
 Anfernee Simons,PHI,SG,3PM,59,100,41
-Naz Reid,CHA,C,3PM,59,100,41
 Brook Lopez,LAC,C,Steals,59,100,41
 Khris Middleton,WSH,SF,3PM,59,100,41
 Hugo Gonzalez,BOS,SG,3PM,59,100,41
+Naz Reid,CHA,C,3PM,59,100,41
 Tre Jones,CHI,PG,3PM,59,100,41
 Jae'Sean Tate,HOU,SF,Steals,258,300,42
-Julian Strawther,DEN,SG,3PM,208,250,42
 Herbert Jones,NO,SF,Blocks,208,250,42
 Victor Wembanyama,SA,C,Games Played,208,250,42
+Julian Strawther,DEN,SG,3PM,208,250,42
 Myles Turner,MIL,C,Blocks,158,200,42
 Ronald Holland II,DET,PF,Steals,158,200,42
 Jamal Shead,TOR,PG,Steals,158,200,42
 Sion James,CHA,SG,Games Played,108,150,42
 Jake LaRavia,LAL,PF,Games Played,108,150,42
-Corey Kispert,ATL,SF,Games Played,58,100,42
 Svi Mykhailiuk,UTAH,SF,Steals,58,100,42
 Luka Doncic,LAL,PG,Blocks,58,100,42
+Corey Kispert,ATL,SF,Games Played,58,100,42
 Onyeka Okongwu,ATL,C,Points,4457,4500,43
 Tyrese Proctor,CLE,PG,Points,457,500,43
 Patrick Williams,CHI,PF,3PM,457,500,43
@@ -1678,8 +1671,8 @@ Onyeka Okongwu,ATL,C,Games Played,407,450,43
 Kenrich Williams,OKC,PF,3PM,357,400,43
 Jae'Sean Tate,HOU,SF,Games Played,357,400,43
 Jalen Duren,DET,C,Blocks,257,300,43
-Toumani Camara,POR,PF,Games Played,257,300,43
 Bam Adebayo,MIA,C,3PM,257,300,43
+Toumani Camara,POR,PF,Games Played,257,300,43
 Pascal Siakam,IND,PF,Games Played,207,250,43
 Brice Sensabaugh,UTAH,SF,Games Played,207,250,43
 Svi Mykhailiuk,UTAH,SF,Assists,207,250,43
@@ -1687,18 +1680,18 @@ Svi Mykhailiuk,UTAH,SF,3PM,207,250,43
 Taylor Hendricks,MEM,PF,Rebounds,207,250,43
 Kyle Filipowski,UTAH,C,3PM,157,200,43
 Karl-Anthony Towns,NY,C,Steals,157,200,43
-Sidy Cissoko,POR,SF,Games Played,107,150,43
 Pelle Larsson,MIA,SG,Steals,107,150,43
-Desmond Bane,ORL,SG,Games Played,107,150,43
 Jalen Smith,CHI,C,Blocks,107,150,43
+Sidy Cissoko,POR,SF,Games Played,107,150,43
+Desmond Bane,ORL,SG,Games Played,107,150,43
 Kon Knueppel,CHA,SF,Steals,57,100,43
 Karlo Matkovic,NO,PF,Steals,57,100,43
 Bryce McGowens,NO,SG,Games Played,57,100,43
 Jared McCain,OKC,SG,Games Played,57,100,43
 Brooks Barnhizer,OKC,SG,Games Played,57,100,43
 Ryan Rollins,MIL,PG,Blocks,57,100,43
-Walker Kessler,LAL,C,Blocks,57,100,43
 Jalen Smith,CHI,C,Steals,57,100,43
+Walker Kessler,LAL,C,Blocks,57,100,43
 Derrick White,BOS,PG,3PM,906,950,44
 Draymond Green,GS,PF,3PM,856,900,44
 Joel Embiid,PHI,C,Blocks,806,850,44
@@ -1716,15 +1709,15 @@ Fred VanVleet,HOU,PG,Games Played,156,200,44
 Ryan Dunn,PHX,SF,3PM,156,200,44
 Yves Missi,NO,C,Games Played,156,200,44
 T.J. McConnell,IND,PG,3PM,106,150,44
-Robert Williams III,POR,C,Games Played,106,150,44
 Daniss Jenkins,DET,PG,Games Played,106,150,44
 Kevin Durant,HOU,SF,Games Played,106,150,44
+Robert Williams III,POR,C,Games Played,106,150,44
 CJ McCollum,ATL,PG,Steals,56,100,44
-Jarred Vanderbilt,LAL,PF,3PM,56,100,44
-Tidjane Salaun,CHA,PF,Steals,56,100,44
 Hugo Gonzalez,BOS,SG,Steals,56,100,44
 RJ Barrett,TOR,SF,Blocks,56,100,44
 Khaman Maluach,PHX,C,Blocks,56,100,44
+Tidjane Salaun,CHA,PF,Steals,56,100,44
+Jarred Vanderbilt,LAL,PF,3PM,56,100,44
 Ryan Rollins,MIL,PG,Points,1955,2000,45
 Devin Booker,PHX,SG,3PM,1605,1650,45
 Devin Booker,PHX,SG,Steals,655,700,45
@@ -1750,8 +1743,8 @@ Alex Sarr,WSH,C,Rebounds,954,1000,46
 Zeke Nnaji,DEN,PF,Rebounds,704,750,46
 Kawhi Leonard,TOR,SF,Rebounds,454,500,46
 Jaden McDaniels,MIN,PF,Blocks,404,450,46
-Wendell Carter Jr.,ORL,C,3PM,354,400,46
 Andrew Nembhard,IND,SG,3PM,354,400,46
+Wendell Carter Jr.,ORL,C,3PM,354,400,46
 Deni Avdija,POR,SF,3PM,304,350,46
 Yves Missi,NO,C,Assists,204,250,46
 Malik Monk,SAC,SG,Steals,204,250,46
@@ -1761,14 +1754,14 @@ Karlo Matkovic,NO,PF,Blocks,104,150,46
 Javonte Green,DET,SG,Games Played,104,150,46
 Andrew Wiggins,MIA,SF,Blocks,104,150,46
 Jay Huff,IND,C,Games Played,104,150,46
-Nickeil Alexander-Walker,ATL,SG,Games Played,104,150,46
 Craig Porter Jr.,CLE,PG,Steals,104,150,46
-Jake LaRavia,LAL,PF,3PM,104,150,46
 Derik Queen,NO,C,Blocks,104,150,46
+Nickeil Alexander-Walker,ATL,SG,Games Played,104,150,46
+Jake LaRavia,LAL,PF,3PM,104,150,46
 Yang Hansen,POR,C,Games Played,54,100,46
-Nickeil Alexander-Walker,ATL,SG,Blocks,54,100,46
 Nikola Jovic,MIA,SF,Blocks,54,100,46
 Stephon Castle,SA,SG,Blocks,54,100,46
+Nickeil Alexander-Walker,ATL,SG,Blocks,54,100,46
 Jamal Murray,DEN,PG,Rebounds,2453,2500,47
 Scottie Barnes,TOR,PF,Assists,1953,2000,47
 Donovan Mitchell,CLE,SG,3PM,953,1000,47
@@ -1787,10 +1780,10 @@ Sion James,CHA,SG,3PM,103,150,47
 Gui Santos,GS,PF,Steals,103,150,47
 Oso Ighodaro,PHX,C,Blocks,103,150,47
 Bones Hyland,MIN,PG,Games Played,103,150,47
-Zach Collins,CHI,C,Games Played,53,100,47
-Moussa Cisse,DAL,C,Games Played,53,100,47
 Ayo Dosunmu,MIN,SG,Games Played,53,100,47
 De'Andre Hunter,SAC,SF,3PM,53,100,47
+Zach Collins,CHI,C,Games Played,53,100,47
+Moussa Cisse,DAL,C,Games Played,53,100,47
 AJ Green,MIL,SG,3PM,552,600,48
 Tyrese Maxey,PHI,PG,Steals,452,500,48
 Victor Wembanyama,SA,C,3PM,452,500,48
@@ -1806,7 +1799,6 @@ Jaylen Clark,MIN,SG,Rebounds,202,250,48
 Jalen Smith,CHI,C,3PM,202,250,48
 VJ Edgecombe,PHI,SG,Steals,152,200,48
 Josh Giddey,CHI,PG,Steals,152,200,48
-Derrick Jones Jr.,LAC,SF,Blocks,102,150,48
 VJ Edgecombe,PHI,SG,Games Played,102,150,48
 Neemias Queta,BOS,C,Steals,102,150,48
 Hugo Gonzalez,BOS,SG,Games Played,102,150,48
@@ -1825,7 +1817,6 @@ Aaron Gordon,DEN,PF,Games Played,351,400,49
 Evan Mobley,CLE,PF,Games Played,351,400,49
 Jalen Williams,OKC,SF,Games Played,251,300,49
 Noah Clowney,BKN,PF,Assists,201,250,49
-Derrick Jones Jr.,LAC,SF,Games Played,151,200,49
 Ja'Kobe Walter,TOR,SG,Games Played,151,200,49
 Gary Trent Jr.,MIL,SG,Games Played,151,200,49
 Quenton Jackson,IND,PG,Games Played,101,150,49
@@ -1838,11 +1829,9 @@ Noah Clowney,BKN,PF,Blocks,101,150,49
 Ronald Holland II,DET,PF,3PM,101,150,49
 Saddiq Bey,NO,SF,Games Played,101,150,49
 Keshad Johnson,MIA,SF,Games Played,51,100,49
-Kris Dunn,LAC,SG,Blocks,51,100,49
 Bryce McGowens,NO,SG,3PM,51,100,49
 Steven Adams,HOU,C,Blocks,51,100,49
 VJ Edgecombe,PHI,SG,Blocks,51,100,49
-Grant Williams,CHA,PF,Blocks,51,100,49
 Jusuf Nurkic,UTAH,C,Games Played,51,100,49
 Jevon Carter,ORL,PG,Games Played,51,100,49
 Meleek Thomas,CLE,SG,3PM,51,100,49
@@ -1850,18 +1839,16 @@ Kevin Huerter,DET,SG,Games Played,51,100,49
 Brandin Podziemski,GS,SG,Blocks,51,100,49
 Zach Edey,MEM,C,Steals,51,100,49
 Kyle Kuzma,MIL,PF,Blocks,51,100,49
+Grant Williams,CHA,PF,Blocks,51,100,49
 Domantas Sabonis,SAC,C,Assists,1950,2000,50
 Ausar Thompson,DET,SF,Steals,350,400,50
-Kris Dunn,LAC,SG,Steals,300,350,50
 Toumani Camara,POR,PF,Steals,300,350,50
 Jamal Murray,DEN,PG,Blocks,250,300,50
 Justin Champagnie,WSH,SF,Games Played,150,200,50
-Derrick Jones Jr.,LAC,SF,Steals,150,200,50
 Isaiah Collier,UTAH,PG,Games Played,150,200,50
 Cason Wallace,OKC,SG,Blocks,100,150,50
 Zeke Nnaji,DEN,PF,Steals,100,150,50
 Zach Edey,MEM,C,Games Played,100,150,50
-Rui Hachimura,LAC,PF,3PM,50,100,50
 Chaz Lanier,DET,SG,Games Played,50,100,50
 Taylor Hendricks,MEM,PF,Games Played,50,100,50
 Jahmai Mashack,MEM,SG,Steals,50,100,50
@@ -1899,8 +1886,8 @@ De'Aaron Fox,SA,PG,Assists,688,750,62
 VJ Edgecombe,PHI,SG,Assists,438,500,62
 Mikal Bridges,NY,SF,Points,2937,3000,63
 Ajay Mitchell,OKC,SG,Points,1437,1500,63
-Max Christie,DAL,SG,Rebounds,437,500,63
 Jordan Walsh,BOS,PF,Rebounds,437,500,63
+Max Christie,DAL,SG,Rebounds,437,500,63
 Javon Small,MEM,PG,Rebounds,187,250,63
 Jalen Smith,CHI,C,Assists,187,250,63
 AJ Green,MIL,SG,Points,1936,2000,64
@@ -1942,16 +1929,16 @@ Shai Gilgeous-Alexander,OKC,PG,Assists,2674,2750,76
 Goga Bitadze,ORL,C,Points,1424,1500,76
 Mikal Bridges,NY,SF,Rebounds,674,750,76
 Immanuel Quickley,TOR,PG,Rebounds,674,750,76
-Caleb Martin,DAL,SG,Points,424,500,76
 Craig Porter Jr.,CLE,PG,Assists,424,500,76
+Caleb Martin,DAL,SG,Points,424,500,76
 Jamal Shead,TOR,PG,Assists,923,1000,77
 Gary Trent Jr.,MIL,SG,Assists,173,250,77
 Jamal Murray,DEN,PG,Assists,3172,3250,78
 Gary Trent Jr.,MIL,SG,Points,1422,1500,78
-Jrue Holiday,POR,PG,Assists,422,500,78
 Darryn Peterson,UTAH,SG,Points,422,500,78
-Grant Williams,CHA,PF,Points,921,1000,79
+Jrue Holiday,POR,PG,Assists,422,500,78
 Luka Doncic,LAL,PG,Assists,921,1000,79
+Grant Williams,CHA,PF,Points,921,1000,79
 CJ McCollum,ATL,PG,Rebounds,171,250,79
 Aday Mara,OKC,C,Rebounds,171,250,79
 Julius Randle,BKN,PF,Rebounds,171,250,79
@@ -1984,11 +1971,11 @@ Steven Adams,HOU,C,Rebounds,661,750,89
 AJ Dybantsa,WSH,SF,Points,411,500,89
 Dillon Brooks,PHX,SF,Assists,161,250,89
 Ousmane Dieng,MIL,PF,Assists,160,250,90
-Caleb Martin,DAL,SG,Assists,159,250,91
 Will Riley,WSH,SF,Assists,159,250,91
+Caleb Martin,DAL,SG,Assists,159,250,91
 Pascal Siakam,IND,PF,Rebounds,1408,1500,92
-Grant Williams,CHA,PF,Rebounds,408,500,92
 LaMelo Ball,MIN,PG,Points,408,500,92
+Grant Williams,CHA,PF,Rebounds,408,500,92
 Deni Avdija,POR,SF,Rebounds,1157,1250,93
 Alex Caruso,OKC,SG,Points,907,1000,93
 Brice Sensabaugh,UTAH,SF,Rebounds,657,750,93
@@ -1996,7 +1983,6 @@ Jabari Walker,PHI,PF,Points,407,500,93
 Jaxson Hayes,UTAH,C,Rebounds,157,250,93
 Luke Kornet,SA,C,Assists,157,250,93
 Pelle Larsson,MIA,SG,Rebounds,406,500,94
-Derrick Jones Jr.,LAC,SF,Assists,156,250,94
 Ace Bailey,UTAH,SF,Points,1405,1500,95
 Jalen Williams,OKC,SF,Rebounds,1155,1250,95
 Dylan Cardwell,SAC,C,Rebounds,405,500,95
@@ -2043,13 +2029,13 @@ Tre Johnson,WSH,SG,Assists,144,250,106
 Jaylin Williams,OKC,C,Rebounds,1143,1250,107
 Sam Merrill,CLE,SG,Assists,393,500,107
 Collin Murray-Boyles,TOR,PF,Rebounds,393,500,107
-Corey Kispert,ATL,SF,Rebounds,143,250,107
 Collin Murray-Boyles,TOR,PF,Assists,143,250,107
+Corey Kispert,ATL,SF,Rebounds,143,250,107
 Bilal Coulibaly,WSH,SF,Rebounds,892,1000,108
 Jalen Smith,CHI,C,Rebounds,892,1000,108
-Coby White,CHA,PG,Assists,142,250,108
 LeBron James,PHI,PF,Rebounds,142,250,108
 Kevin Huerter,DET,SG,Assists,142,250,108
+Coby White,CHA,PG,Assists,142,250,108
 OG Anunoby,NY,PF,Assists,391,500,109
 LeBron James,PHI,PF,Assists,141,250,109
 Brook Lopez,LAC,C,Assists,141,250,109
@@ -2068,7 +2054,6 @@ Darius Garland,LAC,PG,Points,887,1000,113
 Cooper Flagg,DAL,SF,Rebounds,637,750,113
 Jericho Sims,MIL,C,Points,387,500,113
 Clint Capela,HOU,C,Assists,387,500,113
-Rui Hachimura,LAC,PF,Rebounds,137,250,113
 Clint Capela,HOU,C,Points,4386,4500,114
 Ryan Rollins,MIL,PG,Assists,636,750,114
 Alex Caruso,OKC,SG,Rebounds,386,500,114
@@ -2125,7 +2110,6 @@ Jalen Duren,DET,C,Rebounds,2869,3000,131
 Ajay Mitchell,OKC,SG,Assists,369,500,131
 Tyler Herro,MIL,SG,Assists,119,250,131
 Morez Johnson Jr.,DAL,C,Rebounds,119,250,131
-Kris Dunn,LAC,SG,Rebounds,618,750,132
 Ronald Holland II,DET,PF,Rebounds,618,750,132
 James Harden,CLE,PG,Assists,368,500,132
 Scotty Pippen Jr.,MEM,PG,Rebounds,368,500,132
@@ -2141,9 +2125,9 @@ Sam Hauser,BOS,PF,Rebounds,1115,1250,135
 Drake Powell,BKN,SG,Rebounds,115,250,135
 De'Andre Hunter,SAC,SF,Rebounds,115,250,135
 Matas Buzelis,CHI,SF,Points,2364,2500,136
-Zaccharie Risacher,DAL,SF,Rebounds,114,250,136
 Trevon Brazile,DEN,PF,Rebounds,114,250,136
 DeAndre Jordan,NO,C,Rebounds,114,250,136
+Zaccharie Risacher,DAL,SF,Rebounds,114,250,136
 Sam Merrill,CLE,SG,Points,1863,2000,137
 Nikola Jovic,MIA,SF,Points,1363,1500,137
 Daeqwon Plowden,SAC,SG,Rebounds,113,250,137
@@ -2156,11 +2140,11 @@ Toumani Camara,POR,PF,Points,2860,3000,140
 Bryce McGowens,NO,SG,Rebounds,110,250,140
 Brice Sensabaugh,UTAH,SF,Assists,359,500,141
 Asa Newell,ATL,PF,Rebounds,109,250,141
-Kingston Flemings,ATL,PG,Assists,109,250,141
 Simone Fontecchio,MIA,SF,Assists,109,250,141
 Paul George,BOS,PF,Rebounds,109,250,141
 Yaxel Lendeborg,GS,SF,Assists,109,250,141
 Allen Graves,TOR,PF,Rebounds,109,250,141
+Kingston Flemings,ATL,PG,Assists,109,250,141
 Reed Sheppard,HOU,PG,Rebounds,358,500,142
 Brayden Burries,MIL,SG,Points,358,500,142
 Khaman Maluach,PHX,C,Points,358,500,142
@@ -2178,8 +2162,8 @@ Nikola Jovic,MIA,SF,Rebounds,605,750,145
 Nickeil Alexander-Walker,ATL,SG,Rebounds,355,500,145
 Darryn Peterson,UTAH,SG,Assists,105,250,145
 Tyler Herro,MIL,SG,Rebounds,105,250,145
-Robert Williams III,POR,C,Assists,105,250,145
 Jamaree Bouyea,PHX,PG,Assists,105,250,145
+Robert Williams III,POR,C,Assists,105,250,145
 Sandro Mamukelashvili,LAL,C,Rebounds,105,250,145
 Cam Spencer,MEM,PG,Assists,604,750,146
 Jaime Jaquez Jr.,MIL,SF,Points,354,500,146
@@ -2202,7 +2186,6 @@ Gary Payton II,GS,SG,Assists,348,500,152
 Darius Garland,LAC,PG,Rebounds,98,250,152
 Ausar Thompson,DET,SF,Rebounds,1347,1500,153
 Jalen Suggs,ORL,PG,Assists,1097,1250,153
-Kris Dunn,LAC,SG,Assists,597,750,153
 Obi Toppin,IND,PF,Assists,347,500,153
 AJ Green,MIL,SG,Assists,347,500,153
 Drake Powell,BKN,SG,Assists,97,250,153
@@ -2226,9 +2209,9 @@ Jamaree Bouyea,PHX,PG,Rebounds,93,250,157
 Yang Hansen,POR,C,Rebounds,91,250,159
 Anthony Edwards,MIN,SG,Assists,1840,2000,160
 Mikel Brown Jr.,BKN,PG,Points,340,500,160
-Zach Collins,CHI,C,Assists,90,250,160
 Kelly Oubre Jr.,IND,SF,Rebounds,90,250,160
 Jahmai Mashack,MEM,SG,Assists,90,250,160
+Zach Collins,CHI,C,Assists,90,250,160
 Scoot Henderson,POR,PG,Assists,839,1000,161
 Dylan Harper,SA,SG,Rebounds,339,500,161
 Jamison Battle,TOR,SF,Assists,89,250,161
@@ -2237,14 +2220,14 @@ Anthony Edwards,MIN,SG,Rebounds,2338,2500,162
 Cedric Coward,MEM,SG,Rebounds,588,750,162
 Ben Saraf,BKN,SG,Points,338,500,162
 Jase Richardson,ORL,SG,Assists,88,250,162
-Marvin Bagley III,DEN,PF,Rebounds,88,250,162
 Mikel Brown Jr.,BKN,PG,Assists,88,250,162
+Marvin Bagley III,DEN,PF,Rebounds,88,250,162
 Jalen Brunson,NY,PG,Assists,2087,2250,163
 Obi Toppin,IND,PF,Rebounds,837,1000,163
 Jase Richardson,ORL,SG,Rebounds,87,250,163
-Ryan Kalkbrenner,CHA,C,Assists,87,250,163
 Keaton Wagler,LAC,SG,Rebounds,87,250,163
 Trae Young,WSH,PG,Rebounds,87,250,163
+Ryan Kalkbrenner,CHA,C,Assists,87,250,163
 Victor Wembanyama,SA,C,Rebounds,2336,2500,164
 Jaylen Wells,MEM,SG,Rebounds,586,750,164
 Liam McNeeley,CHA,SF,Rebounds,86,250,164
@@ -2263,8 +2246,8 @@ Austin Reaves,LAL,SG,Assists,1582,1750,168
 Maxime Raynaud,SAC,C,Rebounds,582,750,168
 Immanuel Quickley,TOR,PG,Points,2831,3000,169
 Jalen Johnson,ATL,PF,Rebounds,2081,2250,169
-Toumani Camara,POR,PF,Rebounds,1331,1500,169
 Tyrese Maxey,PHI,PG,Rebounds,1331,1500,169
+Toumani Camara,POR,PF,Rebounds,1331,1500,169
 Zach Edey,MEM,C,Rebounds,831,1000,169
 Oso Ighodaro,PHX,C,Assists,331,500,169
 Max Strus,LAC,SF,Rebounds,81,250,169
@@ -2282,9 +2265,9 @@ VJ Edgecombe,PHI,SG,Rebounds,577,750,173
 Walker Kessler,LAL,C,Points,327,500,173
 Trayce Jackson-Davis,TOR,C,Rebounds,77,250,173
 Jose Alvarado,NY,PG,Rebounds,77,250,173
-Julian Strawther,DEN,SG,Points,1326,1500,174
 Isaiah Hartenstein,OKC,C,Rebounds,1326,1500,174
 Donovan Mitchell,CLE,SG,Rebounds,1326,1500,174
+Julian Strawther,DEN,SG,Points,1326,1500,174
 Evan Mobley,CLE,PF,Assists,1076,1250,174
 Jalen Duren,DET,C,Assists,576,750,174
 Hugo Gonzalez,BOS,SG,Rebounds,326,500,174
@@ -2294,14 +2277,14 @@ Onyeka Okongwu,ATL,C,Rebounds,2825,3000,175
 Cedric Coward,MEM,SG,Points,1325,1500,175
 Gui Santos,GS,PF,Rebounds,575,750,175
 Giannis Antetokounmpo,MIA,PF,Rebounds,325,500,175
-Luguentz Dort,ATL,PF,Rebounds,75,250,175
 Jared McCain,OKC,SG,Assists,75,250,175
 Kris Murray,MEM,SF,Rebounds,75,250,175
+Luguentz Dort,ATL,PF,Rebounds,75,250,175
 Nic Claxton,CHI,C,Rebounds,75,250,175
 Tyler Kolek,NY,PG,Assists,324,500,176
 Dylan Cardwell,SAC,C,Assists,74,250,176
-Zuby Ejiofor,ATL,PF,Rebounds,74,250,176
 Pete Nance,MIL,PF,Assists,74,250,176
+Zuby Ejiofor,ATL,PF,Rebounds,74,250,176
 Quentin Grimes,LAL,SG,Assists,74,250,176
 Tony Bradley,UTAH,C,Rebounds,323,500,177
 Bronny James,LAL,SG,Assists,73,250,177
@@ -2319,15 +2302,15 @@ Stephon Castle,SA,SG,Points,2821,3000,179
 Jamison Battle,TOR,SF,Rebounds,321,500,179
 Kel'el Ware,MIL,C,Points,321,500,179
 Mohamed Diawara,NY,SF,Assists,71,250,179
-Walter Clayton Jr.,DAL,PG,Assists,71,250,179
 Dean Wade,PHI,PF,Rebounds,71,250,179
 AJ Dybantsa,WSH,SF,Assists,71,250,179
 Alijah Martin,TOR,SG,Rebounds,71,250,179
+Walter Clayton Jr.,DAL,PG,Assists,71,250,179
 Grayson Allen,CHA,SG,Points,320,500,180
 Franz Wagner,ORL,SF,Points,6819,7000,181
 Kentavious Caldwell-Pope,PHI,SF,Rebounds,69,250,181
-Grayson Allen,CHA,SG,Assists,69,250,181
 Georges Niang,GS,PF,Rebounds,69,250,181
+Grayson Allen,CHA,SG,Assists,69,250,181
 Jayson Tatum,BOS,SF,Points,14818,15000,182
 Ronald Holland II,DET,PF,Points,1318,1500,182
 Justin Champagnie,WSH,SF,Rebounds,818,1000,182
@@ -2335,9 +2318,9 @@ Jase Richardson,ORL,SG,Points,318,500,182
 Ivica Zubac,IND,C,Points,318,500,182
 PJ Hall,CHA,C,Rebounds,68,250,182
 Malevy Leons,GS,SF,Rebounds,68,250,182
-Grayson Allen,CHA,SG,Rebounds,68,250,182
 James Wiseman,NY,C,Rebounds,68,250,182
 Josh Okogie,UTAH,SG,Rebounds,68,250,182
+Grayson Allen,CHA,SG,Rebounds,68,250,182
 Jarrett Allen,CLE,C,Rebounds,4067,4250,183
 Karl-Anthony Towns,NY,C,Points,3817,4000,183
 Kingston Flemings,ATL,PG,Rebounds,67,250,183
@@ -2348,9 +2331,9 @@ Javonte Green,DET,SG,Assists,65,250,185
 Micah Peavy,OKC,SG,Rebounds,65,250,185
 Marcus Smart,HOU,PG,Assists,65,250,185
 Devin Booker,PHX,SG,Points,18814,19000,186
-Ja Morant,POR,PG,Assists,64,250,186
-Naz Reid,CHA,C,Assists,64,250,186
 Keaton Wagler,LAC,SG,Assists,64,250,186
+Naz Reid,CHA,C,Assists,64,250,186
+Ja Morant,POR,PG,Assists,64,250,186
 Kevin Durant,HOU,SF,Rebounds,563,750,187
 Jevon Carter,ORL,PG,Points,313,500,187
 Spencer Jones,DEN,SF,Assists,63,250,187
@@ -2384,17 +2367,16 @@ GG Jackson,MEM,PF,Rebounds,559,750,191
 Anthony Gill,WSH,PF,Rebounds,559,750,191
 Al Horford,GS,C,Rebounds,309,500,191
 Larry Nance Jr.,IND,PF,Rebounds,59,250,191
-Christian Anderson,CHA,PG,Assists,59,250,191
 Isaiah Jackson,LAC,C,Assists,59,250,191
 Meleek Thomas,CLE,SG,Rebounds,59,250,191
+Christian Anderson,CHA,PG,Assists,59,250,191
 Anthony Black,ORL,PG,Points,2308,2500,192
 Cason Wallace,OKC,SG,Points,1808,2000,192
 Fred VanVleet,HOU,PG,Assists,1058,1250,192
-Rui Hachimura,LAC,PF,Points,308,500,192
 Cam Spencer,MEM,PG,Rebounds,308,500,192
-Jock Landale,ATL,C,Assists,58,250,192
 Klay Thompson,MIA,SF,Assists,58,250,192
 Myron Gardner,MIA,SF,Assists,58,250,192
+Jock Landale,ATL,C,Assists,58,250,192
 Collin Sexton,LAL,SG,Assists,58,250,192
 Paolo Banchero,ORL,PF,Assists,1307,1500,193
 Cam Spencer,MEM,PG,Points,1307,1500,193
@@ -2405,17 +2387,17 @@ Jaylen Brown,PHI,SF,Assists,57,250,193
 Aaron Wiggins,ATL,SG,Assists,57,250,193
 T.J. McConnell,IND,PG,Rebounds,1306,1500,194
 Jamal Shead,TOR,PG,Rebounds,306,500,194
-Santi Aldama,DAL,PF,Rebounds,56,250,194
 Max Strus,LAC,SF,Assists,56,250,194
 Pacome Dadiet,NY,SF,Rebounds,56,250,194
 Trendon Watford,NO,PF,Rebounds,56,250,194
+Santi Aldama,DAL,PF,Rebounds,56,250,194
 Alperen Sengun,HOU,C,Rebounds,3305,3500,195
 Malik Monk,SAC,SG,Rebounds,805,1000,195
 Harrison Barnes,SA,PF,Assists,305,500,195
 Jamaree Bouyea,PHX,PG,Points,305,500,195
 Royce O'Neale,CHA,SF,Rebounds,55,250,195
-Walter Clayton Jr.,DAL,PG,Rebounds,55,250,195
 Marcus Smart,HOU,PG,Rebounds,55,250,195
+Walter Clayton Jr.,DAL,PG,Rebounds,55,250,195
 Walker Kessler,LAL,C,Assists,55,250,195
 Andrew Nembhard,IND,SG,Assists,1554,1750,196
 Jarrett Allen,CLE,C,Assists,804,1000,196
@@ -2430,25 +2412,25 @@ Ivica Zubac,IND,C,Assists,53,250,197
 Cade Cunningham,DET,PG,Rebounds,1552,1750,198
 Pelle Larsson,MIA,SG,Points,1302,1500,198
 Craig Porter Jr.,CLE,PG,Points,802,1000,198
-Jock Landale,ATL,C,Points,302,500,198
 Gui Santos,GS,PF,Assists,302,500,198
-DeMar DeRozan,DEN,SF,Assists,52,250,198
+Jock Landale,ATL,C,Points,302,500,198
 Nikola Topic,OKC,SG,Assists,52,250,198
 Brandon Ingram,LAC,SF,Rebounds,52,250,198
 Klay Thompson,MIA,SF,Rebounds,52,250,198
+DeMar DeRozan,DEN,SF,Assists,52,250,198
 Scottie Barnes,TOR,PF,Rebounds,2801,3000,199
 Tari Eason,HOU,PF,Rebounds,1551,1750,199
 Jarred Vanderbilt,LAL,PF,Points,801,1000,199
 Braden Smith,IND,PG,Assists,51,250,199
-DeMar DeRozan,DEN,SF,Rebounds,51,250,199
 De'Andre Hunter,SAC,SF,Assists,51,250,199
 Buddy Hield,CHI,SG,Assists,51,250,199
+DeMar DeRozan,DEN,SF,Rebounds,51,250,199
 Nikola Jokic,DEN,C,Assists,6300,6500,200
 Norchad Omier,CLE,PF,Rebounds,50,250,200
 Chaney Johnson,BKN,SF,Assists,50,250,200
-Leonard Miller,CHI,SF,Assists,50,250,200
 Peyton Watson,CLE,SF,Assists,50,250,200
 Taylor Hendricks,MEM,PF,Assists,50,250,200
+Leonard Miller,CHI,SF,Assists,50,250,200
 P.J. Washington,DAL,PF,Assists,299,500,201
 Donovan Clingan,POR,C,Assists,299,500,201
 Josh Hart,NY,SF,Assists,1298,1500,202
@@ -2470,7 +2452,6 @@ Aaron Gordon,DEN,PF,Rebounds,2043,2250,207
 Brandin Podziemski,GS,SG,Rebounds,1293,1500,207
 Jamal Cain,ORL,SF,Points,293,500,207
 Devin Booker,PHX,SG,Rebounds,3042,3250,208
-Derrick Jones Jr.,LAC,SF,Rebounds,542,750,208
 Dylan Cardwell,SAC,C,Points,292,500,208
 Jordan Goodwin,PHX,PG,Assists,292,500,208
 Domantas Sabonis,SAC,C,Rebounds,3791,4000,209
@@ -2502,8 +2483,8 @@ Trae Young,WSH,PG,Assists,281,500,219
 Zach Collins,CHI,C,Rebounds,280,500,220
 Bub Carrington,WSH,PG,Points,1779,2000,221
 Bub Carrington,WSH,PG,Assists,779,1000,221
-Cameron Johnson,DEN,PF,Rebounds,279,500,221
 Thomas Bryant,CLE,C,Rebounds,279,500,221
+Cameron Johnson,DEN,PF,Rebounds,279,500,221
 Stephen Curry,GS,PG,Rebounds,5028,5250,222
 Kyshawn George,WSH,SG,Points,1778,2000,222
 Saddiq Bey,NO,SF,Rebounds,527,750,223
@@ -2550,8 +2531,8 @@ Oso Ighodaro,PHX,C,Rebounds,759,1000,241
 Luke Kornet,SA,C,Rebounds,509,750,241
 Keegan Murray,SAC,PF,Rebounds,1508,1750,242
 Zeke Nnaji,DEN,PF,Points,1258,1500,242
-Cooper Flagg,DAL,SF,Assists,508,750,242
 Ryan Kalkbrenner,CHA,C,Rebounds,508,750,242
+Cooper Flagg,DAL,SF,Assists,508,750,242
 Daniss Jenkins,DET,PG,Rebounds,258,500,242
 Collin Sexton,LAL,SG,Points,258,500,242
 Wendell Carter Jr.,ORL,C,Rebounds,3007,3250,243
@@ -2591,7 +2572,6 @@ Bennett Stirtz,OKC,PG,Points,233,500,267
 Luguentz Dort,ATL,PF,Points,232,500,268
 Baylor Scheierman,BOS,SF,Points,731,1000,269
 Isaiah Joe,DET,SG,Points,226,500,274
-Kris Dunn,LAC,SG,Points,1223,1500,277
 Myron Gardner,MIA,SF,Points,223,500,277
 Javonte Green,DET,SG,Points,722,1000,278
 Sandro Mamukelashvili,LAL,C,Points,222,500,278
@@ -2604,8 +2584,8 @@ Moussa Diabate,CHA,PF,Points,1216,1500,284
 Jared McCain,OKC,SG,Points,716,1000,284
 Trey Lyles,MIN,PF,Points,216,500,284
 Danny Wolf,BKN,SG,Points,714,1000,286
-Ja Morant,POR,PG,Points,213,500,287
 Jahmai Mashack,MEM,SG,Points,213,500,287
+Ja Morant,POR,PG,Points,213,500,287
 Ty Jerome,MEM,PG,Points,711,1000,289
 Malik Monk,SAC,SG,Points,4210,4500,290
 Josh Giddey,CHI,PG,Points,2210,2500,290
@@ -2659,14 +2639,14 @@ Brandon Ingram,LAC,SF,Points,167,500,333
 Kasparas Jakucionis,MIL,PG,Points,165,500,335
 Nickeil Alexander-Walker,ATL,SG,Points,2163,2500,337
 Moritz Wagner,BKN,C,Points,163,500,337
-Morez Johnson Jr.,DAL,C,Points,162,500,338
 Marcus Smart,HOU,PG,Points,162,500,338
+Morez Johnson Jr.,DAL,C,Points,162,500,338
 Liam McNeeley,CHA,SF,Points,160,500,340
 Kyle Filipowski,UTAH,C,Points,1657,2000,343
 Kobe Sanders,LAC,SG,Points,656,1000,344
 Vit Krejci,POR,SG,Points,155,500,345
-Coby White,CHA,PG,Points,653,1000,347
 Simone Fontecchio,MIA,SF,Points,653,1000,347
+Coby White,CHA,PG,Points,653,1000,347
 Luke Kennard,PHX,SG,Points,153,500,347
 Trevon Brazile,DEN,PF,Points,153,500,347
 Jaylon Tyson,CLE,SF,Points,1152,1500,348
@@ -2675,8 +2655,8 @@ Jamal Murray,DEN,PG,Points,12150,12500,350
 Kyrie Irving,DAL,PG,Points,3648,4000,352
 Noa Essengue,CHI,PF,Points,146,500,354
 Max Strus,LAC,SF,Points,146,500,354
-Ryan Kalkbrenner,CHA,C,Points,643,1000,357
 Darius Acuff Jr.,SAC,PG,Points,643,1000,357
+Ryan Kalkbrenner,CHA,C,Points,643,1000,357
 Chaz Lanier,DET,SG,Points,143,500,357
 Mo Bamba,UTAH,C,Points,142,500,358
 Gui Santos,GS,PF,Points,1138,1500,362
@@ -2690,8 +2670,8 @@ Yves Missi,NO,C,Points,1133,1500,367
 Tristan da Silva,ORL,SF,Points,1632,2000,368
 Kevin Durant,HOU,SF,Points,2627,3000,373
 Yang Hansen,POR,C,Points,127,500,373
-Santi Aldama,DAL,PF,Points,126,500,374
 Dennis Schroder,CHA,PG,Points,126,500,374
+Santi Aldama,DAL,PF,Points,126,500,374
 Gradey Dick,LAC,SG,Points,124,500,376
 Tolu Smith,DET,PF,Points,123,500,377
 Julius Randle,BKN,PF,Points,619,1000,381
@@ -2746,7 +2726,6 @@ Chet Holmgren,OKC,PF,Points,3053,3500,447
 Keldon Johnson,SA,PF,Points,7050,7500,450
 Ben Sheppard,IND,SG,Points,1046,1500,454
 Josh Hart,NY,SF,Points,3045,3500,455
-Derrick Jones Jr.,LAC,SF,Points,1545,2000,455
 Tyler Herro,MIL,SG,Points,544,1000,456
 Luke Kornet,SA,C,Points,542,1000,458
 Corey Kispert,ATL,SF,Points,537,1000,463
