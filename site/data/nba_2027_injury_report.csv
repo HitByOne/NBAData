@@ -31,12 +31,12 @@ GS,Moses Moody,G,Out,Left Knee Surgery,2027-01-15,2026-12-11
 HOU,Jabari Smith Jr.,F,Day-To-Day,Right Ankle Sprain,2026-12-23,2026-12-20
 HOU,Steven Adams,C,Out,Back,2026-12-23,2026-12-19
 IND,Ben Sheppard,G,Out,Left Knee,2027-01-02,2026-10-28
-IND,Braden Smith,G,Day-To-Day,Right Shoulder Strain,2026-12-20,2026-12-20
-IND,Johnny Furphy,G,Out,Knee,2026-12-20,2026-12-20
+IND,Braden Smith,G,Out,Right Shoulder Strain,2026-12-21,2026-12-21
 IND,Quenton Jackson,G,Out,Foot Fracture,2027-03-02,2026-12-04
 IND,Tyrese Haliburton,G,Out,Left Hamstring Strain,2027-01-09,2026-12-19
 LAC,Aaron Gordon,F,Out,Not Injury Related,2026-12-21,2026-12-20
 LAC,Bradley Beal,G,Out,Right Knee Inflammation,2026-12-31,2026-10-15
+LAC,Isaiah Jackson,F,Day-To-Day,Illness,2026-12-21,2026-12-21
 LAC,Jordan Miller,G,Out,Left Shoulder Surgery,2027-03-02,2026-08-26
 LAC,Yanic Konan Niederhauser,C,Out,Right Toe,2026-12-21,2026-12-20
 LAL,Adou Thiero,F,Day-To-Day,Face,2026-12-21,2026-12-21
@@ -59,7 +59,7 @@ MIN,Bones Hyland,G,Day-To-Day,Right Ankle Sprain,2026-12-21,2026-12-20
 MIN,Donte DiVincenzo,G,Out,Right Achilles Surgery,2027-01-03,2026-12-20
 MIN,Joan Beringer,F,Out,Left Knee Sprain,2026-12-25,2026-12-16
 MIN,Terrence Shannon Jr.,G,Out,Left Wrist Bruise,2026-12-21,2026-12-20
-NO,AJ Johnson,G,Day-To-Day,Right Knee Soreness,2026-12-20,2026-12-16
+NO,AJ Johnson,G,Day-To-Day,Right Knee Soreness,2026-12-21,2026-12-16
 NO,Bennedict Mathurin,G,Out,Left Foot Plantar Fasciitis,2026-12-26,2026-12-19
 NO,Karlo Matkovic,F,Out,Left Achilles Soreness,2026-12-26,2026-12-19
 NO,Trendon Watford,F,Out,Right Ankle Sprain,2026-12-21,2026-12-20
@@ -96,7 +96,6 @@ POR,Vit Krejci,G,Out,Left Ankle,2027-01-12,2026-11-11
 SA,De'Aaron Fox,G,Out,Right Hamstring Strain,2027-01-06,2026-12-14
 SA,Jayden Quaintance,F,Out,Right Knee Surgery,2027-01-01,2026-12-14
 SA,Keldon Johnson,F,Out,Right Hamstring Strain,2027-01-01,2026-12-10
-SA,Tobias Harris,F,Out,Left Calf,2026-12-21,2026-12-20
 SAC,Ben Simmons,G,Out,Right Achilles Surgery,2027-10-01,2026-10-21
 SAC,Keegan Murray,F,Out,Left Ankle,2026-12-21,2026-12-19
 TOR,Jakob Poeltl,C,Out,Right Oblique Strain,2026-12-22,2026-12-20
