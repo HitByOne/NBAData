@@ -140,13 +140,13 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 4278562,Paul Reed,DET,C,F,Basketball-Reference 2026-27
 5107818,Isaac Jones,DET,PF,C,Basketball-Reference 2026-27
 3908845,John Collins,DET,PF,F,Basketball-Reference 2026-27
-4683771,Ronald Holland II,DET,PF,F,estimated from ESPN F
 4397882,Tolu Smith,DET,PF,F,Basketball-Reference 2026-27
 4432166,Cade Cunningham,DET,PG,G,Basketball-Reference 2026-27
 5107199,Daniss Jenkins,DET,PG,G,Basketball-Reference 2026-27
 5258459,Ebuka Okorie,DET,PG,G,Basketball-Reference 2026-27
 4684742,Ausar Thompson,DET,SF,G,Basketball-Reference 2026-27
 3157465,Duncan Robinson,DET,SF,F,Basketball-Reference 2026-27
+4683771,Ronald Holland II,DET,SF,F,estimated from ESPN F
 2990962,Taurean Prince,DET,SF,F,Basketball-Reference 2026-27
 4700852,Chaz Lanier,DET,SG,G,Basketball-Reference 2026-27
 4397449,Elijah Harkless,DET,SG,G,Basketball-Reference 2026-27
@@ -177,10 +177,12 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 5105837,Bruce Thornton,HOU,PG,G,Basketball-Reference 2026-27
 2991230,Fred VanVleet,HOU,PG,G,Basketball-Reference 2026-27
 2990992,Marcus Smart,HOU,PG,G,Basketball-Reference 2026-27
+4683860,Quadir Copeland,HOU,PG,G,Basketball-Reference 2026-27
 4711272,Reed Sheppard,HOU,PG,G,Basketball-Reference 2026-27
 4684740,Amen Thompson,HOU,SF,G,Basketball-Reference 2026-27
 4592857,Isaiah Crawford,HOU,SF,F,Basketball-Reference 2026-27
 3136777,Jae'Sean Tate,HOU,SF,F,Basketball-Reference 2026-27
+5105553,Julian Phillips,HOU,SF,F,Basketball-Reference 2026-27
 3202,Kevin Durant,HOU,SF,F,Basketball-Reference 2026-27
 3037789,Bogdan Bogdanovic,HOU,SG,G,estimated from ESPN G
 4017837,Ivica Zubac,IND,C,C,Basketball-Reference 2026-27
@@ -457,6 +459,7 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 4395724,Immanuel Quickley,TOR,PG,G,Basketball-Reference 2026-27
 4432737,Jaden Bradley,TOR,PG,G,Basketball-Reference 2026-27
 4432241,Jamal Shead,TOR,PG,G,Basketball-Reference 2026-27
+4279143,Tyreke Key,TOR,PG,G,Basketball-Reference 2026-27
 4431893,Jamison Battle,TOR,SF,F,Basketball-Reference 2026-27
 6450,Kawhi Leonard,TOR,SF,F,Basketball-Reference 2026-27
 2993874,Kyle Anderson,TOR,SF,F,Basketball-Reference 2026-27
