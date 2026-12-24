@@ -243,6 +243,7 @@ Shai Gilgeous-Alexander,OKC,PG,Triple Doubles,2,10,8
 Tyus Jones,DEN,PG,Triple Doubles,2,10,8
 Al Horford,GS,C,Triple Doubles,2,10,8
 Aaron Gordon,LAC,PF,Triple Doubles,2,10,8
+Bogdan Bogdanovic,HOU,SG,3PM,1291,1300,9
 Kevon Looney,LAL,C,Assists,991,1000,9
 Jalen Green,NO,SG,3PM,891,900,9
 Dyson Daniels,ATL,SF,Steals,591,600,9
@@ -309,7 +310,6 @@ Darius Garland,LAC,PG,Triple Doubles,1,10,9
 Max Strus,LAC,SF,Triple Doubles,1,10,9
 Jalen Pickett,LAC,SG,Triple Doubles,1,10,9
 Taurean Prince,DET,SF,Points,5990,6000,10
-Bogdan Bogdanovic,HOU,SG,3PM,1290,1300,10
 DeMar DeRozan,DEN,SF,Games Played,1290,1300,10
 Terance Mann,NO,SG,Assists,990,1000,10
 Zach Edey,MEM,C,Points,990,1000,10
@@ -1292,6 +1292,7 @@ Steven Adams,HOU,C,Rebounds,6452,6500,48
 Clint Capela,HOU,C,Games Played,752,800,48
 Jarrett Allen,CLE,C,Games Played,652,700,48
 Trae Young,WSH,PG,Steals,552,600,48
+Bogdan Bogdanovic,HOU,SG,Games Played,552,600,48
 Quinten Post,MEM,C,Rebounds,452,500,48
 Craig Porter Jr.,CLE,PG,Rebounds,452,500,48
 Davion Mitchell,MIA,PG,3PM,452,500,48
@@ -1312,7 +1313,6 @@ Bobby Portis,MIA,PF,Games Played,751,800,49
 Collin Sexton,LAL,SG,3PM,751,800,49
 Rudy Gobert,MIN,C,Steals,651,700,49
 Quentin Grimes,LAL,SG,3PM,651,700,49
-Bogdan Bogdanovic,HOU,SG,Games Played,551,600,49
 Mario Hezonja,CLE,PF,Assists,451,500,49
 Wendell Carter Jr.,ORL,C,Blocks,351,400,49
 Jalen Williams,OKC,SF,Games Played,251,300,49
@@ -1394,6 +1394,7 @@ Duop Reath,PHX,C,3PM,148,200,52
 Miles McBride,NY,SG,Blocks,48,100,52
 Devin Carter,BOS,PG,3PM,48,100,52
 Tristan da Silva,ORL,SF,Blocks,48,100,52
+Isaiah Crawford,HOU,SF,Games Played,48,100,52
 Bobby Portis,MIA,PF,Points,8947,9000,53
 Paul George,BOS,PF,Steals,1647,1700,53
 Obi Toppin,IND,PF,Rebounds,1447,1500,53
@@ -1409,7 +1410,6 @@ Gui Santos,GS,PF,3PM,147,200,53
 Quinten Post,MEM,C,Steals,47,100,53
 Kasparas Jakucionis,MIL,PG,Steals,47,100,53
 Zion Williamson,NO,PF,3PM,47,100,53
-Isaiah Crawford,HOU,SF,Games Played,47,100,53
 Scotty Pippen Jr.,MEM,PG,Blocks,47,100,53
 Anthony Edwards,MIN,SG,Games Played,446,500,54
 VJ Edgecombe,PHI,SG,Assists,446,500,54
@@ -1830,6 +1830,7 @@ T.J. McConnell,IND,PG,Steals,925,1000,75
 De'Aaron Fox,SA,PG,Games Played,625,700,75
 Gary Trent Jr.,MIL,SG,Steals,525,600,75
 Grant Williams,CHA,PF,3PM,525,600,75
+Bogdan Bogdanovic,HOU,SG,Steals,525,600,75
 Dean Wade,PHI,PF,3PM,425,500,75
 Cam Thomas,UTAH,SG,Steals,125,200,75
 Trevon Brazile,DEN,PF,Games Played,25,100,75
@@ -1841,7 +1842,6 @@ Paul George,BOS,PF,3PM,2524,2600,76
 Kel'el Ware,MIL,C,Rebounds,1424,1500,76
 Giannis Antetokounmpo,MIA,PF,Steals,1024,1100,76
 Josh Okogie,UTAH,SG,Games Played,524,600,76
-Bogdan Bogdanovic,HOU,SG,Steals,524,600,76
 Devin Vassell,SA,SG,Steals,424,500,76
 Isaac Okoro,CHI,SG,3PM,424,500,76
 Jaylen Wells,MEM,SG,3PM,324,400,76
@@ -2602,12 +2602,12 @@ Kris Murray,MEM,SF,Assists,272,500,228
 Andre Drummond,NY,C,Points,11771,12000,229
 Dorian Finney-Smith,ATL,PF,Rebounds,2771,3000,229
 Nick Richards,MIA,C,Rebounds,1770,2000,230
+Bogdan Bogdanovic,HOU,SG,Rebounds,1770,2000,230
 Dalen Terry,OKC,SG,Points,769,1000,231
 Trey Murphy III,BKN,SF,Assists,768,1000,232
 Svi Mykhailiuk,UTAH,SF,Rebounds,768,1000,232
 Daniss Jenkins,DET,PG,Rebounds,268,500,232
 Donovan Mitchell,CLE,SG,Rebounds,2767,3000,233
-Bogdan Bogdanovic,HOU,SG,Rebounds,1767,2000,233
 Dalen Terry,OKC,SG,Assists,267,500,233
 Kelly Oubre Jr.,IND,SF,Points,9765,10000,235
 Scottie Barnes,TOR,PF,Points,6765,7000,235
@@ -2750,6 +2750,7 @@ Jordan Hawkins,CHI,SG,Assists,198,500,302
 Ty Jerome,MEM,PG,Points,2697,3000,303
 Cody Williams,MIN,SG,Assists,197,500,303
 AJ Dybantsa,WSH,SF,Rebounds,197,500,303
+Bogdan Bogdanovic,HOU,SG,Assists,1696,2000,304
 Kyle Kuzma,MIL,PF,Assists,1696,2000,304
 Nique Clifford,OKC,SG,Assists,196,500,304
 Terrence Shannon Jr.,MIN,SG,Points,695,1000,305
@@ -2758,7 +2759,6 @@ Jabari Walker,PHI,PF,Assists,195,500,305
 Javon Small,MEM,PG,Rebounds,195,500,305
 Walter Clayton Jr.,DAL,PG,Rebounds,195,500,305
 Jamal Murray,DEN,PG,Assists,3194,3500,306
-Bogdan Bogdanovic,HOU,SG,Assists,1693,2000,307
 Anthony Black,ORL,PG,Assists,692,1000,308
 Dominick Barlow,PHI,C,Rebounds,692,1000,308
 Anthony Gill,WSH,PF,Assists,192,500,308
@@ -3237,7 +3237,7 @@ Mario Hezonja,CLE,PF,Points,2467,3000,533
 Jose Alvarado,NY,PG,Points,2466,3000,534
 Jonathan Mogbo,SAC,PF,Points,465,1000,535
 AJ Dybantsa,WSH,SF,Points,462,1000,538
-Bogdan Bogdanovic,HOU,SG,Points,7457,8000,543
+Bogdan Bogdanovic,HOU,SG,Points,7460,8000,540
 Larry Nance Jr.,IND,PF,Points,4457,5000,543
 Tyrese Proctor,CLE,PG,Points,457,1000,543
 Tyler Kolek,NY,PG,Points,457,1000,543
