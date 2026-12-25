@@ -259,3 +259,8 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-12-23,SF,Saddiq Bey,NO,OKC,3PM,3PM 3.1,3.1,,,boost
 2026-12-23,PF,Giannis Antetokounmpo,MIA,CHI,PRA,PRA 54.8,54.8,,,boost
 2026-12-23,C,Rudy Gobert,MIN,MIL,Rebounds,REB 13.1,13.1,,,boost
+2026-12-25,PG,Derrick White,BOS,MIA,PRA,PRA 26.1,26.1,,,boost
+2026-12-25,SG,Brandin Podziemski,GS,DEN,Assists,AST 5.4,5.4,,,boost
+2026-12-25,SF,Klay Thompson,MIA,BOS,Assists,AST 3.1,3.1,,,boost
+2026-12-25,PF,Giannis Antetokounmpo,MIA,BOS,Rebounds,REB 17.5,17.5,,,boost
+2026-12-25,C,Victor Wembanyama,SA,NY,3PM,3PM 3.3,3.3,,,boost
