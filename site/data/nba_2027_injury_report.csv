@@ -37,7 +37,6 @@ GS,Kristaps Porzingis,C,Out,Illness,2027-01-02,2026-11-06
 GS,Moses Moody,G,Out,Left Knee Surgery,2027-01-15,2026-12-11
 HOU,Jabari Smith Jr.,F,Out,Right Ankle Sprain,2026-12-27,2026-12-22
 IND,Ben Sheppard,G,Out,Left Knee,2027-01-02,2026-10-28
-IND,Braden Smith,G,Day-To-Day,Illness,2026-12-26,2026-12-25
 IND,Quenton Jackson,G,Out,Foot Fracture,2027-03-02,2026-12-04
 IND,Tyrese Haliburton,G,Out,Left Hamstring Strain,2027-01-09,2026-12-19
 LAC,Bradley Beal,G,Out,Right Knee Inflammation,2026-12-31,2026-10-15
@@ -57,10 +56,11 @@ MIL,Myles Turner,C,Out,Right Knee Sprain,2027-01-12,2026-11-30
 MIL,Nate Ament,F,Out,Back,2026-12-27,2026-12-24
 MIL,Tyler Herro,G,Out,Back Spasms,2026-12-27,2026-12-23
 MIN,Anthony Edwards,G,Out,Right Knee Surgery,2027-01-18,2026-12-24
-MIN,Bones Hyland,G,Out,Right Ankle Sprain,2026-12-27,2026-12-24
+MIN,Bones Hyland,G,Day-To-Day,Right Ankle Sprain,2026-12-27,2026-12-26
+MIN,Jaylen Clark,G,Day-To-Day,Right Hamstring Soreness,2026-12-27,2026-12-26
 MIN,Joan Beringer,F,Out,Left Knee Sprain,2026-12-27,2026-12-24
-MIN,Jonathan Kuminga,F,Out,Foot,2026-12-27,2026-12-25
-MIN,Terrence Shannon Jr.,G,Out,Left Wrist Bruise,2026-12-27,2026-12-24
+MIN,Jonathan Kuminga,F,Day-To-Day,Foot,2026-12-27,2026-12-26
+MIN,Terrence Shannon Jr.,G,Day-To-Day,Left Wrist Bruise,2026-12-27,2026-12-26
 NO,Bennedict Mathurin,G,Out,Left Foot Plantar Fasciitis,2026-12-26,2026-12-25
 NO,Karlo Matkovic,F,Out,Left Achilles Soreness,2026-12-26,2026-12-25
 NY,Landry Shamet,G,Out,Right Calf,2026-12-27,2026-12-24

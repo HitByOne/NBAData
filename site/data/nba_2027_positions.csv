@@ -298,6 +298,7 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 4594268,Anthony Edwards,MIN,SG,G,Basketball-Reference 2026-27
 4397002,Ayo Dosunmu,MIN,SG,G,Basketball-Reference 2026-27
 4895758,Cody Williams,MIN,SG,F,Basketball-Reference 2026-27
+3934673,Donte DiVincenzo,MIN,SG,G,Basketball-Reference 2026-27
 5061585,Isaiah Evans,MIN,SG,F,Basketball-Reference 2026-27
 4432247,Jaylen Clark,MIN,SG,G,Basketball-Reference 2026-27
 4432847,Terrence Shannon Jr.,MIN,SG,G,Basketball-Reference 2026-27
@@ -343,6 +344,7 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 4433255,Chet Holmgren,OKC,PF,C,Basketball-Reference 2026-27
 3133626,Kenrich Williams,OKC,PF,G,Basketball-Reference 2026-27
 5241364,Bennett Stirtz,OKC,PG,G,Basketball-Reference 2026-27
+5159925,Nikola Topic,OKC,PG,G,estimated from ESPN G
 4278073,Shai Gilgeous-Alexander,OKC,PG,G,Basketball-Reference 2026-27
 4593803,Jalen Williams,OKC,SF,G,Basketball-Reference 2026-27
 4900671,Ajay Mitchell,OKC,SG,G,Basketball-Reference 2026-27
@@ -353,7 +355,6 @@ Player ID,Player,Team,Position,ESPN Pos,Source
 4683778,Jared McCain,OKC,SG,G,Basketball-Reference 2026-27
 5105800,Josh Dix,OKC,SG,G,Basketball-Reference 2026-27
 4432185,Micah Peavy,OKC,SG,G,Basketball-Reference 2026-27
-5159925,Nikola Topic,OKC,SG,G,estimated from ESPN G
 4702384,Nique Clifford,OKC,SG,G,Basketball-Reference 2026-27
 4397204,Colin Castleton,ORL,C,C,Basketball-Reference 2026-27
 4348700,Goga Bitadze,ORL,C,C,Basketball-Reference 2026-27
