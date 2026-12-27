@@ -635,6 +635,7 @@ Jalen Williams,OKC,SG,Blocks,137,150,13
 Jordan Goodwin,PHX,PG,Games Played,137,150,13
 Carter Bryant,SA,PF,3PM,87,100,13
 LaMelo Ball,MIN,PG,3PM,87,100,13
+Gary Trent Jr.,POR,SG,Steals,87,100,13
 Collin Murray-Boyles,TOR,PF,Blocks,87,100,13
 Josh Minott,BKN,SF,3PM,37,50,13
 Kobe Brown,IND,PF,Games Played,37,50,13
@@ -671,7 +672,6 @@ Jordan McLaughlin,SA,PG,Games Played,86,100,14
 Jordan Clarkson,NY,SG,Games Played,86,100,14
 Simone Fontecchio,MIA,SF,Games Played,86,100,14
 Gary Payton II,GS,SG,Blocks,86,100,14
-Gary Trent Jr.,POR,SG,Steals,86,100,14
 Josh Giddey,CHI,PG,Blocks,86,100,14
 Drake Powell,BKN,SG,Steals,36,50,14
 Tony Bradley,UTAH,C,Blocks,36,50,14
@@ -1311,6 +1311,7 @@ De'Anthony Melton,GS,PG,Assists,218,250,32
 Saddiq Bey,NO,SF,3PM,218,250,32
 Taylor Hendricks,MEM,PF,Rebounds,218,250,32
 Ajay Mitchell,OKC,SG,Games Played,118,150,32
+Gary Trent Jr.,POR,SG,Games Played,118,150,32
 Drake Powell,BKN,SG,Games Played,68,100,32
 Pete Nance,MIL,PF,Games Played,68,100,32
 Robert Williams III,POR,C,Steals,68,100,32
@@ -1344,7 +1345,6 @@ Alperen Sengun,HOU,C,3PM,167,200,33
 Baylor Scheierman,BOS,SG,3PM,167,200,33
 Deni Avdija,POR,SF,Games Played,167,200,33
 Luka Doncic,LAL,PG,Games Played,117,150,33
-Gary Trent Jr.,POR,SG,Games Played,117,150,33
 Tristan da Silva,ORL,SF,Steals,117,150,33
 Kobe Sanders,LAC,SG,3PM,117,150,33
 Spencer Jones,DEN,SF,3PM,67,100,33
@@ -1809,6 +1809,7 @@ Payton Pritchard,BOS,PG,Games Played,454,500,46
 Tyrese Maxey,PHI,PG,Steals,454,500,46
 Evan Mobley,CLE,PF,Games Played,354,400,46
 Anthony Black,ORL,PG,Steals,254,300,46
+Gary Trent Jr.,POR,SG,Rebounds,204,250,46
 Paolo Banchero,ORL,PF,Blocks,154,200,46
 Deni Avdija,POR,SF,Steals,154,200,46
 Robert Williams III,POR,C,Blocks,154,200,46
@@ -1855,7 +1856,6 @@ Jalen Smith,CHI,C,3PM,202,250,48
 Julian Champagnie,SA,SF,Steals,202,250,48
 Jake LaRavia,LAL,PF,Assists,202,250,48
 Aday Mara,OKC,C,Rebounds,202,250,48
-Gary Trent Jr.,POR,SG,Rebounds,202,250,48
 Aaron Nesmith,IND,SF,Steals,202,250,48
 Pelle Larsson,MIA,SG,Games Played,152,200,48
 Adem Bona,PHI,C,Games Played,152,200,48
