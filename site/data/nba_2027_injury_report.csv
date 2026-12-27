@@ -28,7 +28,7 @@ DET,Cade Cunningham,G,Out,Right Knee,2027-01-10,2026-12-26
 DET,Jalen Duren,C,Out,Right Hamstring,2026-12-30,2026-12-27
 DET,John Collins,F,Out,Left Ankle Sprain,2026-12-30,2026-12-27
 DET,Taurean Prince,F,Out,Right Knee Surgery,2027-01-05,2026-12-27
-DET,Tolu Smith,F,Day-To-Day,Left Knee Sprain,2026-12-27,2026-12-27
+DET,Tolu Smith,F,Out,Left Knee Sprain,2026-12-30,2026-12-27
 GS,De'Anthony Melton,G,Out,Left Knee Soreness,2026-12-28,2026-12-27
 GS,Jimmy Butler III,F,Out,Right Knee Surgery,2027-01-15,2026-12-11
 GS,Kristaps Porzingis,C,Out,Illness,2027-01-02,2026-11-06
@@ -101,7 +101,6 @@ SA,Jayden Quaintance,F,Out,Right Knee Surgery,2027-01-01,2026-12-14
 SA,Jordan McLaughlin,G,Out,Illness,2026-12-29,2026-12-27
 SA,Keldon Johnson,F,Out,Right Hamstring Strain,2027-01-01,2026-12-10
 SA,Maliq Brown,F,Day-To-Day,Left Lower Leg,2026-12-27,2026-12-22
-SA,Stephon Castle,G,Day-To-Day,Right Biceps Bruise,2026-12-27,2026-12-27
 SA,Victor Wembanyama,F,Out,Left Ankle Sprain,2026-12-29,2026-12-27
 SAC,Ben Simmons,G,Out,Right Achilles Surgery,2027-10-01,2026-10-21
 SAC,Keegan Murray,F,Out,Left Ankle,2026-12-31,2026-12-24
@@ -117,4 +116,3 @@ WSH,Jamir Watkins,G,Out,Left Knee Surgery,2027-04-02,2026-07-30
 WSH,Justin Champagnie,F,Out,Right Foot Not Specified,2027-02-25,2026-10-28
 WSH,Kyshawn George,F,Out,Right Groin Soreness,2026-12-30,2026-12-27
 WSH,Tristan Vukcevic,F,Out,Left Hip Pinched Nerve,2027-01-05,2026-12-27
-WSH,Will Riley,G,Day-To-Day,Head,2026-12-27,2026-12-27
