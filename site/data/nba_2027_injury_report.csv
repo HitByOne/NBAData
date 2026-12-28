@@ -29,10 +29,13 @@ DET,Jalen Duren,C,Out,Right Hamstring,2026-12-30,2026-12-27
 DET,John Collins,F,Out,Left Ankle Sprain,2026-12-30,2026-12-27
 DET,Taurean Prince,F,Out,Right Knee Surgery,2027-01-05,2026-12-27
 DET,Tolu Smith,F,Out,Left Knee Sprain,2026-12-30,2026-12-27
-GS,De'Anthony Melton,G,Out,Left Knee Soreness,2026-12-28,2026-12-27
+GS,Al Horford,C,Out,Rest,2026-12-30,2026-12-28
+GS,De'Anthony Melton,G,Out,Left Knee Soreness,2026-12-30,2026-12-28
+GS,Draymond Green,F,Out,Rest,2026-12-30,2026-12-28
 GS,Jimmy Butler III,F,Out,Right Knee Surgery,2027-01-15,2026-12-11
 GS,Kristaps Porzingis,C,Out,Illness,2027-01-02,2026-11-06
 GS,Moses Moody,G,Out,Left Knee Surgery,2027-01-15,2026-12-11
+GS,Stephen Curry,G,Out,Right Knee,2026-12-30,2026-12-28
 IND,Aaron Nesmith,G,Out,Right Ankle Soreness,2026-12-29,2026-12-27
 IND,Ben Sheppard,G,Out,Left Knee,2027-01-02,2026-10-28
 IND,Johnny Furphy,G,Out,Right Knee,2026-12-29,2026-12-27
@@ -50,7 +53,7 @@ LAL,Luka Doncic,G,Out,Right Quadriceps Bruise,2026-12-29,2026-12-28
 MEM,GG Jackson,F,Out,Left Foot Surgery,2027-01-18,2026-11-17
 MEM,Karim Lopez,F,Out,Right Hamstring Strain,2026-12-29,2026-12-21
 MEM,Kris Murray,F,Out,Back Soreness,2026-12-29,2026-12-28
-MEM,Lawson Lovering,C,Day-To-Day,Right Toe Sprain,2026-12-27,2026-12-15
+MEM,Lawson Lovering,C,Day-To-Day,Right Toe Sprain,2026-12-28,2026-12-15
 MEM,Quinten Post,C,Out,Left Ankle Sprain,2026-12-29,2026-12-27
 MEM,Richie Saunders,G,Out,Right Knee Surgery,2027-01-18,2026-11-07
 MEM,Ty Jerome,G,Out,Right Hamstring Strain,2027-01-03,2026-12-10
@@ -63,6 +66,7 @@ MIN,Bones Hyland,G,Out,Right Ankle Sprain,2026-12-28,2026-12-27
 MIN,Donte DiVincenzo,G,Out,Right Achilles,2026-12-28,2026-12-27
 MIN,Jaylen Clark,G,Out,Right Hamstring Strain,2026-12-28,2026-12-27
 MIN,Joan Beringer,F,Out,Left Knee Sprain,2026-12-28,2026-12-27
+MIN,Jonathan Kuminga,F,Day-To-Day,Right Shoulder,2026-12-28,2026-12-28
 MIN,Terrence Shannon Jr.,G,Out,Left Wrist Bruise,2026-12-28,2026-12-27
 NY,Miles McBride,G,Out,Left Groin,2026-12-30,2026-12-26
 NY,Mohamed Diawara,F,Out,Left Calf Strain,2026-12-30,2026-12-26
@@ -96,7 +100,7 @@ SA,De'Aaron Fox,G,Out,Right Hamstring Strain,2027-01-06,2026-12-14
 SA,Jayden Quaintance,F,Out,Right Knee Surgery,2027-01-01,2026-12-14
 SA,Jordan McLaughlin,G,Out,Illness,2026-12-29,2026-12-27
 SA,Keldon Johnson,F,Out,Right Hamstring Strain,2027-01-01,2026-12-10
-SA,Maliq Brown,F,Day-To-Day,Left Lower Leg,2026-12-27,2026-12-22
+SA,Maliq Brown,F,Day-To-Day,Left Lower Leg,2026-12-29,2026-12-22
 SA,Victor Wembanyama,F,Out,Left Ankle Sprain,2026-12-29,2026-12-27
 SAC,Ben Simmons,G,Out,Right Achilles Surgery,2027-10-01,2026-10-21
 SAC,Keegan Murray,F,Out,Left Ankle,2026-12-31,2026-12-24
