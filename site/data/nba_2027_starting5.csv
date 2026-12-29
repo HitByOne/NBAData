@@ -274,3 +274,6 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-12-27,SF,Ace Bailey,UTAH,SAC,Points,PTS 17.8,17.8,,,boost
 2026-12-27,PF,Evan Mobley,CLE,WSH,Rebounds,REB 10.1,10.1,,,boost
 2026-12-27,C,Jarrett Allen,CLE,WSH,Rebounds,REB 10.4,10.4,,,boost
+2026-12-28,PG,Jamal Murray,DEN,MIN,PRA,o36.5 PRA,38.7,36.5,1.901,best
+2026-12-28,SG,Donte DiVincenzo,MIN,DEN,3PM,o2.5 3PM,4.3,2.5,2.090,best
+2026-12-28,SF,Yaxel Lendeborg,GS,PHX,Rebounds,o6.5 REB,8.7,6.5,1.840,best
