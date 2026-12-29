@@ -19,7 +19,15 @@ Rebuilt for OddsPapi v5 (https://docs.oddspapi.io): base https://v5.oddspapi.io/
 
 Runs as its own workflow step (continue-on-error): if anything here fails, the rest of the refresh is unaffected.
 
-Run it by hand:   RAPIDAPI_KEY=xxxx ODDS_FORCE=1 python3 17_prop_odds.py   (or ODDSPAPI_KEY=... for the direct oddspapi.io API)
+WHERE PRICES COME FROM (Dec 2026 change)
+  1. SportsGameOdds, when SPORTSGAMEODDS_KEY is set. It bills one "object" per GAME however many props and books come back,
+     so a pull costs about 8 of the free plan's 2,500 a month. Four pulls a day is roughly 1,000.
+  2. OddsPapi, as the backup, when SportsGameOdds has no key or fails. Its free plan is 250 requests a month and a pull
+     costs 11 to 21, which is why prices went missing from Dec 5 to Dec 27.
+  If both fail, the last good CSV stays and the status file says why.
+
+Run it by hand:   SPORTSGAMEODDS_KEY=xxxx ODDS_FORCE=1 python3 17_prop_odds.py
+Old way:          RAPIDAPI_KEY=xxxx ODDS_FORCE=1 python3 17_prop_odds.py   (or ODDSPAPI_KEY=... for the direct oddspapi.io API)
 """
 import csv
 import os
@@ -64,7 +72,7 @@ def api_get(endpoint, **params):
         resp = requests.get(f"{BASE_URL}/{endpoint}", params=params, headers=hdrs, timeout=40)
         calls_used += 1
         print(f"[prop odds] GET /{endpoint} {({k: v for k, v in params.items() if k != 'playerIds'})} -> HTTP {resp.status_code}")
-        if resp.status_code == 429 and attempt == 1:
+        if resp.status_code == 429 and attempt == 1 and "monthly" not in resp.text.lower():   # no point retrying a used-up month
             try:
                 wait = float(resp.json().get("error", {}).get("retryAfterSec", 5))
             except Exception:
@@ -323,7 +331,215 @@ def last_good_pull():
         return None
 
 
+# ---------------------------------------------------------------- SportsGameOdds (one object per game, props included)
+SGO_URL = os.environ.get("SGO_BASE_URL", "https://api.sportsgameodds.com/v2").rstrip("/")
+SGO_STATS = {   # statID -> (the dashboard's stat name, readable market name)
+    "points": ("Points", "Player Points"), "rebounds": ("Rebounds", "Player Rebounds"), "assists": ("Assists", "Player Assists"),
+    "threePointersMade": ("3PM", "Player 3 Point FG"), "steals": ("Steals", "Player Steals"), "blocks": ("Blocks", "Player Blocks"),
+    "turnovers": ("Turnovers", "Player Turnovers"), "blocks+steals": ("Stl+Blk", "Player Steals + Blocks"),
+    "points+rebounds+assists": ("Pts+Reb+Ast", "Player Points + Rebounds + Assists"),
+    "points+rebounds": ("Pts+Reb", "Player Points + Rebounds"), "points+assists": ("Pts+Ast", "Player Points + Assists"),
+    "rebounds+assists": ("Reb+Ast", "Player Rebounds + Assists"),
+    "doubleDouble": ("Double Double", "Player Double Double"), "tripleDouble": ("Triple Double", "Player Triple Double"),
+}
+
+
+class SGOError(Exception):
+    """Something the backup source should take over for."""
+
+
+def sgo_get(path, key, **params):
+    global calls_used
+    for attempt in (1, 2):
+        try:
+            resp = requests.get(f"{SGO_URL}/{path}", params=params, headers={"x-api-key": key}, timeout=60)
+        except requests.RequestException as e:
+            if attempt == 1:
+                time.sleep(3)
+                continue
+            raise SGOError(f"could not reach SportsGameOdds ({type(e).__name__})")
+        calls_used += 1
+        print(f"[prop odds] GET SportsGameOdds /{path} -> HTTP {resp.status_code}")
+        if (resp.status_code == 429 or resp.status_code >= 500) and attempt == 1:
+            time.sleep(float(os.environ.get("SGO_RETRY_WAIT", "65")) if resp.status_code == 429 else 5)   # the free limit is per minute
+            continue
+        break
+    try:
+        body = resp.json()
+    except ValueError:
+        body = {}
+    if not resp.ok or body.get("success") is False:
+        err = SGOError(f"HTTP {resp.status_code}: {str(body.get('error') or resp.text)[:220]}")
+        err.status = resp.status_code
+        raise err
+    return body
+
+
+def slate_end(now=None):
+    """The end of the current NBA night: 5am US Eastern. So a pull only pays for tonight's games."""
+    from zoneinfo import ZoneInfo
+    now = (now or datetime.now(timezone.utc)).astimezone(ZoneInfo("America/New_York"))
+    end = now.replace(hour=5, minute=0, second=0, microsecond=0)
+    if now >= end:
+        end += timedelta(days=1)
+    return (end + timedelta(days=max(0, DAYS_AHEAD - 1))).astimezone(timezone.utc)
+
+
+def american_to_decimal(v):
+    try:
+        a = float(str(v).replace("+", ""))
+    except (TypeError, ValueError):
+        return None
+    if abs(a) < 100:
+        return None
+    return round(1 + (a / 100 if a > 0 else 100 / -a), 4)
+
+
+def plain_name(name):
+    """'Nikola Jokic' with or without the accent has to match the box scores the same way as before."""
+    import unicodedata
+    return unicodedata.normalize("NFKD", str(name or "")).encode("ascii", "ignore").decode().strip()
+
+
+def sgo_rows(events, fetched, books):
+    """SportsGameOdds events -> the same rows build_rows() makes. Returns (rows, statIDs we don't use)."""
+    rows, unknown = [], set()
+    for ev in events:
+        teams = ev.get("teams") or {}
+        nm = lambda side: ((teams.get(side) or {}).get("names") or {}).get("long") or (teams.get(side) or {}).get("teamID") or side
+        ts = start_epoch((ev.get("status") or {}).get("startsAt"))
+        kickoff = datetime.fromtimestamp(ts, timezone.utc).strftime("%Y-%m-%dT%H:%MZ") if ts else ""
+        game, people = f"{nm('home')} vs {nm('away')}", ev.get("players") or {}
+        for odd in (ev.get("odds") or {}).values():
+            pid = odd.get("playerID") or odd.get("statEntityID")
+            if pid in (None, "", "all", "home", "away") or odd.get("periodID") != "game" or odd.get("cancelled"):
+                continue
+            side, bet = str(odd.get("sideID") or "").lower(), odd.get("betTypeID")
+            if bet not in ("ou", "yn") or side not in ("over", "under", "yes", "no"):
+                continue
+            who = people.get(pid) or {}
+            player = plain_name(who.get("name") or f"{who.get('firstName') or ''} {who.get('lastName') or ''}")
+            if not player:   # LEBRON_JAMES_1_NBA -> Lebron James
+                player = " ".join(w.capitalize() for w in re.sub(r"_\d+_[A-Z]+$", "", str(pid)).split("_"))
+            stat, market = SGO_STATS.get(odd.get("statID"), ("", ""))
+            if not stat:
+                unknown.add(str(odd.get("statID")))
+                continue
+            binary = stat in YES_STATS
+            if binary:
+                side = {"over": "yes", "under": "no"}.get(side, side)
+            elif bet != "ou":
+                continue
+            seen = set()
+            for book, q in (odd.get("byBookmaker") or {}).items():
+                if book not in books or not isinstance(q, dict):
+                    continue
+                alts = q.get("altLines") or []
+                for one in [q] + list(alts.values() if isinstance(alts, dict) else alts):   # the main line first, then alternates
+                    if not isinstance(one, dict):
+                        continue
+                    dec, line = american_to_decimal(one.get("odds")), one.get("overUnder")
+                    if dec is None or one.get("available") is False:
+                        continue
+                    try:
+                        line = "" if binary else float(line)
+                    except (TypeError, ValueError):
+                        continue
+                    if (book, line) in seen:
+                        continue
+                    seen.add((book, line))
+                    rows.append({"game": game, "kickoff": kickoff, "player": player, "market": ("" if binary else "Over Under ") + market, "stat": stat,
+                                 "line": line, "side": side.capitalize(), "ou": side, "decimal_odds": dec, "american_odds": to_american(dec),
+                                 "book": book, "active": True, "fetched": fetched})
+    return rows, unknown
+
+
+def pull_sgo(key):
+    """One pull. Returns (rows, note, number of games). Raises SGOError when the backup should be tried."""
+    now = datetime.now(timezone.utc)
+    stamp = lambda d: d.strftime("%Y-%m-%dT%H:%M:%SZ")
+    base = {"leagueID": "NBA", "oddsAvailable": "true", "started": "false", "bookmakerID": ",".join(WANT_BOOKS), "limit": 25,
+            "startsAfter": stamp(now), "startsBefore": stamp(slate_end(now)), "includeAltLines": "true"}
+    events, cursor, note = [], None, ""
+    while True:
+        prm = dict(base, **({"cursor": cursor} if cursor else {}))
+        try:
+            body = sgo_get("events", key, **prm)
+        except SGOError as e:
+            if events:                         # a later page failed: keep the games we have
+                note = f" Stopped early: {e}."
+                break
+            if getattr(e, "status", None) in (400, 403) and "includeAltLines" in base:
+                print(f"[prop odds] alternate lines refused ({e}); asking for main lines only")
+                base.pop("includeAltLines")
+                note = " Main lines only: the plan refused alternate lines."
+                continue
+            if getattr(e, "status", None) == 404:   # some plans answer an empty slate this way
+                break
+            raise
+        page = body.get("data") or []
+        events += page
+        cursor = body.get("nextCursor")
+        if not page or not cursor or len(events) >= 60:
+            break
+    rows, unknown = sgo_rows(events, now.strftime("%Y-%m-%dT%H:%MZ"), set(WANT_BOOKS))
+    got = sorted({r["book"] for r in rows})
+    missing = [b for b in WANT_BOOKS if b not in got]
+    left = ""
+    try:                                       # free to ask; tells you how much of the month is left
+        m = (((sgo_get("account/usage", key).get("data") or {}).get("rateLimits") or {}).get("per-month")) or {}
+        used = next((v for k, v in m.items() if re.search(r"(entit|object)", k, re.I) and re.search(r"(current|used)", k, re.I)), None)
+        top = next((v for k, v in m.items() if re.search(r"(entit|object)", k, re.I) and re.search(r"max", k, re.I)), None)
+        if used is not None:
+            left = f" Used {used} of {top} this month."
+    except Exception:
+        pass
+    note = (f"SportsGameOdds: {len(rows)} prices from {len(got)} books, {len(events)} games." + (f" No prices from {', '.join(missing)}." if rows and missing else "")
+            + note + left + (f" Not used: {'; '.join(sorted(unknown)[:8])}." if unknown else ""))
+    return rows, note, len(events)
+
+
+def save(rows, note, games):
+    with open(OUT_FILE, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=FIELDS)
+        w.writeheader()
+        w.writerows(rows)
+    try:
+        if os.environ.get("ODDS_NO_HISTORY") != "1":
+            update_history(rows, rows[0]["fetched"])
+    except Exception as exc:
+        print(f"[prop odds] line history not updated: {exc}")
+    write_status("ok", note, games=games, rows=len(rows), calls=calls_used)
+
+
 def main():
+    """SportsGameOdds first, OddsPapi if that can't deliver."""
+    key = os.environ.get("SPORTSGAMEODDS_KEY", "").strip()
+    if not key:
+        return main_oddspapi()
+    if not should_run():
+        return 0
+    try:
+        rows, note, games = pull_sgo(key)
+    except SGOError as e:
+        why = f"SportsGameOdds failed: {e}"
+    else:
+        if rows:
+            save(rows, note, games)
+            return 0
+        if not games:
+            write_status("no games", "SportsGameOdds has no upcoming NBA games with odds tonight.", games=0, calls=calls_used)
+            return 0
+        why = "SportsGameOdds listed games but no player props yet"
+    print(f"[prop odds] {why}")
+    if not (os.environ.get("RAPIDAPI_KEY", "").strip() or os.environ.get("ODDSPAPI_KEY", "").strip()):
+        write_status("api error" if "failed" in why else "no props", why + ". No backup key is set, so the last good prices stay.", calls=calls_used)
+        return 1 if "failed" in why else 0
+    print("[prop odds] trying the backup, OddsPapi")
+    return main_oddspapi()
+
+
+def main_oddspapi():
     global _KEY
     _KEY = (os.environ.get("RAPIDAPI_KEY", "") or os.environ.get("ODDSPAPI_KEY", "")).strip()
     print(f"[prop odds] starting. via {'RapidAPI ' + RAPID_HOST if USE_RAPID else 'oddspapi.io direct'}. key present: {bool(_KEY)} (length {len(_KEY)}), force: {os.environ.get('ODDS_FORCE')!r}")
