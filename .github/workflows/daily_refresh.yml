@@ -73,6 +73,9 @@ jobs:
         env:
           # Settings -> Secrets and variables -> Actions -> New repository secret: RAPIDAPI_KEY
           # (the same key the Gridiron Ledger uses works here too).
+          # Main source. Settings -> Secrets and variables -> Actions -> New repository secret: SPORTSGAMEODDS_KEY
+          SPORTSGAMEODDS_KEY: ${{ secrets.SPORTSGAMEODDS_KEY }}
+          # Backup source, used only if the one above fails.
           RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
           # Manual runs and the two afternoon runs always fetch prices.
