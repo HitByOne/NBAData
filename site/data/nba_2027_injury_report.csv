@@ -29,13 +29,11 @@ GS,Anthony Davis,F,Out,Not Injury Related,2027-01-02,2026-12-29
 GS,De'Anthony Melton,G,Out,Left Knee Soreness,2027-01-02,2026-12-30
 GS,Gary Payton II,G,Out,Knee,2027-01-02,2026-12-30
 GS,Jimmy Butler III,F,Out,Right Knee Surgery,2027-01-15,2026-12-11
-GS,Stephen Curry,G,Out,Right Knee Bruise,2027-01-02,2026-12-30
-GS,Will Richard,G,Day-To-Day,Back,2026-12-30,2026-12-30
-HOU,Alperen Sengun,C,Day-To-Day,Hand,2026-12-30,2026-12-30
+GS,Stephen Curry,G,Out,Right Knee Bruise,2027-01-02,2026-12-31
 HOU,Fred VanVleet,G,Out,Knee,2027-01-01,2026-12-30
 HOU,Julian Phillips,F,Day-To-Day,Hamstring Strain,2027-01-02,2026-12-30
 HOU,Kevin Durant,F,Out,Rest,2027-01-01,2026-12-30
-HOU,Tari Eason,F,Day-To-Day,Left Thigh,2026-12-30,2026-12-30
+HOU,Tari Eason,F,Out,Left Thigh,2027-01-01,2026-12-31
 IND,Ben Sheppard,G,Out,Left Knee,2027-01-04,2026-10-28
 IND,Quenton Jackson,G,Out,Foot Fracture,2027-03-02,2026-12-04
 IND,Tyrese Haliburton,G,Out,Left Hamstring Strain,2027-01-09,2026-12-19
@@ -64,7 +62,7 @@ MIN,Jonathan Kuminga,F,Out,Right Shoulder Sprain,2027-01-27,2026-12-28
 MIN,Terrence Shannon Jr.,G,Out,Left Wrist Bruise,2027-01-05,2026-12-28
 NO,Michael Porter Jr.,F,Out,Illness,2026-12-31,2026-12-30
 NO,Saddiq Bey,F,Out,Illness,2026-12-31,2026-12-30
-NY,Miles McBride,G,Out,Left Groin,2027-01-06,2026-12-29
+NY,Miles McBride,G,Out,Left Groin,2027-01-09,2026-12-31
 NY,Mohamed Diawara,F,Out,Left Calf Strain,2027-01-06,2026-12-30
 NY,Tyler Nickel,F,Day-To-Day,Left Hamstring,2027-01-01,2026-12-28
 OKC,Ajay Mitchell,G,Out,Left Knee,2027-10-01,2026-12-19
@@ -92,15 +90,16 @@ SA,Jayden Quaintance,F,Out,Right Knee Surgery,2027-01-07,2026-12-30
 SA,Keldon Johnson,F,Out,Right Hamstring Strain,2027-01-06,2026-12-30
 SA,Maliq Brown,F,Day-To-Day,Left Lower Leg,2026-12-31,2026-12-22
 SAC,Ben Simmons,G,Out,Right Achilles Surgery,2027-10-01,2026-10-21
-SAC,Gabe Vincent,G,Day-To-Day,Right Knee,2026-12-31,2026-12-30
-SAC,Keegan Murray,F,Out,Left Ankle,2026-12-31,2026-12-24
-SAC,Leaky Black,F,Out,Left Foot Soreness,2026-12-31,2026-12-29
+SAC,De'Andre Hunter,F,Day-To-Day,Right Hip Soreness,2026-12-31,2026-12-31
+SAC,Gabe Vincent,G,Out,Right Knee,2027-01-15,2026-12-31
+SAC,Keegan Murray,F,Out,Left Ankle,2026-12-31,2026-12-31
+SAC,Leaky Black,F,Out,Left Foot Soreness,2027-01-08,2026-12-31
 TOR,Immanuel Quickley,G,Out,Finger,2027-01-01,2026-12-30
 TOR,Kawhi Leonard,F,Out,Left Knee Surgery,2027-02-26,2026-12-17
 TOR,Scottie Barnes,F,Out,Right Knee,2027-01-05,2026-12-28
 TOR,Trayce Jackson-Davis,F,Out,Left Ankle Sprain,2027-01-05,2026-12-27
 UTAH,Darryn Peterson,G,Out,Right Groin Strain,2027-01-04,2026-12-26
-UTAH,Jaxson Hayes,C,Day-To-Day,Knee,2026-12-30,2026-12-30
+UTAH,Jaxson Hayes,C,Out,Left Knee Tendinitis,2027-01-01,2026-12-31
 UTAH,Josh Green,G,Out,Right Ankle Sprain,2027-01-04,2026-12-26
 UTAH,Jusuf Nurkic,C,Out,Right Foot,2027-01-01,2026-12-30
 WSH,Draymond Green,F,Out,Not Injury Related,2027-01-05,2026-12-30
