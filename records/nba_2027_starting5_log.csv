@@ -287,3 +287,7 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-12-30,SF,Matas Buzelis,CHI,BOS,Assists,o1.5 AST,2.8,1.5,1.725,best
 2026-12-30,PF,Zion Williamson,NO,DET,Points,o22.5 PTS,28.6,22.5,1.943,best
 2026-12-30,C,Karl-Anthony Towns,NY,UTAH,Assists,o3.5 AST,4.9,3.5,1.840,best
+2026-12-31,PG,Luka Doncic,LAL,NO,Points,o33.5 PTS,49.8,33.5,1.901,best
+2026-12-31,SG,Austin Reaves,LAL,NO,Points,o23.5 PTS,27.3,23.5,1.885,best
+2026-12-31,PF,Miles Bridges,PHX,NY,Rebounds,o6.5 REB,8.3,6.5,2.020,best
+2026-12-31,C,Karl-Anthony Towns,NY,PHX,PRA,o37.5 PRA,45.3,37.5,1.901,best
