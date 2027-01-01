@@ -291,3 +291,8 @@ Date,Pos,Player,Team,Opponent,Stat,Pick,Projection,Line,Decimal,Mode
 2026-12-31,SG,Austin Reaves,LAL,NO,Points,o23.5 PTS,27.3,23.5,1.885,best
 2026-12-31,PF,Miles Bridges,PHX,NY,Rebounds,o6.5 REB,8.3,6.5,2.020,best
 2026-12-31,C,Karl-Anthony Towns,NY,PHX,PRA,o37.5 PRA,45.3,37.5,1.901,best
+2027-01-01,PG,Tyrese Maxey,PHI,MIL,Assists,o4.5 AST,5.5,4.5,1.725,best
+2027-01-01,SG,VJ Edgecombe,PHI,MIL,Assists,o3.5 AST,4.9,3.5,1.862,best
+2027-01-01,SF,Tristan da Silva,ORL,DET,3PM,o2.5 3PM,3.7,2.5,1.885,best
+2027-01-01,PF,Jabari Smith Jr.,HOU,DAL,3PM,o1.5 3PM,3.0,1.5,1.637,best
+2027-01-01,C,Alperen Sengun,HOU,DAL,Points,o22.5 PTS,25.5,22.5,1.980,best
