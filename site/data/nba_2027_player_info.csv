@@ -73,7 +73,7 @@ Player ID,Player,Team,Birth Date,Jersey,Height,Weight
 2990984,Buddy Hield,CHI,1992-12-17,7,"6' 4""",220 lbs
 5095151,Caleb Wilson,CHI,2006-07-18,8,"6' 9""",211 lbs
 4848625,Dailyn Swain,CHI,2005-07-15,5,"6' 7""",211 lbs
-4397689,Drew Peterson,CHI,1999-11-09,13,"6' 8""",205 lbs
+4397689,Drew Peterson,CHI,,,,
 4432822,Isaac Okoro,CHI,2001-01-26,35,"6' 4""",225 lbs
 4397189,Jalen Smith,CHI,2000-03-16,25,"6' 8""",215 lbs
 4898010,Jaylin Sellers,CHI,2003-06-03,22,"6' 5""",205 lbs
@@ -131,7 +131,7 @@ Player ID,Player,Team,Birth Date,Jersey,Height,Weight
 3138196,Cameron Johnson,DEN,1996-03-03,23,"6' 8""",210 lbs
 4431767,Christian Braun,DEN,2001-04-17,0,"6' 6""",220 lbs
 4433607,DaRon Holmes II,DEN,2002-08-15,14,"6' 9""",225 lbs
-3978,DeMar DeRozan,DEN,1989-08-07,10,"6' 6""",220 lbs
+3978,DeMar DeRozan,DEN,,,,
 3936099,Derrick Jones Jr.,DEN,1997-02-15,24,"6' 6""",210 lbs
 3936299,Jamal Murray,DEN,1997-02-23,27,"6' 4""",215 lbs
 4432181,Julian Strawther,DEN,2002-04-18,1,"6' 6""",205 lbs
@@ -162,20 +162,18 @@ Player ID,Player,Team,Birth Date,Jersey,Height,Weight
 4397882,Tolu Smith,DET,2000-07-26,35,"6' 11""",250 lbs
 5037878,Ugonna Onyenso,DET,2004-09-25,34,"7' 0""",236 lbs
 3213,Al Horford,GS,1986-06-03,20,"6' 8""",240 lbs
+6583,Anthony Davis,GS,1993-03-11,3,"6' 10""",253 lbs
 4709138,Brandin Podziemski,GS,2003-02-25,2,"6' 4""",205 lbs
 4397040,Brandon Williams,GS,1999-11-22,12,"6' 1""",190 lbs
 4397886,Charles Bassey,GS,2000-10-28,28,"6' 10""",230 lbs
 4066436,De'Anthony Melton,GS,1998-05-28,8,"6' 2""",200 lbs
-6589,Draymond Green,GS,1990-03-04,23,"6' 6""",230 lbs
 3134903,Gary Payton II,GS,1992-12-01,0,"6' 2""",195 lbs
 2990969,Georges Niang,GS,1993-06-17,32,"6' 6""",230 lbs
 4703396,Graham Ike,GS,2002-08-03,45,"6' 9""",250 lbs
 4997536,Gui Santos,GS,2002-06-22,15,"6' 7""",185 lbs
 6430,Jimmy Butler III,GS,1989-09-14,10,"6' 6""",230 lbs
-3102531,Kristaps Porzingis,GS,1995-08-02,7,"7' 2""",240 lbs
 4433149,LJ Cryer,GS,2001-10-09,18,"6' 0""",200 lbs
 4897449,Malevy Leons,GS,1999-09-23,33,"6' 9""",203 lbs
-4432171,Moses Moody,GS,2002-05-31,4,"6' 5""",211 lbs
 3975,Stephen Curry,GS,1988-03-14,30,"6' 2""",185 lbs
 4897262,Will Richard,GS,2002-12-24,3,"6' 3""",206 lbs
 5175737,Yaxel Lendeborg,GS,2002-09-30,1,"6' 9""",241 lbs
@@ -230,7 +228,7 @@ Player ID,Player,Team,Birth Date,Jersey,Height,Weight
 4065778,Max Strus,LAC,1996-03-28,31,"6' 5""",215 lbs
 5105832,Nick Martinelli,LAC,2004-04-20,12,"6' 7""",224 lbs
 5108024,Yanic Konan Niederhauser,LAC,2003-03-14,14,"6' 11""",242 lbs
-4431690,Zeke Nnaji,LAC,2001-01-09,22,"6' 10""",240 lbs
+4431690,Zeke Nnaji,LAC,2001-01-09,20,"6' 10""",240 lbs
 5114350,AK Okereke,LAL,2003-07-02,31,"6' 7""",244 lbs
 5060631,Adou Thiero,LAL,2004-05-08,1,"6' 8""",220 lbs
 4433599,Arthur Kaluma,LAL,2002-03-01,47,"6' 6""",223 lbs
@@ -291,7 +289,6 @@ Player ID,Player,Team,Birth Date,Jersey,Height,Weight
 5082206,Brayden Burries,MIL,2005-09-18,0,"6' 4""",215 lbs
 2991043,Caris LeVert,MIL,1994-08-25,12,"6' 7""",205 lbs
 4397114,Cormac Ryan,MIL,1998-10-26,30,"6' 5""",195 lbs
-4277843,Gary Trent Jr.,MIL,1999-01-18,5,"6' 5""",204 lbs
 4432848,Jaime Jaquez Jr.,MIL,2001-02-18,24,"6' 6""",230 lbs
 4277922,Jericho Sims,MIL,1998-10-20,00,"6' 10""",250 lbs
 4697268,Kam Jones,MIL,2002-02-25,19,"6' 4""",200 lbs
@@ -313,7 +310,7 @@ Player ID,Player,Team,Birth Date,Jersey,Height,Weight
 4431671,Jaden McDaniels,MIN,2000-09-29,3,"6' 9""",185 lbs
 4432247,Jaylen Clark,MIN,2001-10-13,7,"6' 5""",205 lbs
 5279133,Joan Beringer,MIN,2006-11-11,19,"6' 11""",230 lbs
-4433569,Johni Broome,MIN,2002-07-19,22,"6' 10""",235 lbs
+4433569,Johni Broome,MIN,2002-07-19,12,"6' 10""",235 lbs
 4433247,Jonathan Kuminga,MIN,2002-10-06,24,"6' 7""",225 lbs
 4432816,LaMelo Ball,MIN,2001-08-22,1,"6' 7""",180 lbs
 5157587,Rocco Zikarsky,MIN,2006-07-11,44,"7' 3""",254 lbs
@@ -370,7 +367,7 @@ Player ID,Player,Team,Birth Date,Jersey,Height,Weight
 4432823,Jaylin Williams,OKC,2002-06-29,6,"6' 9""",240 lbs
 5105800,Josh Dix,OKC,2004-06-29,21,"6' 5""",206 lbs
 3133626,Kenrich Williams,OKC,1994-12-02,34,"6' 7""",210 lbs
-4432185,Micah Peavy,OKC,2001-07-16,,"6' 7""",220 lbs
+4432185,Micah Peavy,OKC,2001-07-16,16,"6' 7""",220 lbs
 5159925,Nikola Topic,OKC,2005-08-10,44,"6' 6""",200 lbs
 4702384,Nique Clifford,OKC,2002-02-09,18,"6' 5""",175 lbs
 4278073,Shai Gilgeous-Alexander,OKC,1998-07-12,2,"6' 6""",195 lbs
@@ -411,7 +408,7 @@ Player ID,Player,Team,Birth Date,Jersey,Height,Weight
 4431678,Tyrese Maxey,PHI,2000-11-04,0,"6' 2""",204 lbs
 5124612,VJ Edgecombe,PHI,2005-07-30,77,"6' 5""",180 lbs
 4278585,Collin Gillespie,PHX,1999-06-25,12,"6' 1""",195 lbs
-3907497,Dejounte Murray,PHX,1996-09-19,5,"6' 4""",180 lbs
+3907497,Dejounte Murray,PHX,1996-09-19,4,"6' 4""",180 lbs
 3136193,Devin Booker,PHX,1996-10-30,15,"6' 5""",206 lbs
 3155526,Dillon Brooks,PHX,1996-01-22,3,"6' 7""",225 lbs
 4431695,Drew Timme,PHX,2000-09-09,2,"6' 10""",235 lbs
@@ -432,9 +429,10 @@ Player ID,Player,Team,Birth Date,Jersey,Height,Weight
 6606,Damian Lillard,POR,1990-07-15,0,"6' 2""",200 lbs
 4683021,Deni Avdija,POR,2001-01-03,8,"6' 8""",228 lbs
 5105565,Donovan Clingan,POR,2004-02-23,23,"7' 2""",280 lbs
+4277843,Gary Trent Jr.,POR,1999-01-18,2,"6' 5""",204 lbs
 4279888,Ja Morant,POR,1999-08-10,1,"6' 2""",174 lbs
 4703889,Jayson Kent,POR,2002-02-03,29,"6' 8""",215 lbs
-4593043,John Tonje,POR,2001-04-23,2,"6' 5""",225 lbs
+4593043,John Tonje,POR,2001-04-23,4,"6' 5""",225 lbs
 3995,Jrue Holiday,POR,1990-06-12,5,"6' 4""",220 lbs
 4066399,Micah Potter,POR,1998-04-06,9,"6' 9""",248 lbs
 4066211,Robert Williams III,POR,1997-10-17,35,"6' 9""",249 lbs
@@ -500,6 +498,7 @@ Player ID,Player,Team,Birth Date,Jersey,Height,Weight
 4873138,Ace Bailey,UTAH,2006-08-13,19,"6' 9""",200 lbs
 5105839,Brice Sensabaugh,UTAH,2003-10-30,28,"6' 6""",235 lbs
 4432174,Cam Thomas,UTAH,2001-10-13,24,"6' 3""",210 lbs
+4590360,Chucky Hepburn,UTAH,2003-02-09,,"6' 0""",193 lbs
 5041955,Darryn Peterson,UTAH,2007-01-17,22,"6' 5""",199 lbs
 4433618,Harrison Ingram,UTAH,2002-11-27,00,"6' 5""",230 lbs
 4683766,Isaiah Collier,UTAH,2004-10-08,8,"6' 4""",210 lbs
@@ -510,7 +509,7 @@ Player ID,Player,Team,Birth Date,Jersey,Height,Weight
 4065663,Josh Okogie,UTAH,1998-09-01,21,"6' 4""",213 lbs
 3102530,Jusuf Nurkic,UTAH,1994-08-23,30,"6' 11""",290 lbs
 4433627,Keyonte George,UTAH,2003-11-08,3,"6' 4""",185 lbs
-4683736,Kobe Bufkin,UTAH,2003-09-21,0,"6' 4""",195 lbs
+4683736,Kobe Bufkin,UTAH,,,,
 4684793,Kyle Filipowski,UTAH,2003-11-07,2,"6' 11""",250 lbs
 4066336,Lauri Markkanen,UTAH,1997-05-22,23,"7' 1""",240 lbs
 4277919,Mo Bamba,UTAH,1998-05-12,44,"7' 0""",231 lbs
@@ -518,20 +517,21 @@ Player ID,Player,Team,Birth Date,Jersey,Height,Weight
 4065673,Tony Bradley,UTAH,,,,
 5142718,AJ Dybantsa,WSH,2007-01-29,4,"6' 9""",217 lbs
 5160992,Alex Sarr,WSH,2005-04-26,20,"7' 0""",205 lbs
-6583,Anthony Davis,WSH,1993-03-11,23,"6' 10""",253 lbs
-2581184,Anthony Gill,WSH,1992-10-17,16,"6' 7""",230 lbs
+2581184,Anthony Gill,WSH,,,,
 5104155,Bilal Coulibaly,WSH,2004-07-26,0,"6' 7""",195 lbs
 4845374,Bub Carrington,WSH,2005-07-21,7,"6' 4""",190 lbs
 4278129,Deandre Ayton,WSH,1998-07-23,8,"7' 0""",252 lbs
+6589,Draymond Green,WSH,1990-03-04,,"6' 6""",230 lbs
 5105841,Felix Okpara,WSH,2004-04-20,34,"6' 11""",237 lbs
 4606840,Jamir Watkins,WSH,2001-07-06,5,"6' 6""",210 lbs
 5106708,John Ukomadu,WSH,2001-10-30,14,"6' 7""",195 lbs
 4432907,Justin Champagnie,WSH,2001-06-29,9,"6' 6""",206 lbs
 6609,Khris Middleton,WSH,1991-08-12,22,"6' 7""",222 lbs
+3102531,Kristaps Porzingis,WSH,1995-08-02,,"7' 2""",240 lbs
 5174563,Kyshawn George,WSH,2003-12-12,18,"6' 8""",200 lbs
+4432171,Moses Moody,WSH,2002-05-31,,"6' 5""",211 lbs
 4432187,Reece Beekman,WSH,,,,
 4277905,Trae Young,WSH,1998-09-19,3,"6' 2""",164 lbs
 5238230,Tre Johnson,WSH,2006-03-07,12,"6' 5""",190 lbs
 4432819,Tre Mann,WSH,2001-02-03,1,"6' 4""",178 lbs
-4997537,Tristan Vukcevic,WSH,2003-03-11,00,"7' 0""",220 lbs
 5144126,Will Riley,WSH,2006-02-10,27,"6' 9""",180 lbs
