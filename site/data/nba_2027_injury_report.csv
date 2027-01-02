@@ -19,9 +19,9 @@ CLE,Ernest Udeh Jr.,C,Day-To-Day,Personal,2027-01-02,2027-01-01
 CLE,Jarrett Allen,C,Day-To-Day,Knee,2027-01-02,2027-01-01
 CLE,Jaylon Tyson,G,Out,Right Ankle,2027-01-02,2027-01-01
 CLE,Nae'Qwan Tomlin,F,Out,Back,2027-01-06,2026-12-14
-DAL,Caleb Martin,F,Day-To-Day,Ankle,2027-01-01,2026-12-31
-DAL,Cooper Flagg,F,Day-To-Day,Right Arm Strain,2027-01-01,2026-12-31
-DAL,Daniel Gafford,F,Day-To-Day,Knee,2027-01-01,2026-12-31
+DAL,Caleb Martin,F,Out,Left Ankle Bruise,2027-01-02,2027-01-02
+DAL,Cooper Flagg,F,Out,Right Arm Strain,2027-01-02,2027-01-01
+DAL,Daniel Gafford,F,Out,Knee,2027-01-02,2027-01-02
 DAL,Dereck Lively II,C,Out,Right Foot Surgery,2027-01-04,2026-12-31
 DAL,Jett Howard,G,Out,Right Knee Sprain,2027-01-04,2026-12-23
 DAL,Kyrie Irving,G,Out,Left Knee Not Specified,2027-01-02,2026-12-31
@@ -30,7 +30,6 @@ DAL,Tobi Lawal,F,Out,Right Ankle Pinched Nerve,2027-01-02,2026-12-31
 DEN,Derrick Jones Jr.,F,Out,Right Groin Strain,2027-01-03,2027-01-01
 DEN,Rui Hachimura,F,Out,Illness,2027-01-03,2027-01-01
 DEN,Spencer Jones,F,Out,Left Thumb Sprain,2027-01-05,2026-12-28
-DEN,Trevon Brazile,F,Out,Right Thumb Sprain,2027-01-05,2026-12-28
 DET,Cade Cunningham,G,Out,Right Knee,2027-01-10,2026-12-26
 DET,John Collins,F,Out,Left Ankle Sprain,2027-01-05,2026-12-29
 DET,Taurean Prince,F,Out,Right Knee Surgery,2027-01-05,2026-12-27
@@ -41,8 +40,7 @@ GS,Gary Payton II,G,Day-To-Day,Knee,2027-01-02,2026-12-31
 GS,Jimmy Butler III,F,Out,Right Knee Surgery,2027-01-15,2026-12-11
 GS,Stephen Curry,G,Day-To-Day,Right Knee Bruise,2027-01-02,2026-12-31
 HOU,Julian Phillips,F,Day-To-Day,Hamstring Strain,2027-01-02,2026-12-30
-HOU,Marcus Smart,G,Day-To-Day,Illness,2027-01-01,2027-01-01
-HOU,Tari Eason,F,Day-To-Day,Left Thigh,2027-01-01,2026-12-31
+HOU,Marcus Smart,G,Out,Illness,2027-01-03,2027-01-02
 IND,Ben Sheppard,G,Out,Left Knee,2027-01-04,2026-10-28
 IND,Quenton Jackson,G,Out,Left Foot Fracture,2027-03-22,2026-12-31
 IND,Tyrese Haliburton,G,Out,Left Hamstring Strain,2027-01-09,2026-12-19
@@ -75,8 +73,8 @@ NO,Herbert Jones,F,Day-To-Day,Right Ankle Sprain,2027-01-02,2027-01-01
 NO,Michael Porter Jr.,F,Day-To-Day,Illness,2027-01-02,2027-01-01
 NO,Saddiq Bey,F,Day-To-Day,Illness,2027-01-02,2027-01-01
 NO,Zion Williamson,F,Day-To-Day,Back,2027-01-02,2027-01-01
-NY,Jordan Clarkson,G,Day-To-Day,Right Foot,2027-01-02,2027-01-01
-NY,Landry Shamet,G,Day-To-Day,Right Calf,2027-01-02,2027-01-01
+NY,Jordan Clarkson,G,Out,Right Foot,2027-01-04,2027-01-01
+NY,Landry Shamet,G,Day-To-Day,Right Shoulder Soreness,2027-01-02,2027-01-01
 NY,Miles McBride,G,Out,Left Groin,2027-01-09,2026-12-31
 NY,Mohamed Diawara,F,Out,Left Calf Strain,2027-01-06,2026-12-30
 NY,OG Anunoby,F,Day-To-Day,Toe,2027-01-02,2027-01-01
@@ -93,9 +91,8 @@ ORL,Jonathan Isaac,F,Out,Left Knee Not Specified,2027-01-05,2026-12-28
 ORL,Noah Penda,F,Out,Right Hamstring Strain,2027-01-12,2026-12-30
 ORL,Paolo Banchero,F,Out,Right Ankle Sprain,2027-01-05,2026-12-28
 PHI,Ariel Hukporti,C,Out,Right Achilles Surgery,2027-10-01,2026-10-06
-PHI,Kentavious Caldwell-Pope,G,Day-To-Day,Left Toe Sprain,2027-01-01,2026-12-31
-PHI,VJ Edgecombe,G,Day-To-Day,Back,2027-01-01,2026-12-31
-PHX,Dejounte Murray,G,Day-To-Day,Illness,2027-01-02,2027-01-01
+PHI,Kentavious Caldwell-Pope,G,Out,Left Toe Sprain,2027-01-04,2027-01-01
+PHI,VJ Edgecombe,G,Out,Back,2027-01-04,2027-01-01
 PHX,Dillon Brooks,F,Out,Left Knee Strain,2027-01-08,2026-12-30
 PHX,Koa Peat,F,Out,Left Ankle,2027-01-07,2026-12-30
 PHX,Mark Williams,C,Out,Left Shoulder Surgery,2027-02-03,2026-09-11
@@ -109,7 +106,7 @@ SA,Keldon Johnson,F,Out,Right Hamstring Strain,2027-01-06,2027-01-01
 SA,Maliq Brown,F,Day-To-Day,Left Lower Leg,2027-01-03,2026-12-22
 SA,Stephon Castle,G,Out,Rest,2027-01-03,2027-01-01
 SAC,Ben Simmons,G,Out,Right Achilles Surgery,2027-10-01,2026-10-21
-SAC,De'Andre Hunter,F,Day-To-Day,Right Hip Soreness,2027-01-02,2027-01-01
+SAC,De'Andre Hunter,F,Day-To-Day,Right Hip Soreness,2027-01-02,2027-01-02
 SAC,Gabe Vincent,G,Out,Right Knee,2027-01-15,2026-12-31
 SAC,Leaky Black,F,Out,Left Foot Soreness,2027-01-08,2026-12-31
 TOR,Jakob Poeltl,C,Out,Right Ribs Bruise,2027-01-03,2027-01-01
